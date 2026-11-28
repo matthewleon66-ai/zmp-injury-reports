@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28T20:45:33Z",
- "updated_pt": "Sat 11/28 12:45 PM PT",
+ "updated": "2026-11-28T21:43:05Z",
+ "updated_pt": "Sat 11/28 1:43 PM PT",
  "note": "Weather layer for the ZAYS MOTION PLAYS Sports tab. Built by weather/build_weather.py (GitHub Action). Fresh NWS + Open-Meteo pulls; never cached weather.",
  "columns": "Kickoff (PT) | Stadium | Roof | Wind (sustained / gust / direction) | Temp / Feels | Precip | Tags | Confidence | Total (open → now) | Source | Updated",
  "errors": [],
@@ -63,117 +63,117 @@
    },
    "weather": {
     "source": "NWS",
-    "issued": "2026-11-28T09:00:34+00:00",
-    "wind_avg": 12,
-    "wind_peak": 13,
-    "gust": 25,
+    "issued": "2026-11-28T18:10:45+00:00",
+    "wind_avg": 11,
+    "wind_peak": 12,
+    "gust": 31,
     "dir": "S",
     "dir_at_kick": "S",
-    "temp": 52,
-    "feels": 46,
-    "precip_chance": 100,
-    "precip_in": 0.15,
+    "temp": 53,
+    "feels": 52,
+    "precip_chance": 95,
+    "precip_in": 0.17,
     "snow_in": 0,
     "precip_type": "rain",
     "heavy_text": false,
     "hours": [
      {
       "t": "2026-11-29T18:00:00Z",
-      "wind": 12,
-      "gust": 22,
+      "wind": 10,
+      "gust": 28,
       "dir": "S",
-      "temp": 50,
-      "feels": 46,
-      "pop": 57,
-      "wx": "Rain Showers Likely"
+      "temp": 52,
+      "feels": 52,
+      "pop": 90,
+      "wx": "Light Rain"
      },
      {
       "t": "2026-11-29T19:00:00Z",
-      "wind": 12,
-      "gust": 24,
+      "wind": 10,
+      "gust": 30,
       "dir": "S",
       "temp": 52,
       "feels": 52,
-      "pop": 72,
-      "wx": "Rain Showers Likely"
+      "pop": 90,
+      "wx": "Light Rain"
      },
      {
       "t": "2026-11-29T20:00:00Z",
-      "wind": 13,
-      "gust": 25,
-      "dir": "S",
-      "temp": 52,
-      "feels": 52,
-      "pop": 86,
-      "wx": "Rain Showers"
-     },
-     {
-      "t": "2026-11-29T21:00:00Z",
-      "wind": 13,
-      "gust": 25,
+      "wind": 12,
+      "gust": 31,
       "dir": "S",
       "temp": 53,
       "feels": 53,
-      "pop": 100,
-      "wx": "Rain Showers"
+      "pop": 95,
+      "wx": "Light Rain"
+     },
+     {
+      "t": "2026-11-29T21:00:00Z",
+      "wind": 12,
+      "gust": 31,
+      "dir": "S",
+      "temp": 54,
+      "feels": 54,
+      "pop": 88,
+      "wx": "Light Rain"
      }
     ]
    },
    "weather_backup": {
     "source": "Open-Meteo",
     "issued": null,
-    "wind_avg": 13,
-    "wind_peak": 15,
-    "gust": 33,
-    "dir": "SSE",
-    "dir_at_kick": "SSE",
+    "wind_avg": 14,
+    "wind_peak": 16,
+    "gust": 39,
+    "dir": "S",
+    "dir_at_kick": "S",
     "temp": 50,
     "feels": 43,
-    "precip_chance": 91,
-    "precip_in": 0.07,
+    "precip_chance": 100,
+    "precip_in": 0,
     "snow_in": 0,
-    "precip_type": "rain",
+    "precip_type": "none",
     "heavy_text": false,
     "hours": [
      {
       "t": "2026-11-29T18:00:00Z",
-      "wind": 12,
-      "gust": 32,
-      "dir": "SSE",
-      "temp": 49,
-      "feels": 43,
-      "pop": 79,
-      "wx": "Rain"
-     },
-     {
-      "t": "2026-11-29T19:00:00Z",
-      "wind": 13,
-      "gust": 32,
+      "wind": 14,
+      "gust": 38,
       "dir": "S",
       "temp": 50,
       "feels": 43,
-      "pop": 82,
+      "pop": 92,
+      "wx": ""
+     },
+     {
+      "t": "2026-11-29T19:00:00Z",
+      "wind": 16,
+      "gust": 39,
+      "dir": "SSE",
+      "temp": 51,
+      "feels": 43,
+      "pop": 99,
       "wx": ""
      },
      {
       "t": "2026-11-29T20:00:00Z",
-      "wind": 13,
-      "gust": 31,
+      "wind": 14,
+      "gust": 38,
       "dir": "SSE",
       "temp": 50,
       "feels": 43,
-      "pop": 81,
+      "pop": 100,
       "wx": ""
      },
      {
       "t": "2026-11-29T21:00:00Z",
-      "wind": 15,
-      "gust": 33,
-      "dir": "SSE",
-      "temp": 50,
+      "wind": 14,
+      "gust": 35,
+      "dir": "S",
+      "temp": 49,
       "feels": 43,
-      "pop": 91,
-      "wx": "Rain"
+      "pop": 75,
+      "wx": ""
      }
     ]
    },
@@ -187,13 +187,13 @@
     "NWS",
     "Open-Meteo"
    ],
-   "pulled_at": "Sat 11/28 7:44 AM PT",
-   "pulled_at_iso": "2026-11-28T15:44:56Z",
+   "pulled_at": "Sat 11/28 1:43 PM PT",
+   "pulled_at_iso": "2026-11-28T21:43:05Z",
    "error": null,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 11/29 10:00 AM PT | Paycor Stadium | OPEN-AIR | 12 mph (peak 13) / gust 25 / S | 52°F / 46°F | 100% rain 0.15\" | BREEZY GUSTY | HIGH | 48.5 → 48.5 | NWS + Open-Meteo | Sat 11/28 7:44 AM PT"
+   "card": "Sun 11/29 10:00 AM PT | Paycor Stadium | OPEN-AIR | 11 mph (peak 12) / gust 31 / S | 53°F / 52°F | 95% rain 0.17\" | BREEZY GUSTY | HIGH | 48.5 → 48.5 | NWS + Open-Meteo | Sat 11/28 1:43 PM PT"
   },
   {
    "espn_event_id": "401873088",
@@ -233,58 +233,58 @@
    },
    "weather": {
     "source": "NWS",
-    "issued": "2026-11-28T15:06:24+00:00",
+    "issued": "2026-11-28T20:45:23+00:00",
     "wind_avg": 7,
-    "wind_peak": 8,
-    "gust": 16,
+    "wind_peak": 9,
+    "gust": 26,
     "dir": "SE",
-    "dir_at_kick": "SE",
-    "temp": 48,
+    "dir_at_kick": "SSE",
+    "temp": 49,
     "feels": 44,
-    "precip_chance": 100,
-    "precip_in": 0.28,
+    "precip_chance": 94,
+    "precip_in": 0.27,
     "snow_in": 0,
     "precip_type": "rain",
     "heavy_text": false,
     "hours": [
      {
       "t": "2026-11-29T18:00:00Z",
-      "wind": 8,
-      "gust": 16,
-      "dir": "SE",
+      "wind": 9,
+      "gust": 24,
+      "dir": "SSE",
       "temp": 48,
       "feels": 44,
-      "pop": 68,
-      "wx": "Rain Showers Likely"
+      "pop": 75,
+      "wx": "Rain Showers"
      },
      {
       "t": "2026-11-29T19:00:00Z",
-      "wind": 7,
-      "gust": 15,
-      "dir": "SE",
-      "temp": 48,
-      "feels": 45,
-      "pop": 74,
-      "wx": "Rain Showers Likely"
-     },
-     {
-      "t": "2026-11-29T20:00:00Z",
-      "wind": 6,
-      "gust": 13,
+      "wind": 8,
+      "gust": 26,
       "dir": "SE",
       "temp": 49,
       "feels": 46,
-      "pop": 100,
+      "pop": 85,
+      "wx": "Rain Showers"
+     },
+     {
+      "t": "2026-11-29T20:00:00Z",
+      "wind": 7,
+      "gust": 25,
+      "dir": "SE",
+      "temp": 50,
+      "feels": 47,
+      "pop": 94,
       "wx": "Rain Showers"
      },
      {
       "t": "2026-11-29T21:00:00Z",
-      "wind": 6,
-      "gust": 12,
-      "dir": "ENE",
-      "temp": 49,
-      "feels": 46,
-      "pop": 100,
+      "wind": 5,
+      "gust": 24,
+      "dir": "NW",
+      "temp": 50,
+      "feels": 48,
+      "pop": 94,
       "wx": "Rain Showers"
      }
     ]
@@ -292,84 +292,87 @@
    "weather_backup": {
     "source": "Open-Meteo",
     "issued": null,
-    "wind_avg": 8,
-    "wind_peak": 11,
-    "gust": 27,
+    "wind_avg": 12,
+    "wind_peak": 14,
+    "gust": 32,
     "dir": "SSE",
-    "dir_at_kick": "SE",
+    "dir_at_kick": "SSE",
     "temp": 48,
     "feels": 41,
-    "precip_chance": 98,
-    "precip_in": 0.88,
+    "precip_chance": 100,
+    "precip_in": 0.47,
     "snow_in": 0,
     "precip_type": "rain",
-    "heavy_text": true,
+    "heavy_text": false,
     "hours": [
      {
       "t": "2026-11-29T18:00:00Z",
-      "wind": 11,
-      "gust": 27,
-      "dir": "SE",
-      "temp": 46,
-      "feels": 41,
-      "pop": 65,
-      "wx": ""
+      "wind": 12,
+      "gust": 30,
+      "dir": "SSE",
+      "temp": 48,
+      "feels": 42,
+      "pop": 73,
+      "wx": "Rain"
      },
      {
       "t": "2026-11-29T19:00:00Z",
-      "wind": 10,
-      "gust": 24,
+      "wind": 14,
+      "gust": 32,
       "dir": "SSE",
-      "temp": 47,
-      "feels": 42,
-      "pop": 62,
+      "temp": 48,
+      "feels": 41,
+      "pop": 54,
       "wx": ""
      },
      {
       "t": "2026-11-29T20:00:00Z",
-      "wind": 10,
-      "gust": 24,
+      "wind": 12,
+      "gust": 29,
       "dir": "SSE",
       "temp": 48,
-      "feels": 44,
-      "pop": 76,
-      "wx": "Heavy Rain"
+      "feels": 42,
+      "pop": 81,
+      "wx": ""
      },
      {
       "t": "2026-11-29T21:00:00Z",
-      "wind": 4,
-      "gust": 11,
-      "dir": "N",
+      "wind": 12,
+      "gust": 30,
+      "dir": "SSE",
       "temp": 48,
-      "feels": 46,
-      "pop": 98,
-      "wx": "Heavy Rain"
+      "feels": 42,
+      "pop": 100,
+      "wx": "Rain"
      }
     ]
    },
    "observation": null,
    "tags": [
     "CALM",
+    "GUSTY",
     "WET",
     "ROOF TBD",
+    "SOURCES DISAGREE",
     "PRICED IN"
    ],
-   "sources_disagree": false,
+   "sources_disagree": true,
    "sources": [
     "NWS",
     "Open-Meteo"
    ],
-   "pulled_at": "Sat 11/28 7:44 AM PT",
-   "pulled_at_iso": "2026-11-28T15:44:56Z",
+   "pulled_at": "Sat 11/28 1:43 PM PT",
+   "pulled_at_iso": "2026-11-28T21:43:05Z",
    "error": null,
+   "disagree_detail": "NWS 7 mph vs Open-Meteo 12 mph sustained",
    "weather_game": true,
-   "edge_rerun_needed": false,
+   "edge_rerun_needed": true,
    "odds_display": {
     "now": "O/U 41.5",
     "before": "O/U 47.5",
     "changed": true
    },
-   "card": "Sun 11/29 10:00 AM PT | Lucas Oil Stadium | ROOF TBD | 7 mph (peak 8) / gust 16 / SE | 48°F / 44°F | 100% rain 0.28\" | CALM WET ROOF TBD PRICED IN | HIGH | 47.5 → 41.5 | NWS + Open-Meteo | Sat 11/28 7:44 AM PT"
+   "card": "Sun 11/29 10:00 AM PT | Lucas Oil Stadium | ROOF TBD | 7 mph (peak 9) / gust 26 / SE [Open-Meteo 12] | 49°F / 44°F | 94% rain 0.27\" | CALM GUSTY WET ROOF TBD SOURCES DISAGREE PRICED IN | HIGH | 47.5 → 41.5 | NWS + Open-Meteo | Sat 11/28 1:43 PM PT"
   },
   {
    "espn_event_id": "401873089",
@@ -421,15 +424,15 @@
    },
    "weather": {
     "source": "NWS",
-    "issued": "2026-11-28T08:46:56+00:00",
-    "wind_avg": 7,
-    "wind_peak": 7,
-    "gust": 14,
+    "issued": "2026-11-28T19:46:46+00:00",
+    "wind_avg": 8,
+    "wind_peak": 8,
+    "gust": 16,
     "dir": "SE",
     "dir_at_kick": "SE",
-    "temp": 79,
-    "feels": 78,
-    "precip_chance": 5,
+    "temp": 80,
+    "feels": 79,
+    "precip_chance": 6,
     "precip_in": 0,
     "snow_in": 0,
     "precip_type": "none",
@@ -437,57 +440,57 @@
     "hours": [
      {
       "t": "2026-11-29T18:00:00Z",
-      "wind": 7,
-      "gust": 14,
-      "dir": "SE",
-      "temp": 78,
-      "feels": 78,
-      "pop": 0,
-      "wx": "Cloudy"
-     },
-     {
-      "t": "2026-11-29T19:00:00Z",
-      "wind": 7,
-      "gust": 14,
+      "wind": 8,
+      "gust": 16,
       "dir": "SE",
       "temp": 79,
       "feels": 79,
-      "pop": 1,
+      "pop": 5,
+      "wx": "Mostly Cloudy"
+     },
+     {
+      "t": "2026-11-29T19:00:00Z",
+      "wind": 8,
+      "gust": 15,
+      "dir": "SE",
+      "temp": 80,
+      "feels": 84,
+      "pop": 5,
       "wx": "Cloudy"
      },
      {
       "t": "2026-11-29T20:00:00Z",
       "wind": 7,
-      "gust": 13,
+      "gust": 14,
       "dir": "SE",
-      "temp": 79,
-      "feels": 79,
-      "pop": 2,
-      "wx": "Mostly Cloudy"
+      "temp": 80,
+      "feels": 84,
+      "pop": 6,
+      "wx": "Cloudy"
      },
      {
       "t": "2026-11-29T21:00:00Z",
-      "wind": 6,
-      "gust": 10,
+      "wind": 7,
+      "gust": 12,
       "dir": "SE",
-      "temp": 79,
-      "feels": 79,
-      "pop": 5,
-      "wx": "Cloudy"
+      "temp": 80,
+      "feels": 85,
+      "pop": 6,
+      "wx": "Mostly Cloudy"
      }
     ]
    },
    "weather_backup": {
     "source": "Open-Meteo",
     "issued": null,
-    "wind_avg": 5,
-    "wind_peak": 6,
-    "gust": 10,
-    "dir": "SE",
-    "dir_at_kick": "SE",
+    "wind_avg": 4,
+    "wind_peak": 5,
+    "gust": 9,
+    "dir": "SSE",
+    "dir_at_kick": "S",
     "temp": 76,
-    "feels": 81,
-    "precip_chance": 9,
+    "feels": 83,
+    "precip_chance": 8,
     "precip_in": 0,
     "snow_in": 0,
     "precip_type": "none",
@@ -495,21 +498,21 @@
     "hours": [
      {
       "t": "2026-11-29T18:00:00Z",
-      "wind": 6,
-      "gust": 10,
-      "dir": "SE",
+      "wind": 2,
+      "gust": 9,
+      "dir": "S",
       "temp": 76,
-      "feels": 81,
+      "feels": 84,
       "pop": 7,
       "wx": ""
      },
      {
       "t": "2026-11-29T19:00:00Z",
-      "wind": 6,
-      "gust": 9,
+      "wind": 4,
+      "gust": 8,
       "dir": "SE",
-      "temp": 76,
-      "feels": 82,
+      "temp": 77,
+      "feels": 84,
       "pop": 7,
       "wx": ""
      },
@@ -518,8 +521,8 @@
       "wind": 5,
       "gust": 9,
       "dir": "SSE",
-      "temp": 75,
-      "feels": 82,
+      "temp": 76,
+      "feels": 83,
       "pop": 7,
       "wx": ""
      },
@@ -527,10 +530,10 @@
       "t": "2026-11-29T21:00:00Z",
       "wind": 4,
       "gust": 8,
-      "dir": "SE",
-      "temp": 75,
-      "feels": 82,
-      "pop": 9,
+      "dir": "SSE",
+      "temp": 76,
+      "feels": 83,
+      "pop": 8,
       "wx": ""
      }
     ]
@@ -544,13 +547,13 @@
     "NWS",
     "Open-Meteo"
    ],
-   "pulled_at": "Sat 11/28 7:44 AM PT",
-   "pulled_at_iso": "2026-11-28T15:44:56Z",
+   "pulled_at": "Sat 11/28 1:43 PM PT",
+   "pulled_at_iso": "2026-11-28T21:43:05Z",
    "error": null,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 11/29 10:00 AM PT | Hard Rock Stadium | OPEN-AIR | 7 mph (peak 7) / gust 14 / SE | 79°F / 78°F | 5% none | CALM | HIGH | 41.5 → 39.5 | NWS + Open-Meteo | Sat 11/28 7:44 AM PT"
+   "card": "Sun 11/29 10:00 AM PT | Hard Rock Stadium | OPEN-AIR | 8 mph (peak 8) / gust 16 / SE | 80°F / 79°F | 6% none | CALM | HIGH | 41.5 → 39.5 | NWS + Open-Meteo | Sat 11/28 1:43 PM PT"
   },
   {
    "espn_event_id": "401873084",
@@ -596,14 +599,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Sat 11/28 12:45 PM PT",
-   "pulled_at_iso": "2026-11-28T20:45:33Z",
+   "pulled_at": "Sat 11/28 1:43 PM PT",
+   "pulled_at_iso": "2026-11-28T21:43:05Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 11/29 10:00 AM PT | U.S. Bank Stadium | INDOOR – weather N/A | — | — | — | INDOOR | HIGH | 43.5 → 41.5 | — | Sat 11/28 12:45 PM PT"
+   "card": "Sun 11/29 10:00 AM PT | U.S. Bank Stadium | INDOOR – weather N/A | — | — | — | INDOOR | HIGH | 43.5 → 41.5 | — | Sat 11/28 1:43 PM PT"
   },
   {
    "espn_event_id": "401873090",
@@ -663,15 +666,73 @@
    },
    "weather": {
     "source": "NWS",
-    "issued": "2026-11-28T14:31:22+00:00",
-    "wind_avg": 6,
-    "wind_peak": 7,
-    "gust": 12,
+    "issued": "2026-11-28T18:21:00+00:00",
+    "wind_avg": 8,
+    "wind_peak": 9,
+    "gust": 10,
     "dir": "S",
     "dir_at_kick": "S",
-    "temp": 64,
-    "feels": 62,
-    "precip_chance": 0,
+    "temp": 66,
+    "feels": 65,
+    "precip_chance": 7,
+    "precip_in": 0,
+    "snow_in": 0,
+    "precip_type": "none",
+    "heavy_text": false,
+    "hours": [
+     {
+      "t": "2026-11-29T18:00:00Z",
+      "wind": 9,
+      "gust": 10,
+      "dir": "S",
+      "temp": 65,
+      "feels": 65,
+      "pop": 3,
+      "wx": "Cloudy"
+     },
+     {
+      "t": "2026-11-29T19:00:00Z",
+      "wind": 9,
+      "gust": 10,
+      "dir": "S",
+      "temp": 66,
+      "feels": 66,
+      "pop": 5,
+      "wx": "Cloudy"
+     },
+     {
+      "t": "2026-11-29T20:00:00Z",
+      "wind": 8,
+      "gust": 10,
+      "dir": "S",
+      "temp": 67,
+      "feels": 67,
+      "pop": 6,
+      "wx": "Cloudy"
+     },
+     {
+      "t": "2026-11-29T21:00:00Z",
+      "wind": 8,
+      "gust": 10,
+      "dir": "SE",
+      "temp": 67,
+      "feels": 67,
+      "pop": 7,
+      "wx": "Cloudy"
+     }
+    ]
+   },
+   "weather_backup": {
+    "source": "Open-Meteo",
+    "issued": null,
+    "wind_avg": 8,
+    "wind_peak": 8,
+    "gust": 22,
+    "dir": "S",
+    "dir_at_kick": "SSE",
+    "temp": 66,
+    "feels": 66,
+    "precip_chance": 4,
     "precip_in": 0,
     "snow_in": 0,
     "precip_type": "none",
@@ -680,100 +741,42 @@
      {
       "t": "2026-11-29T18:00:00Z",
       "wind": 7,
-      "gust": 12,
-      "dir": "S",
-      "temp": 62,
-      "feels": 62,
-      "pop": 0,
-      "wx": "Cloudy"
-     },
-     {
-      "t": "2026-11-29T19:00:00Z",
-      "wind": 7,
-      "gust": 12,
-      "dir": "S",
-      "temp": 64,
-      "feels": 64,
-      "pop": 0,
-      "wx": "Mostly Cloudy"
-     },
-     {
-      "t": "2026-11-29T20:00:00Z",
-      "wind": 6,
-      "gust": 12,
-      "dir": "S",
-      "temp": 64,
-      "feels": 64,
-      "pop": 0,
-      "wx": "Cloudy"
-     },
-     {
-      "t": "2026-11-29T21:00:00Z",
-      "wind": 6,
-      "gust": 10,
-      "dir": "S",
-      "temp": 65,
-      "feels": 65,
-      "pop": 0,
-      "wx": "Cloudy"
-     }
-    ]
-   },
-   "weather_backup": {
-    "source": "Open-Meteo",
-    "issued": null,
-    "wind_avg": 6,
-    "wind_peak": 7,
-    "gust": 15,
-    "dir": "S",
-    "dir_at_kick": "S",
-    "temp": 66,
-    "feels": 66,
-    "precip_chance": 4,
-    "precip_in": 0.03,
-    "snow_in": 0,
-    "precip_type": "rain",
-    "heavy_text": false,
-    "hours": [
-     {
-      "t": "2026-11-29T18:00:00Z",
-      "wind": 7,
-      "gust": 15,
-      "dir": "S",
-      "temp": 65,
-      "feels": 66,
-      "pop": 3,
-      "wx": ""
-     },
-     {
-      "t": "2026-11-29T19:00:00Z",
-      "wind": 7,
-      "gust": 15,
-      "dir": "S",
-      "temp": 66,
-      "feels": 66,
-      "pop": 3,
-      "wx": ""
-     },
-     {
-      "t": "2026-11-29T20:00:00Z",
-      "wind": 6,
-      "gust": 15,
+      "gust": 20,
       "dir": "SSE",
       "temp": 66,
+      "feels": 66,
+      "pop": 1,
+      "wx": ""
+     },
+     {
+      "t": "2026-11-29T19:00:00Z",
+      "wind": 8,
+      "gust": 20,
+      "dir": "S",
+      "temp": 67,
       "feels": 68,
-      "pop": 3,
-      "wx": "Rain"
+      "pop": 2,
+      "wx": ""
+     },
+     {
+      "t": "2026-11-29T20:00:00Z",
+      "wind": 8,
+      "gust": 22,
+      "dir": "S",
+      "temp": 67,
+      "feels": 68,
+      "pop": 2,
+      "wx": ""
      },
      {
       "t": "2026-11-29T21:00:00Z",
-      "wind": 4,
-      "gust": 12,
-      "dir": "SE",
+      "wind": 7,
+      "gust": 20,
+      "dir": "SSE",
       "temp": 66,
-      "feels": 68,
+      "feels": 67,
       "pop": 4,
-      "wx": "Rain"
+      "wx": ""
      }
     ]
    },
@@ -786,13 +789,13 @@
     "NWS",
     "Open-Meteo"
    ],
-   "pulled_at": "Sat 11/28 7:44 AM PT",
-   "pulled_at_iso": "2026-11-28T15:44:56Z",
+   "pulled_at": "Sat 11/28 1:43 PM PT",
+   "pulled_at_iso": "2026-11-28T21:43:05Z",
    "error": null,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 11/29 10:00 AM PT | EverBank Stadium | OPEN-AIR | 6 mph (peak 7) / gust 12 / S | 64°F / 62°F | 0% none | CALM | HIGH | 45.5 → 48.5 | NWS + Open-Meteo | Sat 11/28 7:44 AM PT"
+   "card": "Sun 11/29 10:00 AM PT | EverBank Stadium | OPEN-AIR | 8 mph (peak 9) / gust 10 / S | 66°F / 65°F | 7% none | CALM | HIGH | 45.5 → 48.5 | NWS + Open-Meteo | Sat 11/28 1:43 PM PT"
   },
   {
    "espn_event_id": "401873085",
@@ -836,14 +839,14 @@
    },
    "weather": {
     "source": "NWS",
-    "issued": "2026-11-28T13:56:31+00:00",
-    "wind_avg": 18,
+    "issued": "2026-11-28T18:21:34+00:00",
+    "wind_avg": 20,
     "wind_peak": 20,
     "gust": 32,
-    "dir": "N",
+    "dir": "NW",
     "dir_at_kick": "NW",
-    "temp": 68,
-    "feels": 67,
+    "temp": 66,
+    "feels": 66,
     "precip_chance": 0,
     "precip_in": 0,
     "snow_in": 0,
@@ -852,41 +855,41 @@
     "hours": [
      {
       "t": "2026-11-29T18:00:00Z",
-      "wind": 15,
-      "gust": 30,
+      "wind": 20,
+      "gust": 31,
       "dir": "NW",
-      "temp": 68,
-      "feels": 68,
+      "temp": 67,
+      "feels": 67,
       "pop": 0,
-      "wx": "Sunny"
+      "wx": "Mostly Sunny"
      },
      {
       "t": "2026-11-29T19:00:00Z",
       "wind": 20,
-      "gust": 31,
+      "gust": 32,
       "dir": "NW",
-      "temp": 68,
-      "feels": 68,
+      "temp": 66,
+      "feels": 66,
       "pop": 0,
-      "wx": "Sunny"
+      "wx": "Mostly Sunny"
      },
      {
       "t": "2026-11-29T20:00:00Z",
       "wind": 20,
       "gust": 32,
-      "dir": "N",
-      "temp": 67,
-      "feels": 67,
+      "dir": "NW",
+      "temp": 66,
+      "feels": 66,
       "pop": 0,
-      "wx": "Sunny"
+      "wx": "Mostly Sunny"
      },
      {
       "t": "2026-11-29T21:00:00Z",
-      "wind": 15,
-      "gust": 31,
+      "wind": 20,
+      "gust": 32,
       "dir": "N",
-      "temp": 67,
-      "feels": 67,
+      "temp": 66,
+      "feels": 66,
       "pop": 0,
       "wx": "Mostly Sunny"
      }
@@ -895,13 +898,13 @@
    "weather_backup": {
     "source": "Open-Meteo",
     "issued": null,
-    "wind_avg": 18,
-    "wind_peak": 18,
-    "gust": 31,
+    "wind_avg": 19,
+    "wind_peak": 20,
+    "gust": 33,
     "dir": "NNW",
     "dir_at_kick": "NNW",
     "temp": 63,
-    "feels": 52,
+    "feels": 53,
     "precip_chance": 0,
     "precip_in": 0,
     "snow_in": 0,
@@ -910,28 +913,28 @@
     "hours": [
      {
       "t": "2026-11-29T18:00:00Z",
-      "wind": 18,
-      "gust": 30,
+      "wind": 19,
+      "gust": 31,
       "dir": "NNW",
       "temp": 62,
-      "feels": 52,
+      "feels": 53,
       "pop": 0,
       "wx": ""
      },
      {
       "t": "2026-11-29T19:00:00Z",
-      "wind": 18,
-      "gust": 31,
+      "wind": 20,
+      "gust": 33,
       "dir": "NNW",
-      "temp": 63,
+      "temp": 64,
       "feels": 54,
       "pop": 0,
       "wx": ""
      },
      {
       "t": "2026-11-29T20:00:00Z",
-      "wind": 18,
-      "gust": 31,
+      "wind": 19,
+      "gust": 32,
       "dir": "NNW",
       "temp": 64,
       "feels": 54,
@@ -940,10 +943,10 @@
      },
      {
       "t": "2026-11-29T21:00:00Z",
-      "wind": 18,
+      "wind": 17,
       "gust": 30,
       "dir": "NNW",
-      "temp": 63,
+      "temp": 64,
       "feels": 53,
       "pop": 0,
       "wx": ""
@@ -952,7 +955,7 @@
    },
    "observation": null,
    "tags": [
-    "WINDY",
+    "HIGH WIND",
     "GUSTY",
     "ROOF TBD"
    ],
@@ -961,17 +964,17 @@
     "NWS",
     "Open-Meteo"
    ],
-   "pulled_at": "Sat 11/28 7:44 AM PT",
-   "pulled_at_iso": "2026-11-28T15:44:56Z",
+   "pulled_at": "Sat 11/28 1:43 PM PT",
+   "pulled_at_iso": "2026-11-28T21:43:05Z",
    "error": null,
    "weather_game": true,
-   "edge_rerun_needed": false,
+   "edge_rerun_needed": true,
    "odds_display": {
     "now": "O/U 47.5",
     "before": "O/U 46.5",
     "changed": true
    },
-   "card": "Sun 11/29 10:00 AM PT | NRG Stadium | ROOF TBD | 18 mph (peak 20) / gust 32 / N | 68°F / 67°F | 0% none | WINDY GUSTY ROOF TBD | HIGH | 45.5 → 47.5 | NWS + Open-Meteo | Sat 11/28 7:44 AM PT"
+   "card": "Sun 11/29 10:00 AM PT | NRG Stadium | ROOF TBD | 20 mph (peak 20) / gust 32 / NW | 66°F / 66°F | 0% none | HIGH WIND GUSTY ROOF TBD | HIGH | 45.5 → 47.5 | NWS + Open-Meteo | Sat 11/28 1:43 PM PT"
   },
   {
    "espn_event_id": "401873093",
@@ -1033,14 +1036,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Sat 11/28 12:45 PM PT",
-   "pulled_at_iso": "2026-11-28T20:45:33Z",
+   "pulled_at": "Sat 11/28 1:43 PM PT",
+   "pulled_at_iso": "2026-11-28T21:43:05Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 11/29 1:05 PM PT | SoFi Stadium | INDOOR – weather N/A | — | — | — | INDOOR | HIGH | 45.5 → 35.5 | — | Sat 11/28 12:45 PM PT"
+   "card": "Sun 11/29 1:05 PM PT | SoFi Stadium | INDOOR – weather N/A | — | — | — | INDOOR | HIGH | 45.5 → 35.5 | — | Sat 11/28 1:43 PM PT"
   },
   {
    "espn_event_id": "401873092",
@@ -1108,13 +1111,13 @@
    },
    "weather": {
     "source": "NWS",
-    "issued": "2026-11-28T11:06:42+00:00",
+    "issued": "2026-11-28T18:32:41+00:00",
     "wind_avg": 4,
     "wind_peak": 5,
     "gust": 12,
     "dir": "ESE",
     "dir_at_kick": "ESE",
-    "temp": 77,
+    "temp": 76,
     "feels": 75,
     "precip_chance": 0,
     "precip_in": 0,
@@ -1127,30 +1130,30 @@
       "wind": 5,
       "gust": 12,
       "dir": "ESE",
-      "temp": 77,
-      "feels": 77,
+      "temp": 76,
+      "feels": 76,
       "pop": 0,
       "wx": "Partly Sunny"
      },
      {
       "t": "2026-11-29T22:00:00Z",
       "wind": 5,
-      "gust": 9,
+      "gust": 10,
       "dir": "ESE",
       "temp": 78,
       "feels": 78,
       "pop": 0,
-      "wx": "Partly Sunny"
+      "wx": "Mostly Sunny"
      },
      {
       "t": "2026-11-29T23:00:00Z",
       "wind": 5,
-      "gust": 7,
-      "dir": "ESE",
-      "temp": 77,
-      "feels": 77,
+      "gust": 8,
+      "dir": "E",
+      "temp": 76,
+      "feels": 76,
       "pop": 0,
-      "wx": "Partly Sunny"
+      "wx": "Mostly Sunny"
      },
      {
       "t": "2026-11-30T00:00:00Z",
@@ -1160,7 +1163,7 @@
       "temp": 75,
       "feels": 75,
       "pop": 0,
-      "wx": "Mostly Sunny"
+      "wx": "Partly Sunny"
      }
     ]
    },
@@ -1169,11 +1172,11 @@
     "issued": null,
     "wind_avg": 4,
     "wind_peak": 5,
-    "gust": 11,
+    "gust": 12,
     "dir": "ESE",
     "dir_at_kick": "ESE",
     "temp": 77,
-    "feels": 68,
+    "feels": 67,
     "precip_chance": 0,
     "precip_in": 0,
     "snow_in": 0,
@@ -1183,17 +1186,17 @@
      {
       "t": "2026-11-29T21:00:00Z",
       "wind": 5,
-      "gust": 11,
+      "gust": 12,
       "dir": "ESE",
       "temp": 78,
-      "feels": 73,
+      "feels": 72,
       "pop": 0,
       "wx": ""
      },
      {
       "t": "2026-11-29T22:00:00Z",
-      "wind": 5,
-      "gust": 8,
+      "wind": 4,
+      "gust": 9,
       "dir": "ESE",
       "temp": 79,
       "feels": 73,
@@ -1204,9 +1207,9 @@
       "t": "2026-11-29T23:00:00Z",
       "wind": 3,
       "gust": 8,
-      "dir": "ESE",
-      "temp": 79,
-      "feels": 74,
+      "dir": "SSE",
+      "temp": 77,
+      "feels": 72,
       "pop": 0,
       "wx": ""
      },
@@ -1214,9 +1217,9 @@
       "t": "2026-11-30T00:00:00Z",
       "wind": 3,
       "gust": 3,
-      "dir": "N",
-      "temp": 74,
-      "feels": 68,
+      "dir": "WNW",
+      "temp": 73,
+      "feels": 67,
       "pop": 0,
       "wx": ""
      }
@@ -1232,13 +1235,13 @@
     "NWS",
     "Open-Meteo"
    ],
-   "pulled_at": "Sat 11/28 7:44 AM PT",
-   "pulled_at_iso": "2026-11-28T15:44:56Z",
+   "pulled_at": "Sat 11/28 1:43 PM PT",
+   "pulled_at_iso": "2026-11-28T21:43:05Z",
    "error": null,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 11/29 1:25 PM PT | State Farm Stadium | ROOF TBD | 4 mph (peak 5) / gust 12 / ESE | 77°F / 75°F | 0% none | CALM ROOF TBD | HIGH | 47.5 → 41.5 | NWS + Open-Meteo | Sat 11/28 7:44 AM PT"
+   "card": "Sun 11/29 1:25 PM PT | State Farm Stadium | ROOF TBD | 4 mph (peak 5) / gust 12 / ESE | 76°F / 75°F | 0% none | CALM ROOF TBD | HIGH | 47.5 → 41.5 | NWS + Open-Meteo | Sat 11/28 1:43 PM PT"
   },
   {
    "espn_event_id": "401873091",
@@ -1256,8 +1259,8 @@
     "open": 46.5,
     "open_source": "ESPN",
     "first_seen": 46.5,
-    "prev": 43.5,
-    "now": 42.5,
+    "prev": 42.5,
+    "now": 41.5,
     "spread": "SEA -1.5",
     "book": "Draft Kings",
     "history": [
@@ -1288,6 +1291,10 @@
      {
       "t": "2026-11-27T22:55:01Z",
       "total": 42.5
+     },
+     {
+      "t": "2026-11-28T21:43:05Z",
+      "total": 41.5
      }
     ]
    },
@@ -1298,16 +1305,16 @@
    },
    "weather": {
     "source": "NWS",
-    "issued": "2026-11-28T12:25:26+00:00",
+    "issued": "2026-11-28T20:31:51+00:00",
     "wind_avg": 17,
-    "wind_peak": 17,
+    "wind_peak": 18,
     "gust": 32,
-    "dir": "S",
-    "dir_at_kick": "S",
+    "dir": "SSE",
+    "dir_at_kick": "SSE",
     "temp": 64,
     "feels": 64,
-    "precip_chance": 98,
-    "precip_in": 0.07,
+    "precip_chance": 90,
+    "precip_in": 0.05,
     "snow_in": 0,
     "precip_type": "rain",
     "heavy_text": false,
@@ -1315,41 +1322,41 @@
      {
       "t": "2026-11-29T21:00:00Z",
       "wind": 17,
-      "gust": 32,
-      "dir": "S",
+      "gust": 29,
+      "dir": "SSE",
       "temp": 65,
       "feels": 65,
-      "pop": 30,
-      "wx": "Chance Light Rain"
+      "pop": 64,
+      "wx": "Light Rain Likely"
      },
      {
       "t": "2026-11-29T22:00:00Z",
-      "wind": 17,
-      "gust": 32,
-      "dir": "S",
+      "wind": 18,
+      "gust": 31,
+      "dir": "SSE",
       "temp": 64,
       "feels": 64,
-      "pop": 65,
+      "pop": 60,
       "wx": "Light Rain Likely"
      },
      {
       "t": "2026-11-29T23:00:00Z",
       "wind": 17,
       "gust": 32,
-      "dir": "S",
+      "dir": "SSE",
       "temp": 64,
       "feels": 64,
-      "pop": 73,
+      "pop": 58,
       "wx": "Light Rain Likely"
      },
      {
       "t": "2026-11-30T00:00:00Z",
       "wind": 16,
-      "gust": 29,
+      "gust": 30,
       "dir": "S",
       "temp": 64,
       "feels": 64,
-      "pop": 98,
+      "pop": 90,
       "wx": "Light Rain"
      }
     ]
@@ -1357,14 +1364,14 @@
    "weather_backup": {
     "source": "Open-Meteo",
     "issued": null,
-    "wind_avg": 13,
-    "wind_peak": 14,
-    "gust": 26,
+    "wind_avg": 12,
+    "wind_peak": 13,
+    "gust": 23,
     "dir": "SE",
     "dir_at_kick": "SE",
     "temp": 59,
-    "feels": 53,
-    "precip_chance": 41,
+    "feels": 54,
+    "precip_chance": 42,
     "precip_in": 0.03,
     "snow_in": 0,
     "precip_type": "rain",
@@ -1372,43 +1379,43 @@
     "hours": [
      {
       "t": "2026-11-29T21:00:00Z",
-      "wind": 14,
-      "gust": 26,
+      "wind": 11,
+      "gust": 22,
       "dir": "SE",
       "temp": 58,
-      "feels": 53,
-      "pop": 21,
+      "feels": 54,
+      "pop": 17,
       "wx": ""
      },
      {
       "t": "2026-11-29T22:00:00Z",
       "wind": 12,
-      "gust": 22,
-      "dir": "SSE",
+      "gust": 21,
+      "dir": "SE",
       "temp": 59,
-      "feels": 55,
-      "pop": 20,
+      "feels": 56,
+      "pop": 42,
       "wx": ""
      },
      {
       "t": "2026-11-29T23:00:00Z",
-      "wind": 14,
-      "gust": 24,
+      "wind": 13,
+      "gust": 23,
       "dir": "SSE",
       "temp": 60,
-      "feels": 56,
+      "feels": 57,
       "pop": 30,
       "wx": ""
      },
      {
       "t": "2026-11-30T00:00:00Z",
-      "wind": 11,
-      "gust": 22,
+      "wind": 10,
+      "gust": 20,
       "dir": "SE",
       "temp": 59,
-      "feels": 57,
-      "pop": 41,
-      "wx": ""
+      "feels": 56,
+      "pop": 39,
+      "wx": "Rain"
      }
     ]
    },
@@ -1416,24 +1423,26 @@
    "tags": [
     "WINDY",
     "GUSTY",
+    "SOURCES DISAGREE",
     "PRICED IN"
    ],
-   "sources_disagree": false,
+   "sources_disagree": true,
    "sources": [
     "NWS",
     "Open-Meteo"
    ],
-   "pulled_at": "Sat 11/28 7:44 AM PT",
-   "pulled_at_iso": "2026-11-28T15:44:56Z",
+   "pulled_at": "Sat 11/28 1:43 PM PT",
+   "pulled_at_iso": "2026-11-28T21:43:05Z",
    "error": null,
+   "disagree_detail": "NWS 17 mph vs Open-Meteo 12 mph sustained",
    "weather_game": true,
-   "edge_rerun_needed": false,
+   "edge_rerun_needed": true,
    "odds_display": {
-    "now": "O/U 42.5",
-    "before": "O/U 43.5",
+    "now": "O/U 41.5",
+    "before": "O/U 42.5",
     "changed": true
    },
-   "card": "Sun 11/29 1:25 PM PT | Levi's Stadium | OPEN-AIR | 17 mph (peak 17) / gust 32 / S | 64°F / 64°F | 98% rain 0.07\" | WINDY GUSTY PRICED IN | HIGH | 46.5 → 42.5 | NWS + Open-Meteo | Sat 11/28 7:44 AM PT"
+   "card": "Sun 11/29 1:25 PM PT | Levi's Stadium | OPEN-AIR | 17 mph (peak 18) / gust 32 / SSE [Open-Meteo 12] | 64°F / 64°F | 90% rain 0.05\" | WINDY GUSTY SOURCES DISAGREE PRICED IN | HIGH | 46.5 → 41.5 | NWS + Open-Meteo | Sat 11/28 1:43 PM PT"
   },
   {
    "espn_event_id": "401873086",
@@ -1493,16 +1502,16 @@
    },
    "weather": {
     "source": "NWS",
-    "issued": "2026-11-28T08:01:14+00:00",
-    "wind_avg": 9,
-    "wind_peak": 10,
-    "gust": 20,
+    "issued": "2026-11-28T20:16:29+00:00",
+    "wind_avg": 8,
+    "wind_peak": 9,
+    "gust": 17,
     "dir": "S",
-    "dir_at_kick": "SE",
+    "dir_at_kick": "S",
     "temp": 48,
     "feels": 43,
-    "precip_chance": 100,
-    "precip_in": 0.14,
+    "precip_chance": 99,
+    "precip_in": 0.16,
     "snow_in": 0,
     "precip_type": "rain",
     "heavy_text": false,
@@ -1510,65 +1519,75 @@
      {
       "t": "2026-11-30T01:00:00Z",
       "wind": 9,
-      "gust": 18,
-      "dir": "SE",
-      "temp": 47,
+      "gust": 17,
+      "dir": "S",
+      "temp": 48,
       "feels": 43,
-      "pop": 100,
+      "pop": 99,
       "wx": "Light Rain"
      },
      {
       "t": "2026-11-30T02:00:00Z",
       "wind": 9,
-      "gust": 18,
+      "gust": 17,
       "dir": "S",
       "temp": 48,
-      "feels": 43,
-      "pop": 100,
+      "feels": 44,
+      "pop": 98,
       "wx": "Light Rain"
      },
      {
       "t": "2026-11-30T03:00:00Z",
-      "wind": 9,
-      "gust": 18,
+      "wind": 8,
+      "gust": 15,
       "dir": "S",
       "temp": 48,
-      "feels": 43,
-      "pop": 100,
-      "wx": "Light Rain"
+      "feels": 44,
+      "pop": 67,
+      "wx": "Light Rain Likely"
      },
      {
       "t": "2026-11-30T04:00:00Z",
-      "wind": 10,
-      "gust": 20,
+      "wind": 8,
+      "gust": 15,
       "dir": "S",
-      "temp": 47,
-      "feels": 43,
-      "pop": 100,
-      "wx": "Light Rain"
+      "temp": 48,
+      "feels": 44,
+      "pop": 66,
+      "wx": "Light Rain Likely"
      }
     ]
    },
    "weather_backup": {
     "source": "Open-Meteo",
     "issued": null,
-    "wind_avg": 15,
-    "wind_peak": 18,
-    "gust": 34,
+    "wind_avg": 17,
+    "wind_peak": 20,
+    "gust": 38,
     "dir": "SSE",
     "dir_at_kick": "SSE",
-    "temp": 49,
-    "feels": 40,
+    "temp": 48,
+    "feels": 38,
     "precip_chance": 100,
-    "precip_in": 0.48,
+    "precip_in": 0.11,
     "snow_in": 0,
     "precip_type": "rain",
     "heavy_text": false,
     "hours": [
      {
       "t": "2026-11-30T01:00:00Z",
-      "wind": 18,
-      "gust": 34,
+      "wind": 20,
+      "gust": 38,
+      "dir": "SSE",
+      "temp": 48,
+      "feels": 38,
+      "pop": 100,
+      "wx": "Rain"
+     },
+     {
+      "t": "2026-11-30T02:00:00Z",
+      "wind": 15,
+      "gust": 32,
       "dir": "SSE",
       "temp": 48,
       "feels": 40,
@@ -1576,34 +1595,24 @@
       "wx": "Rain"
      },
      {
-      "t": "2026-11-30T02:00:00Z",
+      "t": "2026-11-30T03:00:00Z",
       "wind": 16,
       "gust": 32,
       "dir": "SSE",
-      "temp": 49,
-      "feels": 41,
-      "pop": 100,
-      "wx": "Rain"
-     },
-     {
-      "t": "2026-11-30T03:00:00Z",
-      "wind": 16,
-      "gust": 31,
-      "dir": "S",
-      "temp": 49,
-      "feels": 41,
-      "pop": 100,
+      "temp": 48,
+      "feels": 40,
+      "pop": 88,
       "wx": "Rain"
      },
      {
       "t": "2026-11-30T04:00:00Z",
-      "wind": 9,
-      "gust": 16,
-      "dir": "W",
+      "wind": 19,
+      "gust": 37,
+      "dir": "S",
       "temp": 49,
-      "feels": 44,
-      "pop": 100,
-      "wx": "Rain"
+      "feels": 40,
+      "pop": 77,
+      "wx": ""
      }
     ]
    },
@@ -1617,14 +1626,14 @@
     "NWS",
     "Open-Meteo"
    ],
-   "pulled_at": "Sat 11/28 7:44 AM PT",
-   "pulled_at_iso": "2026-11-28T15:44:56Z",
+   "pulled_at": "Sat 11/28 1:43 PM PT",
+   "pulled_at_iso": "2026-11-28T21:43:05Z",
    "error": null,
-   "disagree_detail": "NWS 9 mph vs Open-Meteo 15 mph sustained",
+   "disagree_detail": "NWS 8 mph vs Open-Meteo 17 mph sustained",
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 11/29 5:20 PM PT | Huntington Bank Field | OPEN-AIR | 9 mph (peak 10) / gust 20 / S [Open-Meteo 15] | 48°F / 43°F | 100% rain 0.14\" | CALM SOURCES DISAGREE | HIGH | 39.5 → 38.5 | NWS + Open-Meteo | Sat 11/28 7:44 AM PT"
+   "card": "Sun 11/29 5:20 PM PT | Huntington Bank Field | OPEN-AIR | 8 mph (peak 9) / gust 17 / S [Open-Meteo 17] | 48°F / 43°F | 99% rain 0.16\" | CALM SOURCES DISAGREE | HIGH | 39.5 → 38.5 | NWS + Open-Meteo | Sat 11/28 1:43 PM PT"
   },
   {
    "espn_event_id": "401873094",
@@ -1660,73 +1669,73 @@
    },
    "weather": {
     "source": "NWS",
-    "issued": "2026-11-28T06:41:06+00:00",
-    "wind_avg": 3,
-    "wind_peak": 3,
-    "gust": 9,
+    "issued": "2026-11-28T19:52:14+00:00",
+    "wind_avg": 2,
+    "wind_peak": 2,
+    "gust": 7,
     "dir": "N",
-    "dir_at_kick": "N",
-    "temp": 66,
+    "dir_at_kick": "NNW",
+    "temp": 67,
     "feels": 66,
-    "precip_chance": 25,
-    "precip_in": 0.08,
+    "precip_chance": 20,
+    "precip_in": 0.01,
     "snow_in": 0,
     "precip_type": "rain",
     "heavy_text": false,
     "hours": [
      {
       "t": "2026-12-01T01:00:00Z",
-      "wind": 3,
-      "gust": 9,
-      "dir": "N",
-      "temp": 67,
-      "feels": 67,
-      "pop": 25,
-      "wx": "Chance Showers And Thunderstorms"
+      "wind": 2,
+      "gust": 7,
+      "dir": "NNW",
+      "temp": 68,
+      "feels": 68,
+      "pop": 20,
+      "wx": "Isolated Rain Showers"
      },
      {
       "t": "2026-12-01T02:00:00Z",
-      "wind": 3,
-      "gust": 9,
+      "wind": 2,
+      "gust": 7,
       "dir": "N",
-      "temp": 66,
-      "feels": 66,
-      "pop": 25,
-      "wx": "Chance Showers And Thunderstorms"
+      "temp": 68,
+      "feels": 68,
+      "pop": 20,
+      "wx": "Isolated Rain Showers"
      },
      {
       "t": "2026-12-01T03:00:00Z",
-      "wind": 3,
-      "gust": 9,
+      "wind": 2,
+      "gust": 7,
       "dir": "N",
-      "temp": 66,
-      "feels": 66,
-      "pop": 25,
-      "wx": "Chance Showers And Thunderstorms"
+      "temp": 67,
+      "feels": 67,
+      "pop": 20,
+      "wx": "Isolated Rain Showers"
      },
      {
       "t": "2026-12-01T04:00:00Z",
-      "wind": 3,
-      "gust": 9,
+      "wind": 2,
+      "gust": 7,
       "dir": "NNE",
       "temp": 66,
       "feels": 66,
-      "pop": 25,
-      "wx": "Chance Showers And Thunderstorms"
+      "pop": 20,
+      "wx": "Isolated Rain Showers"
      }
     ]
    },
    "weather_backup": {
     "source": "Open-Meteo",
     "issued": null,
-    "wind_avg": 6,
-    "wind_peak": 7,
-    "gust": 11,
-    "dir": "NNW",
-    "dir_at_kick": "NNW",
+    "wind_avg": 8,
+    "wind_peak": 9,
+    "gust": 12,
+    "dir": "NNE",
+    "dir_at_kick": "NW",
     "temp": 67,
-    "feels": 68,
-    "precip_chance": 17,
+    "feels": 66,
+    "precip_chance": 20,
     "precip_in": 0,
     "snow_in": 0,
     "precip_type": "none",
@@ -1736,60 +1745,62 @@
       "t": "2026-12-01T01:00:00Z",
       "wind": 6,
       "gust": 9,
-      "dir": "NNW",
+      "dir": "NW",
       "temp": 68,
-      "feels": 70,
-      "pop": 17,
+      "feels": 72,
+      "pop": 20,
       "wx": ""
      },
      {
       "t": "2026-12-01T02:00:00Z",
-      "wind": 7,
-      "gust": 10,
+      "wind": 8,
+      "gust": 11,
       "dir": "NNW",
       "temp": 67,
       "feels": 69,
-      "pop": 17,
+      "pop": 20,
       "wx": ""
      },
      {
       "t": "2026-12-01T03:00:00Z",
-      "wind": 6,
-      "gust": 11,
+      "wind": 9,
+      "gust": 12,
       "dir": "N",
-      "temp": 67,
-      "feels": 69,
-      "pop": 17,
+      "temp": 66,
+      "feels": 67,
+      "pop": 20,
       "wx": ""
      },
      {
       "t": "2026-12-01T04:00:00Z",
-      "wind": 6,
-      "gust": 10,
+      "wind": 8,
+      "gust": 12,
       "dir": "NNE",
-      "temp": 66,
-      "feels": 68,
-      "pop": 17,
+      "temp": 65,
+      "feels": 66,
+      "pop": 20,
       "wx": ""
      }
     ]
    },
    "observation": null,
    "tags": [
-    "CALM"
+    "CALM",
+    "SOURCES DISAGREE"
    ],
-   "sources_disagree": false,
+   "sources_disagree": true,
    "sources": [
     "NWS",
     "Open-Meteo"
    ],
-   "pulled_at": "Sat 11/28 7:44 AM PT",
-   "pulled_at_iso": "2026-11-28T15:44:56Z",
+   "pulled_at": "Sat 11/28 1:43 PM PT",
+   "pulled_at_iso": "2026-11-28T21:43:05Z",
    "error": null,
+   "disagree_detail": "NWS 2 mph vs Open-Meteo 8 mph sustained",
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Mon 11/30 5:15 PM PT | Raymond James Stadium | OPEN-AIR | 3 mph (peak 3) / gust 9 / N | 66°F / 66°F | 25% rain 0.08\" | CALM | MEDIUM | 44.5 → 43.5 | NWS + Open-Meteo | Sat 11/28 7:44 AM PT"
+   "card": "Mon 11/30 5:15 PM PT | Raymond James Stadium | OPEN-AIR | 2 mph (peak 2) / gust 7 / N [Open-Meteo 8] | 67°F / 66°F | 20% rain 0.01\" | CALM SOURCES DISAGREE | MEDIUM | 44.5 → 43.5 | NWS + Open-Meteo | Sat 11/28 1:43 PM PT"
   },
   {
    "espn_event_id": "401873096",
@@ -1827,14 +1838,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Sat 11/28 12:45 PM PT",
-   "pulled_at_iso": "2026-11-28T20:45:33Z",
+   "pulled_at": "Sat 11/28 1:43 PM PT",
+   "pulled_at_iso": "2026-11-28T21:43:05Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Thu 12/3 5:15 PM PT | SoFi Stadium | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 47.5 → 44.5 | — | Sat 11/28 12:45 PM PT"
+   "card": "Thu 12/3 5:15 PM PT | SoFi Stadium | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 47.5 → 44.5 | — | Sat 11/28 1:43 PM PT"
   }
  ]
 }
