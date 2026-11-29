@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T02:49:20Z",
+ "updated": "2026-11-29T02:55:00Z",
  "reports": [
   {
    "espn_event_id": "401873087",
@@ -18,7 +18,8 @@
     "SportsbookReview line history 380083",
     "Fox Sports game odds",
     "ESPN gamecast 401873087 (injury list; no odds shown)",
-    "Footballguys weekly injury report (aggregator)"
+    "Footballguys weekly injury report (aggregator)",
+    "nfltraderumors.co NFL Transactions Sat 11/28 (11:06 AM ET)"
    ],
    "sources_unreachable": [
     "neworleanssaints.com/team/injury-report/week/REG-12 (fetch permission not granted)",
@@ -266,11 +267,11 @@
      "practice": "Wed FP (est.) · Thu FP · Fri FP",
      "estimated": false,
      "status": "Questionable",
-     "play_pct": 70,
+     "play_pct": 85,
      "type": "injury",
-     "note": "Thumb; on reserve/IR with 21-day window open - must be activated (deadline Sat ~1 PM PT) to play.",
-     "source": "neworleanssaints.com Friday injury report 11/27 (2:05 PM, both teams); A to Z Sports Bengals Fri report 11/27",
-     "pulled_at": "Fri 11/27 6:46 PM PT"
+     "note": "Thumb; ACTIVATED from IR Sat 11/28; full all week",
+     "source": "nfltraderumors.co NFL Transactions Sat 11/28 (11:06 AM ET)",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "CIN",
@@ -389,7 +390,12 @@
      "source": "ESPN gamecast 401873087 (lead, 11/26)",
      "pulled_at": "Thu 11/26 6:49 PM PT"
     }
-   ]
+   ],
+   "roster_moves": [
+    "CIN: activated WR Andrei Iosivas from IR; waived DB Russ Yeast",
+    "NO: elevated TE Treyton Welch from PS"
+   ],
+   "sat_update": "Sat 11/28 6:55 PM PT"
   },
   {
    "espn_event_id": "401873085",
@@ -412,7 +418,8 @@
     "ESPN gamecast 401873085 (DK odds, injury list)",
     "SportsbookReview line history 380082",
     "Fox Sports game odds",
-    "Footballguys weekly injury report (aggregator)"
+    "Footballguys weekly injury report (aggregator)",
+    "nfltraderumors.co NFL Transactions Sat 11/28 (11:06 AM ET)"
    ],
    "sources_unreachable": [
     "russellstreetreport.com Friday game-status post (client error)",
@@ -1026,7 +1033,12 @@
      "source": "ESPN injuries page only (not official)",
      "pulled_at": "Wed 11/25 7:10 PM PT"
     }
-   ]
+   ],
+   "roster_moves": [
+    "BAL: elevated DB Rayshawn Jenkins, DT David Olajiga; signed WR Gage Larvadain, TE Nick Vannett from PS",
+    "HOU: elevated LB Caleb Johnson from PS"
+   ],
+   "sat_update": "Sat 11/28 6:55 PM PT"
   },
   {
    "espn_event_id": "401873088",
@@ -1044,7 +1056,9 @@
     "bytewire.news 'Colts Rule Out Four vs Giants; Taylor-Britt, Ogletree Questionable' (Fri 7:38 PM ET; depth chart replacements)",
     "particle.news Colts Friday report summary (Fri evening)",
     "nfl.com/news 'Colts waive Daniel Jones, name Anthony Richardson new starting quarterback' (Nov 20)",
-    "foxsports.com NYG@IND game page (odds + starting QBs, viewed Fri evening)"
+    "foxsports.com NYG@IND game page (odds + starting QBs, viewed Fri evening)",
+    "nfltraderumors.co NFL Transactions Sat 11/28 (11:06 AM ET)",
+    "nfl.com news roundup Sat 11/28"
    ],
    "sources_unreachable": [
     "nfl.com/injuries/league/2026/REG12 (not attempted again; official report obtained via giants.com)",
@@ -1120,7 +1134,8 @@
     "Ogletree: bytewire practice section only had Thu (FP); official Fri shows DNP. Official used.",
     "colts.com Friday column blank at fetch while giants.com carried the full Friday report for both teams; giants.com used.",
     "Carter: Yahoo/SB Nation quotes Harbaugh 'seemed good today', particle quotes 'seemed OK' - same meaning, both say expected to play.",
-    "Alec Pierce: ESPN 'heel' vs Pierce describing partially torn Achilles (carried from Thu; not re-checked)."
+    "Alec Pierce: ESPN 'heel' vs Pierce describing partially torn Achilles (carried from Thu; not re-checked).",
+    "IND CB Kenneth Harris: NFLTR says waived Sat; NFL.com lists him as a game-day elevation. Unresolved - check inactives."
    ],
    "unknowns": [
     {
@@ -1407,12 +1422,12 @@
      "pos": "CB",
      "practice": "Wed FP · Thu FP · Fri FP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 70,
+     "status": "none",
+     "play_pct": 92,
      "type": "injury",
-     "note": "Groin; IR-designated for return, full all week, questionable - must be activated to 53 by Sat 1 PM PT to play",
-     "source": "giants.com official report (Colts section, Fri 11/27 4:00 PM ET)",
-     "pulled_at": "Fri 11/27 7:10 PM PT"
+     "note": "Groin; ACTIVATED from IR Sat 11/28 and removed from injury report (NFL.com)",
+     "source": "nfl.com news roundup Sat 11/28; nfltraderumors.co NFL Transactions Sat 11/28 (11:06 AM ET)",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "IND",
@@ -1544,7 +1559,12 @@
      "source": "ESPN injuries page only (not official)",
      "pulled_at": "Wed 11/25 7:10 PM PT"
     }
-   ]
+   ],
+   "roster_moves": [
+    "IND: activated CB Cam Taylor-Britt from IR; elevated RB Davon Booth; waived DB Kenneth Harris (NFLTR) - NFL.com lists Harris as game-day elevation (conflict)",
+    "NYG: elevated DB Raheem Layne, DE Dean Lowry from PS"
+   ],
+   "sat_update": "Sat 11/28 6:55 PM PT"
   },
   {
    "espn_event_id": "401873089",
@@ -1561,7 +1581,9 @@
     "sports.yahoo.com Athlon 'Jets Have a Lot of Maybe on Friday Injury Report' (Fri 6:21 PM UTC; Shepard PS, Page cut)",
     "lanacion.com.ar AP 'Jets rule out Omar Cooper Jr... Sweat and Onyemata close to return' (Fri)",
     "nbcsports.com Rotoworld Omar Cooper ruled out (Fri 15:53 UTC)",
-    "foxsports.com NYJ@MIA game page (odds + starting QBs, viewed Fri evening)"
+    "foxsports.com NYJ@MIA game page (odds + starting QBs, viewed Fri evening)",
+    "nfltraderumors.co NFL Transactions Sat 11/28 (11:06 AM ET)",
+    "nfl.com news roundup Sat 11/28"
    ],
    "sources_unreachable": [
     "newyorkjets.com/team/injury-report/week/REG-12 (permission request timed out)",
@@ -1593,7 +1615,8 @@
     "MIA DL: Sieler, J. Phillips, Biggers all IR (McGraw now full)",
     "MIA secondary: Brents Out; Trader full Fri; Simpson full",
     "MIA special teams: P Pinion Out (Jack Browning punts); LS Addington on report but full",
-    "NYJ DL: Onyemata + Sweat Questionable (IR return), H. Phillips Questionable (LP), Ossai full Fri"
+    "NYJ DL: Onyemata + Sweat Questionable (IR return), H. Phillips Questionable (LP), Ossai full Fri",
+    "NYJ DL: Onyemata now OUT (Sat downgrade); Sweat activated, Phillips Q"
    ],
    "replacements": [
     {
@@ -1658,12 +1681,12 @@
      "pos": "DT",
      "practice": "Wed FP (est.) · Thu FP · Fri FP",
      "estimated": true,
-     "status": "Questionable",
-     "play_pct": 75,
+     "status": "Out",
+     "play_pct": 0,
      "type": "injury",
-     "note": "Abdomen; IR-designated for return, full all week; must be activated by Sat 1 PM PT. Glenn: return would be 'huge impact'",
-     "source": "newyorkjets.com official 'Jets vs. Dolphins Week 12 Injury Report - Friday' (11/27) + AP via La Nacion (Fri)",
-     "pulled_at": "Fri 11/27 7:10 PM PT"
+     "note": "Abdomen; DOWNGRADED TO OUT Sat 11/28 (NFL.com)",
+     "source": "nfl.com news roundup Sat 11/28",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "NYJ",
@@ -1672,11 +1695,11 @@
      "practice": "Wed FP (est.) · Thu FP · Fri FP",
      "estimated": true,
      "status": "Questionable",
-     "play_pct": 75,
+     "play_pct": 85,
      "type": "injury",
-     "note": "Knee; IR-designated for return, full all week; must be activated by Sat 1 PM PT. Out since Week 7",
-     "source": "newyorkjets.com official 'Jets vs. Dolphins Week 12 Injury Report - Friday' (11/27) + AP via La Nacion (Fri)",
-     "pulled_at": "Fri 11/27 7:10 PM PT"
+     "note": "Knee; ACTIVATED from IR Sat 11/28; full all week",
+     "source": "nfltraderumors.co NFL Transactions Sat 11/28 (11:06 AM ET)",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "NYJ",
@@ -1828,11 +1851,11 @@
      "practice": "Wed LP · Thu LP (est.) · Fri LP",
      "estimated": true,
      "status": "Questionable",
-     "play_pct": 45,
+     "play_pct": 60,
      "type": "injury",
-     "note": "Hamstring; on IR with 21-day window open, questionable - could be activated to fill final roster spot (Yahoo), deadline Sat 1 PM PT",
-     "source": "newyorkjets.com official 'Jets vs. Dolphins Week 12 Injury Report - Friday' (11/27) (Dolphins section) + Yahoo 'Dolphins Final Week 12 Injury Report' (Fri 9:45 PM UTC)",
-     "pulled_at": "Fri 11/27 7:10 PM PT"
+     "note": "Hamstring; ACTIVATED from IR Sat 11/28; LP all week",
+     "source": "nfltraderumors.co NFL Transactions Sat 11/28 (11:06 AM ET)",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "MIA",
@@ -1990,7 +2013,12 @@
      "source": "ESPN injuries page only (not official)",
      "pulled_at": "Wed 11/25 7:10 PM PT"
     }
-   ]
+   ],
+   "roster_moves": [
+    "NYJ: DL David Onyemata downgraded to OUT; activated DT T'Vondre Sweat from IR",
+    "MIA: activated LB Ronnie Harrison Jr. from IR; elevated DT Matthew Butler, K Daniel Carlson from PS"
+   ],
+   "sat_update": "Sat 11/28 6:55 PM PT"
   },
   {
    "espn_event_id": "401873084",
@@ -2004,7 +2032,9 @@
     "vikings.com 'Final Vikings Against Falcons Injury Report Week 12 2026' (official, Fri 11/27 1:45 PM) - MIN + ATL Wed/Thu/Fri + game statuses",
     "cbssports.com 'Vikings' Kyler Murray: Will back up Cousins against Atlanta' (Fri 11/27 4:54 PM ET, citing Star Tribune Emily Leiker)",
     "mprnews.org O'Connell names Cousins starter (11/13; Cousins reacquired from LV at deadline)",
-    "teamrankings.com ATL@MIN Week 12 matchup (odds)"
+    "teamrankings.com ATL@MIN Week 12 matchup (odds)",
+    "nfltraderumors.co NFL Transactions Sat 11/28 (11:06 AM ET)",
+    "nfl.com news roundup Sat 11/28"
    ],
    "sources_unreachable": [
     "nfl.com/injuries (not attempted after Thu timeout)",
@@ -2088,6 +2118,10 @@
     {
      "what": "Weekend roster moves/elevations",
      "known_by": "Sat 11/28 1:00 PM PT"
+    },
+    {
+     "what": "Blake Cashman (back, added Sat) status",
+     "known_by": "Sun 11/29 8:30 AM PT inactives"
     }
    ],
    "players": [
@@ -2454,8 +2488,26 @@
      "note": "IR; aggregator only",
      "source": "sicscore.com Week 12 preview (Nov 26)",
      "pulled_at": "Thu 11/26 6:45 PM PT"
+    },
+    {
+     "team": "MIN",
+     "player": "Blake Cashman",
+     "pos": "LB",
+     "practice": "added Sat",
+     "estimated": false,
+     "status": "Questionable",
+     "play_pct": 50,
+     "type": "injury",
+     "note": "Back; ADDED to report as Questionable Sat 11/28 (NFL.com)",
+     "source": "nfl.com news roundup Sat 11/28",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     }
-   ]
+   ],
+   "roster_moves": [
+    "MIN: LB Blake Cashman (back) added as Questionable; elevated G Henry Byrd, LB Kenny Dyson",
+    "ATL: elevated G Kam Dewberry, RB Jam Miller; signed DB Delarrin Turner-Yell from PS; waived QB Tua Tagovailoa (NFLTR, no detail)"
+   ],
+   "sat_update": "Sat 11/28 6:55 PM PT"
   },
   {
    "espn_event_id": "401873090",
@@ -2473,7 +2525,8 @@
     "blackandteal.com Jaguars rule out Tuten and Washington (Fri 11/27 1:20 PM PT)",
     "nbcsports.com Jaguars rule out Tuten (Fri 11/27 12:56 PM PT)",
     "tennesseetitans.com + jaguars.com official injury-report pages (Wed/Thu only; Fri column still blank at fetch)",
-    "foxsports.com TEN@JAX odds tab (Fri 11/27 evening)"
+    "foxsports.com TEN@JAX odds tab (Fri 11/27 evening)",
+    "nfltraderumors.co NFL Transactions Sat 11/28 (11:06 AM ET)"
    ],
    "sources_unreachable": [
     "Official Friday practice-participation table (team-site report pages show Fri column blank; jaguars.com/team/injury-report/week/REG-12 permission timed out)",
@@ -2995,7 +3048,12 @@
      "source": "ESPN injuries page only (not official)",
      "pulled_at": "Wed 11/25 7:10 PM PT"
     }
-   ]
+   ],
+   "roster_moves": [
+    "TEN: elevated DB Erick Hallett, K Matthew Wright (NFLTR also lists Wright as PS signing - conflict); released WR Jason Brownlee from PS",
+    "JAX: elevated WR Austin Trammell from PS"
+   ],
+   "sat_update": "Sat 11/28 6:55 PM PT"
   },
   {
    "espn_event_id": "401873093",
@@ -3015,7 +3073,9 @@
     "sports.yahoo.com SB Nation Patriots-Chargers Friday injury report (Fri 11/27)",
     "kalshi.com/matchups/nfl/chargers-vs-patriots (Fri 11/27 ~6:45 PM PT)",
     "news.sportsinteraction.com Patriots-Chargers odds article",
-    "winnersandwhiners.com (BetRivers, 11/24)"
+    "winnersandwhiners.com (BetRivers, 11/24)",
+    "Boston Globe - Patriots place A.J. Brown on IR (Sat 11/28 6:01 PM ET)",
+    "nfltraderumors.co NFL Transactions Sat 11/28 (11:06 AM ET)"
    ],
    "sources_unreachable": [
     "espn.com/nfl/odds/_/gameId/401873093 (fetch permission timed out)",
@@ -3307,12 +3367,12 @@
      "pos": "WR",
      "practice": "Wed DNP · Thu DNP · Fri DNP",
      "estimated": false,
-     "status": "Out",
+     "status": "IR",
      "play_pct": 0,
      "type": "injury",
-     "note": "Hamstring",
-     "source": "chargers.com official injury report page (Wk12, Fri 11/27, both teams); nfl.com/injuries Wk12 (Fri 11/27); boston.com 11/27",
-     "pulled_at": "Fri 11/27 6:50 PM PT"
+     "note": "Hamstring; placed on IR Sat 11/28 (2nd stint); earliest return Dec 27 vs NYJ",
+     "source": "Boston Globe Sat 11/28 6:01 PM ET; nfltraderumors.co NFL Transactions Sat 11/28 (11:06 AM ET)",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "NE",
@@ -3349,9 +3409,9 @@
      "status": "Questionable",
      "play_pct": 30,
      "type": "injury",
-     "note": "Knee; added after missing Thanksgiving practice; reportedly fell out of starting lineup. Not shown on chargers.com Fri table",
-     "source": "nfl.com/injuries Wk12 (Fri 11/27); sports.yahoo.com (SB Nation) Fri 11/27; boston.com 11/27",
-     "pulled_at": "Fri 11/27 6:50 PM PT"
+     "note": "Knee; DNP Thu/Fri; NE elevated DT Eric Gregory Sat as insurance",
+     "source": "Boston Globe Sat 11/28 6:01 PM ET",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "NE",
@@ -3373,11 +3433,11 @@
      "practice": "Wed LP · Thu LP · Fri LP",
      "estimated": false,
      "status": "Questionable",
-     "play_pct": 55,
+     "play_pct": 75,
      "type": "injury",
-     "note": "Hamstring; IR return window open, expected to travel; needs activation by Sat 1 PM PT",
-     "source": "chargers.com official injury report page (Wk12, Fri 11/27, both teams); nfl.com/injuries Wk12 (Fri 11/27); boston.com 11/27",
-     "pulled_at": "Fri 11/27 6:50 PM PT"
+     "note": "Hamstring; ACTIVATED from IR Sat 11/28 - likely first action since Oct 18",
+     "source": "Boston Globe Sat 11/28 6:01 PM ET; nfltraderumors.co NFL Transactions Sat 11/28 (11:06 AM ET)",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "NE",
@@ -3574,7 +3634,12 @@
      "source": "ESPN injuries page only (not official)",
      "pulled_at": "Wed 11/25 7:10 PM PT"
     }
-   ]
+   ],
+   "roster_moves": [
+    "NE: WR A.J. Brown to IR; G Alijah Vera-Tucker activated from IR; DT Eric Gregory elevated (Barmore insurance)",
+    "LAC: elevated LB Andre Carter, DB Kyu Blu Kelly from PS"
+   ],
+   "sat_update": "Sat 11/28 6:55 PM PT"
   },
   {
    "espn_event_id": "401873092",
@@ -3593,7 +3658,8 @@
     "commanders.com Wk12 injury report article (Wed/Thu only)",
     "azcardinals.com 'Injury Report: Week 12 vs Commanders' (Thu article)",
     "espn.com/nfl/odds/_/gameId/401873092 (DK)",
-    "kalshi.com/matchups/nfl/commanders-vs-cardinals"
+    "kalshi.com/matchups/nfl/commanders-vs-cardinals",
+    "nfltraderumors.co NFL Transactions Sat 11/28 (11:06 AM ET)"
    ],
    "sources_unreachable": [
     "hogshaven.com Friday injury report (robots disallowed)",
@@ -4242,7 +4308,12 @@
      "source": "espn.com/nfl/injuries (lead tier, not nfl.com official)",
      "pulled_at": "Wed 11/25 ~7:00 PM PT"
     }
-   ]
+   ],
+   "roster_moves": [
+    "ARI: elevated WR Zay Jones from PS",
+    "WSH: waived DT D.J. Davidson from reserve/retired"
+   ],
+   "sat_update": "Sat 11/28 6:55 PM PT"
   },
   {
    "espn_event_id": "401873091",
@@ -4266,7 +4337,8 @@
     "si.com/betting Purdy update odds shift (11/27 5:42 PM ET, DK)",
     "rotowire.com Week 12 biggest line moves (11/27 5:52 PM ET, BetMGM)",
     "vegasinsider.com Week 12 odds (upd 11/26-27)",
-    "foxsports.com Mac Jones preview"
+    "foxsports.com Mac Jones preview",
+    "nfltraderumors.co NFL Transactions Sat 11/28 (11:06 AM ET)"
    ],
    "sources_unreachable": [
     "espn.com/nfl/game/_/gameId/401873091 (fetch permission not answered)",
@@ -4630,11 +4702,11 @@
      "practice": "Wed LP · Thu FP · Fri FP",
      "estimated": false,
      "status": "Questionable",
-     "play_pct": 60,
+     "play_pct": 75,
      "type": "injury",
-     "note": "Knee; on IR with practice window - activation decision Saturday (Shanahan); RT candidate for McKivitz",
-     "source": "49ers.com 'Brock Purdy OUT, Mac Jones to start' practice report (Fri 11/27 3:51 PM) - official",
-     "pulled_at": "Fri 11/27 6:50 PM PT"
+     "note": "Knee; ACTIVATED from IR Sat 11/28",
+     "source": "nfltraderumors.co NFL Transactions Sat 11/28 (11:06 AM ET)",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "SF",
@@ -4987,7 +5059,12 @@
      "source": "espn.com/nfl/injuries (lead tier, not nfl.com official)",
      "pulled_at": "Wed 11/25 ~7:00 PM PT"
     }
-   ]
+   ],
+   "roster_moves": [
+    "SF: activated T Austen Pleasants from IR; waived LB Tatum Bethune",
+    "SEA: elevated RB Velus Jones from PS"
+   ],
+   "sat_update": "Sat 11/28 6:55 PM PT"
   },
   {
    "espn_event_id": "401873086",
@@ -5004,13 +5081,16 @@
     "brownsnation.com 3 Browns questionable (11/27, Ruiter)",
     "247sports.com Browns rule out player (Fri, Monken quotes)",
     "rotowire.com Week 12 biggest line moves (11/27 5:52 PM ET, BetMGM)",
-    "vegasinsider.com Week 12 odds (upd 11/26-27)"
+    "vegasinsider.com Week 12 odds (upd 11/26-27)",
+    "nfltraderumors.co NFL Transactions Sat 11/28 (11:06 AM ET)",
+    "dicecitysports.com Raiders roster moves (Sat 11/28 6:21 PM ET)"
    ],
    "sources_unreachable": [
     "reviewjournal.com Bowers article (client error)",
     "silverandblackpride.com injury article (robots disallowed)",
     "nfl.com/injuries (not fetched)",
-    "espn.com odds page (not fetched this run)"
+    "espn.com odds page (not fetched this run)",
+    "reviewjournal.com Raiders IR story (client error Sat)"
    ],
    "line_before": "Opener CLE -5 / 41 (VegasInsider); ESPN-DK shows opener CLE -2.5 / 39.5 (conflict)",
    "line_now": "CLE -4.5 / O/U 41.5 (BetMGM via RotoWire, Fri 11/27 5:52 PM ET); Hard Rock CLE -4.5 / 40 (VegasInsider). 97% of spread money on LV (RotoWire).",
@@ -5092,9 +5172,9 @@
      "status": "Questionable",
      "play_pct": 50,
      "type": "injury",
-     "note": "Ankle (hurt Wk 10, missed Wk 11); DNP Fri (Kubiak wouldn't say if rest), heavily taped Thu; Kubiak: 'doing everything we can to get him ready'; bye next week won't factor",
-     "source": "raiders.com Raiders-Browns Week 12 injury report (Fri 11/27 1:45 PM) - official, both teams + ESPN/ABC7 11/27",
-     "pulled_at": "Fri 11/27 6:50 PM PT"
+     "note": "Ankle; still Questionable Sat; Kubiak optimistic (DCS); DNP Fri. Raiders signed TE Carter Runyon as insurance",
+     "source": "dicecitysports.com Raiders roster moves (Sat 11/28 6:21 PM ET)",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "LV",
@@ -5128,12 +5208,12 @@
      "pos": "DT",
      "practice": "Wed DNP · Thu DNP · Fri DNP",
      "estimated": false,
-     "status": "Out",
+     "status": "IR",
      "play_pct": 0,
      "type": "injury",
-     "note": "Knee",
-     "source": "raiders.com Raiders-Browns Week 12 injury report (Fri 11/27 1:45 PM) - official, both teams",
-     "pulled_at": "Fri 11/27 6:50 PM PT"
+     "note": "Knee; placed on IR Sat 11/28",
+     "source": "nfltraderumors.co NFL Transactions Sat 11/28 (11:06 AM ET); dicecitysports.com Raiders roster moves (Sat 11/28 6:21 PM ET)",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "LV",
@@ -5141,12 +5221,12 @@
      "pos": "G",
      "practice": "Wed - · Thu - · Fri LP",
      "estimated": false,
-     "status": "Out",
+     "status": "IR",
      "play_pct": 0,
      "type": "injury",
-     "note": "Achilles - hurt in Fri practice, 'potentially serious' (FOX); had lost RG job to rookie Trey Zuhn III",
-     "source": "raiders.com Raiders-Browns Week 12 injury report (Fri 11/27 1:45 PM) - official, both teams + foxsports.com 11/27",
-     "pulled_at": "Fri 11/27 6:50 PM PT"
+     "note": "Achilles (hurt Fri practice); placed on IR Sat 11/28",
+     "source": "nfltraderumors.co NFL Transactions Sat 11/28 (11:06 AM ET); dicecitysports.com Raiders roster moves (Sat 11/28 6:21 PM ET)",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "LV",
@@ -5181,11 +5261,11 @@
      "practice": "Wed FP · Thu FP · Fri FP",
      "estimated": false,
      "status": "Questionable",
-     "play_pct": 60,
+     "play_pct": 80,
      "type": "injury",
-     "note": "Stinger; on IR, returned to practice - needs activation by Sat",
-     "source": "raiders.com Raiders-Browns Week 12 injury report (Fri 11/27 1:45 PM) - official, both teams",
-     "pulled_at": "Fri 11/27 6:50 PM PT"
+     "note": "Stinger; ACTIVATED from IR Sat 11/28 (DE per team; NFLTR says LB)",
+     "source": "nfltraderumors.co NFL Transactions Sat 11/28 (11:06 AM ET); dicecitysports.com Raiders roster moves (Sat 11/28 6:21 PM ET)",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "LV",
@@ -5272,11 +5352,11 @@
      "practice": "Wed LP · Thu LP (est.) · Fri LP",
      "estimated": false,
      "status": "Questionable",
-     "play_pct": 50,
+     "play_pct": 70,
      "type": "injury",
-     "note": "Hip; on IR (designated to return 11/24) - needs activation",
-     "source": "raiders.com Raiders-Browns Week 12 injury report (Fri 11/27 1:45 PM) - official, both teams",
-     "pulled_at": "Fri 11/27 6:50 PM PT"
+     "note": "Hip; ACTIVATED from IR Sat 11/28",
+     "source": "nfltraderumors.co NFL Transactions Sat 11/28 (11:06 AM ET)",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "CLE",
@@ -5512,7 +5592,12 @@
      "source": "espn.com/nfl/injuries (lead tier, not nfl.com official)",
      "pulled_at": "Wed 11/25 ~7:00 PM PT"
     }
-   ]
+   ],
+   "roster_moves": [
+    "LV: Keenan + Powers-Johnson to IR; DE Patrick Johnson activated; signed TE Carter Runyon, DT Chris Williams; elevated DT Brandon Cleveland, DE Anthony Goodlow; waived WR Cody White",
+    "CLE: activated RB Raheim Sanders from IR; elevated TE Zaire Mitchell-Paden, TE Carsen Ryan; waived RB Jaleel McLaughlin"
+   ],
+   "sat_update": "Sat 11/28 6:55 PM PT"
   },
   {
    "espn_event_id": "401873094",
@@ -5520,83 +5605,82 @@
    "home": "TB",
    "kickoff": "2026-12-01T01:15:00Z",
    "week": 12,
-   "pulled_at": "Fri 11/27 6:50 PM PT",
-   "pulled_iso": "2026-11-28T02:50:00Z",
+   "pulled_at": "Sat 11/28 6:55 PM PT",
+   "pulled_iso": "2026-11-29T02:55:00Z",
    "sources_checked": [
-    "buccaneers.com/news/buccaneers-panthers-injury-report-nov-27-week-12 (Fri 11/27 3:11 PM, official, both teams)",
-    "sports.yahoo.com Bucs Week 12 injury report - McMillan downgraded (11/28 1:15 AM UTC)",
-    "rotowire.com Week 12 biggest line moves (11/27 5:52 PM ET, BetMGM)",
-    "vegasinsider.com Week 12 odds (upd 11/26-27)"
+    "panthers.com Week 12 Saturday Injury Report (Sat 11/28 12:21 PM)",
+    "Bucs Wire via Yahoo - Buccaneers Week 12 injury report: three DBs ruled out (Sat 11/28 12:30 PM PT)",
+    "Pewter Report via Yardbarker - Bucs rule out 2 for MNF (Sat 11/28 5:21 PM ET)",
+    "Bucs Report via Yardbarker (Bowles quotes, Sat 11/28 2:58 PM ET)",
+    "PFT/NBC Sports - Bucs list Jalen McMillan questionable (Sat 11/28 3:44 PM ET)",
+    "Yahoo/Roundtable - Panthers final injury report (Sat 11/28 1:03 PM ET)",
+    "nfltraderumors.co NFL Transactions Sat 11/28 (11:06 AM ET)",
+    "nfl.com news roundup Sat 11/28",
+    "foxsports.com CAR-TB matchup odds (Sat 11/28)"
    ],
    "sources_unreachable": [
-    "panthers.com Friday report not fetched directly (CAR data from buccaneers.com joint table)",
-    "nfl.com/injuries (not fetched)",
-    "espn.com/nfl/game/_/gameId/401873094 (not fetched)"
+    "nfl.com/injuries (not fetched directly)",
+    "panthers.com full injury table (only article summary read)",
+    "espn.com game page (not fetched)"
    ],
-   "line_before": "TB -3 / O/U 43.5 (old report); opener TB -2.5 / 44.5, ML TB -140 (VegasInsider)",
-   "line_now": "TB -3 / O/U 43.5 (BetMGM via RotoWire, Fri 11/27 5:52 PM ET); 67% tickets / 74% money on TB.",
-   "line_moved_on_news": "No - TB -3 / 43.5 unchanged through Friday report (Winfield, Morrison DNP again).",
+   "line_before": "TB -3 / O/U 43.5 (Fri, BetMGM via RotoWire); opener TB -2.5 / 44.5",
+   "line_now": "TB -3 / O/U 43.5, ML TB -165 / CAR +140 (Fox Sports, Sat 11/28)",
+   "line_moved_on_news": "No - TB -3 / 43.5 held through Saturday final report (Winfield, Morrison, Hayes out; T. McMillan cleared).",
    "top3": [
     {
-     "player": "Antoine Winfield Jr.",
+     "player": "Antoine Winfield Jr. / Benjamin Morrison / Josh Hayes",
      "team": "TB",
-     "why": "S ankle, DNP Thu (est.) + DNP Fri - trending to miss 2nd straight game."
-    },
-    {
-     "player": "Benjamin Morrison / Jacob Parrish",
-     "team": "TB",
-     "why": "Morrison DNP/DNP (likely out); Parrish upgraded to FP Fri (likely plays)."
+     "why": "Three TB DBs OUT (Morrison placed on IR Sat) - thin secondary vs CAR passing game; Parrish (FP Fri) plays, Ayden Garnes likely active as depth."
     },
     {
      "player": "Tetairoa McMillan",
      "team": "CAR",
-     "why": "WR1 foot returned to LP Fri after projected DNP - trending toward playing."
+     "why": "WR1 (foot) CLEARED - no designation after LP Fri; removes the biggest CAR downside risk."
+    },
+    {
+     "player": "Bobby Okereke / Patrick Jones II",
+     "team": "CAR",
+     "why": "Both OUT - CAR LB/edge depth thin vs Bucky Irving run game."
     }
    ],
    "clusters": [
-    "TB secondary: Winfield DNP/DNP, Morrison DNP/DNP; Parrish FP; Hayes (IR window) FP",
-    "CAR LB: Okereke DNP/DNP, P. Jones DNP/DNP, Kuwatch DNP/DNP (illness), Phillips LP, Incoom (IR) LP",
-    "CAR TE: Evans LP (Achilles), Waller/Tremble/Franks LP",
+    "TB secondary: Winfield OUT, Morrison OUT (IR Sat), Hayes OUT (not activated)",
+    "CAR LB: Okereke OUT, P. Jones II OUT; Kuwatch back to FP Sat",
     "CAR OL: Moton IR (season), Christensen IR, Ekwonu not back"
    ],
    "replacements": [
     {
-     "out": "Antoine Winfield Jr. (S, if out)",
+     "out": "Antoine Winfield Jr. (S)",
      "replacement": "not named in sources",
-     "dropoff": "Moderate"
+     "dropoff": "Moderate - Pro Bowl-level S, 2nd straight miss"
     },
     {
-     "out": "Benjamin Morrison (CB, if out)",
-     "replacement": "Jacob Parrish (FP) / Josh Hayes if activated",
+     "out": "Benjamin Morrison (CB, IR)",
+     "replacement": "Jacob Parrish (FP Fri) / Ayden Garnes depth",
      "dropoff": "Small-moderate"
     },
     {
      "out": "Bobby Okereke (LB)",
      "replacement": "not named in sources",
-     "dropoff": "unknown"
+     "dropoff": "Already priced - 4th straight game missed"
     }
    ],
    "conflicts": [
-    "Trotter: buccaneers.com table Fri FP; Yahoo body/table LP (summary says FP). Official FP used.",
-    "Jalen McMillan injury: official 'knee'; Yahoo 'knee/calf'.",
-    "Opening line: VegasInsider TB -2.5/44.5 vs RotoWire (BetMGM) TB -3.5/44.5."
+    "SirVocea Dennis/Elijah Simmons: Pewter said 'set to play'; Bucs Wire (official-report summary) lists Dennis Questionable (DNP Sat). Bucs Wire used. Simmons no designation per Bucs Wire.",
+    "Jalen McMillan (TB) Fri practice: Pewter/Yahoo LP; Auman said full-go. Bucs Wire: LP Fri+Sat - used."
    ],
    "unknowns": [
     {
-     "what": "Game designations (Out/Doubtful/Questionable)",
-     "known_by": "Sat 11/28 PM PT (final report for Monday game)"
+     "what": "IR activations: J. McMillan, Rozeboom (TB); Brooks, Incoom (CAR) - all Questionable but still on IR",
+     "known_by": "Mon 11/30 1:00 PM PT (4 PM ET deadline)"
     },
     {
-     "what": "IR activations: J. McMillan, Rozeboom, Hayes (TB); Brooks, Incoom (CAR)",
-     "known_by": "Mon 11/30 1:00 PM PT (4 PM ET deadline)"
+     "what": "SirVocea Dennis (DNP Sat) status",
+     "known_by": "Mon 11/30 3:45 PM PT inactives"
     },
     {
      "what": "Inactives",
      "known_by": "Mon 11/30 3:45 PM PT (5:15 PM PT kickoff)"
-    },
-    {
-     "what": "Morrison/Parrish MRI results",
-     "known_by": "Sat 11/28"
     }
    ],
    "players": [
@@ -5604,14 +5688,14 @@
      "team": "TB",
      "player": "Antoine Winfield Jr.",
      "pos": "S",
-     "practice": "Thu DNP (est.) · Fri DNP",
+     "practice": "Thu DNP (est.) · Fri DNP · Sat DNP",
      "estimated": false,
-     "status": "none",
-     "play_pct": 20,
+     "status": "Out",
+     "play_pct": 0,
      "type": "injury",
-     "note": "Ankle; missed Wk 11; no game status yet (Sat)",
-     "source": "buccaneers.com Buccaneers-Panthers injury report Nov 27 (Fri 11/27 3:11 PM) - official, both teams; no game statuses until Sat",
-     "pulled_at": "Fri 11/27 6:50 PM PT"
+     "note": "Ankle; ruled OUT Sat (Bowles); 2nd straight miss",
+     "source": "Bucs Wire via Yahoo - Buccaneers Week 12 injury report: three DBs ruled out (Sat 11/28 12:30 PM PT); Pewter Report via Yardbarker - Bucs rule out 2 for MNF (Sat 11/28 5:21 PM ET)",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "TB",
@@ -5619,25 +5703,25 @@
      "pos": "CB",
      "practice": "Thu DNP (est.) · Fri DNP",
      "estimated": false,
-     "status": "none",
-     "play_pct": 20,
+     "status": "IR",
+     "play_pct": 0,
      "type": "injury",
-     "note": "Hamstring/back; no game status yet",
-     "source": "buccaneers.com Buccaneers-Panthers injury report Nov 27 (Fri 11/27 3:11 PM) - official, both teams; no game statuses until Sat",
-     "pulled_at": "Fri 11/27 6:50 PM PT"
+     "note": "Hamstring/back; ruled OUT, then placed on IR Sat 11/28",
+     "source": "nfltraderumors.co NFL Transactions Sat 11/28 (11:06 AM ET); nfl.com news roundup Sat 11/28",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "TB",
      "player": "Tez Johnson",
      "pos": "WR",
-     "practice": "Thu - · Fri DNP",
+     "practice": "Fri DNP · Sat FP",
      "estimated": false,
      "status": "none",
-     "play_pct": 60,
+     "play_pct": 92,
      "type": "illness",
-     "note": "Illness; new Fri",
-     "source": "buccaneers.com Buccaneers-Panthers injury report Nov 27 (Fri 11/27 3:11 PM) - official, both teams; no game statuses until Sat",
-     "pulled_at": "Fri 11/27 6:50 PM PT"
+     "note": "Illness; full Sat, no designation",
+     "source": "Bucs Wire via Yahoo - Buccaneers Week 12 injury report: three DBs ruled out (Sat 11/28 12:30 PM PT)",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "TB",
@@ -5646,11 +5730,11 @@
      "practice": "Thu LP (est.) · Fri FP",
      "estimated": false,
      "status": "none",
-     "play_pct": 85,
+     "play_pct": 92,
      "type": "injury",
-     "note": "Back; upgraded to full",
-     "source": "buccaneers.com Buccaneers-Panthers injury report Nov 27 (Fri 11/27 3:11 PM) - official, both teams; no game statuses until Sat",
-     "pulled_at": "Fri 11/27 6:50 PM PT"
+     "note": "Back; good to play (Bowles)",
+     "source": "Bucs Wire via Yahoo - Buccaneers Week 12 injury report: three DBs ruled out (Sat 11/28 12:30 PM PT); Pewter Report via Yardbarker - Bucs rule out 2 for MNF (Sat 11/28 5:21 PM ET)",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "TB",
@@ -5659,11 +5743,11 @@
      "practice": "Thu LP (est.) · Fri FP",
      "estimated": false,
      "status": "none",
-     "play_pct": 88,
+     "play_pct": 92,
      "type": "injury",
-     "note": "Oblique; upgraded to full (official; Yahoo body says LP)",
-     "source": "buccaneers.com Buccaneers-Panthers injury report Nov 27 (Fri 11/27 3:11 PM) - official, both teams; no game statuses until Sat",
-     "pulled_at": "Fri 11/27 6:50 PM PT"
+     "note": "Oblique; no designation",
+     "source": "Bucs Wire via Yahoo - Buccaneers Week 12 injury report: three DBs ruled out (Sat 11/28 12:30 PM PT)",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "TB",
@@ -5672,24 +5756,24 @@
      "practice": "Thu LP (est.) · Fri LP",
      "estimated": false,
      "status": "none",
-     "play_pct": 60,
+     "play_pct": 85,
      "type": "injury",
-     "note": "Concussion",
-     "source": "buccaneers.com Buccaneers-Panthers injury report Nov 27 (Fri 11/27 3:11 PM) - official, both teams; no game statuses until Sat",
-     "pulled_at": "Fri 11/27 6:50 PM PT"
+     "note": "Concussion; no designation per Bucs Wire (PFT summary said Q - conflict)",
+     "source": "Bucs Wire via Yahoo - Buccaneers Week 12 injury report: three DBs ruled out (Sat 11/28 12:30 PM PT); Pewter Report via Yardbarker - Bucs rule out 2 for MNF (Sat 11/28 5:21 PM ET)",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "TB",
      "player": "SirVocea Dennis",
      "pos": "LB",
-     "practice": "Thu - · Fri LP",
+     "practice": "Fri LP · Sat DNP",
      "estimated": false,
-     "status": "none",
-     "play_pct": 75,
+     "status": "Questionable",
+     "play_pct": 45,
      "type": "injury",
-     "note": "Back; new Fri",
-     "source": "buccaneers.com Buccaneers-Panthers injury report Nov 27 (Fri 11/27 3:11 PM) - official, both teams; no game statuses until Sat",
-     "pulled_at": "Fri 11/27 6:50 PM PT"
+     "note": "Back; Questionable, did not practice Sat - trending down",
+     "source": "Bucs Wire via Yahoo - Buccaneers Week 12 injury report: three DBs ruled out (Sat 11/28 12:30 PM PT)",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "TB",
@@ -5698,11 +5782,11 @@
      "practice": "Thu FP (est.) · Fri FP",
      "estimated": false,
      "status": "none",
-     "play_pct": 98,
+     "play_pct": 99,
      "type": "injury",
-     "note": "Foot/right thumb",
-     "source": "buccaneers.com Buccaneers-Panthers injury report Nov 27 (Fri 11/27 3:11 PM) - official, both teams; no game statuses until Sat",
-     "pulled_at": "Fri 11/27 6:50 PM PT"
+     "note": "Foot/thumb; full all week, no designation",
+     "source": "Bucs Wire via Yahoo - Buccaneers Week 12 injury report: three DBs ruled out (Sat 11/28 12:30 PM PT)",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "TB",
@@ -5713,22 +5797,22 @@
      "status": "none",
      "play_pct": 97,
      "type": "injury",
-     "note": "Thumb",
-     "source": "buccaneers.com Buccaneers-Panthers injury report Nov 27 (Fri 11/27 3:11 PM) - official, both teams; no game statuses until Sat",
-     "pulled_at": "Fri 11/27 6:50 PM PT"
+     "note": "Thumb; set to play",
+     "source": "Pewter Report via Yardbarker - Bucs rule out 2 for MNF (Sat 11/28 5:21 PM ET)",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "TB",
      "player": "Jalen McMillan",
      "pos": "WR",
-     "practice": "Thu FP (est.) · Fri LP",
+     "practice": "Thu FP (est.) · Fri LP · Sat LP",
      "estimated": false,
-     "status": "IR",
-     "play_pct": 45,
+     "status": "Questionable",
+     "play_pct": 50,
      "type": "injury",
-     "note": "Knee (Yahoo: knee/calf); IR window open, downgraded to LP Fri; needs activation",
-     "source": "buccaneers.com Buccaneers-Panthers injury report Nov 27 (Fri 11/27 3:11 PM) - official, both teams; no game statuses until Sat",
-     "pulled_at": "Fri 11/27 6:50 PM PT"
+     "note": "Knee/calf; Questionable, still on IR - needs activation by Mon 1 PM PT; Morrison IR opens spot",
+     "source": "Bucs Wire via Yahoo - Buccaneers Week 12 injury report: three DBs ruled out (Sat 11/28 12:30 PM PT); PFT Sat 11/28",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "TB",
@@ -5736,12 +5820,12 @@
      "pos": "LB",
      "practice": "Thu FP (est.) · Fri FP",
      "estimated": false,
-     "status": "IR",
-     "play_pct": 65,
+     "status": "Questionable",
+     "play_pct": 70,
      "type": "injury",
-     "note": "Finger; IR window open, needs activation",
-     "source": "buccaneers.com Buccaneers-Panthers injury report Nov 27 (Fri 11/27 3:11 PM) - official, both teams; no game statuses until Sat",
-     "pulled_at": "Fri 11/27 6:50 PM PT"
+     "note": "Finger; Questionable, FP all week, still on IR - needs activation",
+     "source": "Bucs Wire via Yahoo - Buccaneers Week 12 injury report: three DBs ruled out (Sat 11/28 12:30 PM PT)",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "TB",
@@ -5749,12 +5833,12 @@
      "pos": "CB",
      "practice": "Thu FP (est.) · Fri FP",
      "estimated": false,
-     "status": "IR",
-     "play_pct": 65,
+     "status": "Out",
+     "play_pct": 0,
      "type": "injury",
-     "note": "Knee; IR window open, needs activation - possible CB help",
-     "source": "buccaneers.com Buccaneers-Panthers injury report Nov 27 (Fri 11/27 3:11 PM) - official, both teams; no game statuses until Sat",
-     "pulled_at": "Fri 11/27 6:50 PM PT"
+     "note": "Knee; OUT - not activated from IR",
+     "source": "nfl.com news roundup Sat 11/28; Pewter Report via Yardbarker - Bucs rule out 2 for MNF (Sat 11/28 5:21 PM ET)",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "CAR",
@@ -5762,12 +5846,12 @@
      "pos": "LB",
      "practice": "Thu DNP (proj.) · Fri DNP",
      "estimated": false,
-     "status": "none",
-     "play_pct": 15,
+     "status": "Out",
+     "play_pct": 0,
      "type": "injury",
-     "note": "Foot; missed last 3 weeks",
-     "source": "buccaneers.com Buccaneers-Panthers injury report Nov 27 (Fri 11/27 3:11 PM) - official, both teams; no game statuses until Sat",
-     "pulled_at": "Fri 11/27 6:50 PM PT"
+     "note": "Foot; OUT - 4th straight miss",
+     "source": "panthers.com Week 12 Saturday Injury Report (Sat 11/28 12:21 PM)",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "CAR",
@@ -5775,25 +5859,25 @@
      "pos": "LB",
      "practice": "Thu DNP (proj.) · Fri DNP",
      "estimated": false,
-     "status": "none",
-     "play_pct": 30,
+     "status": "Out",
+     "play_pct": 0,
      "type": "injury",
-     "note": "Ankle",
-     "source": "buccaneers.com Buccaneers-Panthers injury report Nov 27 (Fri 11/27 3:11 PM) - official, both teams; no game statuses until Sat",
-     "pulled_at": "Fri 11/27 6:50 PM PT"
+     "note": "Ankle; OUT",
+     "source": "panthers.com Week 12 Saturday Injury Report (Sat 11/28 12:21 PM)",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "CAR",
      "player": "Jackson Kuwatch",
      "pos": "LB",
-     "practice": "Thu DNP (proj.) · Fri DNP",
+     "practice": "Thu DNP (proj.) · Fri DNP · Sat FP",
      "estimated": false,
      "status": "none",
-     "play_pct": 45,
+     "play_pct": 90,
      "type": "illness",
-     "note": "Illness",
-     "source": "buccaneers.com Buccaneers-Panthers injury report Nov 27 (Fri 11/27 3:11 PM) - official, both teams; no game statuses until Sat",
-     "pulled_at": "Fri 11/27 6:50 PM PT"
+     "note": "Illness; back to full Sat, no designation",
+     "source": "Bucs Wire via Yahoo - Buccaneers Week 12 injury report: three DBs ruled out (Sat 11/28 12:30 PM PT)",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "CAR",
@@ -5802,11 +5886,11 @@
      "practice": "Thu DNP (proj.) · Fri LP",
      "estimated": false,
      "status": "none",
-     "play_pct": 60,
+     "play_pct": 95,
      "type": "injury",
-     "note": "Foot; back to practice (limited)",
-     "source": "buccaneers.com Buccaneers-Panthers injury report Nov 27 (Fri 11/27 3:11 PM) - official, both teams; no game statuses until Sat",
-     "pulled_at": "Fri 11/27 6:50 PM PT"
+     "note": "Foot; CLEARED - no designation",
+     "source": "panthers.com Week 12 Saturday Injury Report (Sat 11/28 12:21 PM)",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "CAR",
@@ -5815,11 +5899,11 @@
      "practice": "Thu DNP (proj.) · Fri LP",
      "estimated": false,
      "status": "none",
-     "play_pct": 40,
+     "play_pct": 85,
      "type": "injury",
-     "note": "Achilles; back to practice (limited)",
-     "source": "buccaneers.com Buccaneers-Panthers injury report Nov 27 (Fri 11/27 3:11 PM) - official, both teams; no game statuses until Sat",
-     "pulled_at": "Fri 11/27 6:50 PM PT"
+     "note": "Achilles; no designation on final report",
+     "source": "panthers.com Week 12 Saturday Injury Report (Sat 11/28 12:21 PM)",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "CAR",
@@ -5828,11 +5912,11 @@
      "practice": "Thu LP (proj.) · Fri LP",
      "estimated": false,
      "status": "none",
-     "play_pct": 75,
+     "play_pct": 85,
      "type": "injury",
-     "note": "Ankle",
-     "source": "buccaneers.com Buccaneers-Panthers injury report Nov 27 (Fri 11/27 3:11 PM) - official, both teams; no game statuses until Sat",
-     "pulled_at": "Fri 11/27 6:50 PM PT"
+     "note": "Ankle; no designation on final report",
+     "source": "panthers.com Week 12 Saturday Injury Report (Sat 11/28 12:21 PM)",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "CAR",
@@ -5841,11 +5925,11 @@
      "practice": "Thu LP (proj.) · Fri LP",
      "estimated": false,
      "status": "none",
-     "play_pct": 75,
+     "play_pct": 85,
      "type": "injury",
-     "note": "Knee",
-     "source": "buccaneers.com Buccaneers-Panthers injury report Nov 27 (Fri 11/27 3:11 PM) - official, both teams; no game statuses until Sat",
-     "pulled_at": "Fri 11/27 6:50 PM PT"
+     "note": "Knee; no designation on final report",
+     "source": "panthers.com Week 12 Saturday Injury Report (Sat 11/28 12:21 PM)",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "CAR",
@@ -5854,11 +5938,11 @@
      "practice": "Thu LP (proj.) · Fri LP",
      "estimated": false,
      "status": "none",
-     "play_pct": 75,
+     "play_pct": 85,
      "type": "injury",
-     "note": "Knee",
-     "source": "buccaneers.com Buccaneers-Panthers injury report Nov 27 (Fri 11/27 3:11 PM) - official, both teams; no game statuses until Sat",
-     "pulled_at": "Fri 11/27 6:50 PM PT"
+     "note": "Knee; no designation on final report",
+     "source": "panthers.com Week 12 Saturday Injury Report (Sat 11/28 12:21 PM)",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "CAR",
@@ -5866,12 +5950,12 @@
      "pos": "TE",
      "practice": "Thu LP (proj.) · Fri LP",
      "estimated": false,
-     "status": "none",
-     "play_pct": 75,
+     "status": "Questionable",
+     "play_pct": 60,
      "type": "injury",
-     "note": "Wrist",
-     "source": "buccaneers.com Buccaneers-Panthers injury report Nov 27 (Fri 11/27 3:11 PM) - official, both teams; no game statuses until Sat",
-     "pulled_at": "Fri 11/27 6:50 PM PT"
+     "note": "Wrist; Questionable",
+     "source": "panthers.com Week 12 Saturday Injury Report (Sat 11/28 12:21 PM)",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "CAR",
@@ -5879,12 +5963,12 @@
      "pos": "LB",
      "practice": "Thu LP (proj.) · Fri LP",
      "estimated": false,
-     "status": "IR",
+     "status": "Questionable",
      "play_pct": 45,
      "type": "injury",
-     "note": "Calf; IR practice window, activation unconfirmed",
-     "source": "buccaneers.com Buccaneers-Panthers injury report Nov 27 (Fri 11/27 3:11 PM) - official, both teams; no game statuses until Sat",
-     "pulled_at": "Fri 11/27 6:50 PM PT"
+     "note": "Calf; Questionable, on IR - needs activation",
+     "source": "panthers.com Week 12 Saturday Injury Report (Sat 11/28 12:21 PM)",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "CAR",
@@ -5892,12 +5976,12 @@
      "pos": "RB",
      "practice": "Thu FP (proj.) · Fri FP",
      "estimated": false,
-     "status": "IR",
-     "play_pct": 70,
+     "status": "Questionable",
+     "play_pct": 65,
      "type": "injury",
-     "note": "Groin; 3rd week of IR window, activation unconfirmed",
-     "source": "buccaneers.com Buccaneers-Panthers injury report Nov 27 (Fri 11/27 3:11 PM) - official, both teams; no game statuses until Sat",
-     "pulled_at": "Fri 11/27 6:50 PM PT"
+     "note": "Groin; Questionable, on IR (window open) - needs activation",
+     "source": "panthers.com Week 12 Saturday Injury Report (Sat 11/28 12:21 PM)",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "CAR",
@@ -5908,9 +5992,9 @@
      "status": "none",
      "play_pct": 98,
      "type": "injury",
-     "note": "Foot; full all week",
-     "source": "buccaneers.com Buccaneers-Panthers injury report Nov 27 (Fri 11/27 3:11 PM) - official, both teams; no game statuses until Sat",
-     "pulled_at": "Fri 11/27 6:50 PM PT"
+     "note": "Foot; no designation on final report",
+     "source": "panthers.com Week 12 Saturday Injury Report (Sat 11/28 12:21 PM)",
+     "pulled_at": "Sat 11/28 6:55 PM PT"
     },
     {
      "team": "TB",
@@ -6016,7 +6100,8 @@
      "source": "Florida Press",
      "pulled_at": "Wed 11/25 7:10 PM PT"
     }
-   ]
+   ],
+   "sat_update": "Sat 11/28 6:55 PM PT"
   }
  ]
 }
