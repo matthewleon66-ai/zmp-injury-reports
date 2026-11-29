@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T16:58:00Z",
+  "updated": "2026-11-29T20:10:00Z",
   "reports": [
     {
       "espn_event_id": "401873087",
@@ -3867,8 +3867,8 @@
       "home": "LAC",
       "kickoff": "2026-11-29T21:05:00Z",
       "week": 12,
-      "pulled_at": "Sun 11/29 8:20 AM PT",
-      "pulled_iso": "2026-11-29T08:20:00-08:00",
+      "pulled_at": "Sun 11/29 12:10 PM PT",
+      "pulled_iso": "2026-11-29T12:10:00-08:00",
       "sources_checked": [
         "chargers.com/team/injury-report (official Wk12 report, Wed/Thu/Fri + game status, both teams)",
         "nfl.com/injuries Wk12 (Fri statuses, both teams)",
@@ -3890,7 +3890,12 @@
         "cbssports.com NFL Week 12 injury report (Fri 11/27 9:36 PM ET)",
         "cbssports.com Tuipulotu fantasy news (latest Fri 11/27)",
         "nfltraderumors.co NFL Transactions Sat 11/28 (re-checked; no new NE/LAC moves)",
-        "WebSearch for Sun 11/29 insider (Schefter/Rapoport/Pelissero) notes on NE/LAC questionables - none found as of 8:15 AM PT"
+        "WebSearch for Sun 11/29 insider (Schefter/Rapoport/Pelissero) notes on NE/LAC questionables - none found as of 8:15 AM PT",
+        "patriots.com 'Week 12 Inactives: Patriots at Chargers' (Sun 11/29 2:36 PM ET) [official inactives]",
+        "si.com Patriots On SI Week 12 inactives (Sun 2:39 PM ET)",
+        "wire.report Patriots/Chargers inactives (Sun 2:53-2:54 PM ET)",
+        "vavel.com NE-LAC live (1:05 PM ET, pre-inactives)",
+        "foxsports.com Week 12 odds (bet365, as of 11/28): NE -2.5, ML -153/+128, 35.5"
       ],
       "sources_unreachable": [
         "espn.com/nfl/odds/_/gameId/401873093 (fetch permission timed out)",
@@ -3899,7 +3904,7 @@
       ],
       "line_before": "Kalshi Fri 11/27 ~6:45 PM PT: NE win 56¢ (54%) / LAC 46¢; NE by 2.5+ 49%; Over 36.5 47% (implies ~NE -2 / ~36.5). Sports Interaction article (undated snapshot): LAC -1.5 (-105) / 35.5, ML LAC -115 / NE -105. Sportsbook line unconfirmed (ESPN odds page unreachable).",
       "line_now": "NE -3 (-118) / LAC +3 (-101); O/U 35.5 (O -104 / U -116); ML NE -174 / LAC +146 (DraftKings via ESPN game page, Sun 11/29 ~8:12 AM PT). CBS Sports (DK, Nov 29 10:52 AM ET stamp): NE -3, ML -154/+130, 35.5. Athlon (Sat 12:29 PM ET): NE -3, ML -153/+129, 35.5. DK open: NE -2.5 / 45.5.",
-      "line_moved_on_news": "NE firmed from ~pick'em/-1.5 (Wed-Fri) to -3 with Saturday's Vera-Tucker activation and LAC front-7 injuries; total steady at 35.5 (down 10 from 45.5 open after both QBs ruled out). No Sunday-morning injury-driven move seen.",
+      "line_moved_on_news": "NE firmed from ~pick'em/-1.5 (Wed-Fri) to -3 with Saturday's Vera-Tucker activation and LAC front-7 injuries; total steady at 35.5 (down 10 from 45.5 open after both QBs ruled out). No Sunday-morning injury-driven move seen. Sun 12:10 PM PT: no post-inactives line found; Q players mostly cleared for LAC (Tuipulotu, Tomlinson, Njoku), which slightly favors LAC vs morning expectations.",
       "top3": [
         {
           "player": "Justin Herbert",
@@ -3912,18 +3917,18 @@
           "why": "OUT (fibula); Tommy DeVito starts; NE also without A.J. Brown, Doubs, Carlton Davis"
         },
         {
-          "player": "Akheem Mesidor / Tuli Tuipulotu / Daiyan Henley",
+          "player": "Daiyan Henley / Akheem Mesidor + CBs Still & Waxter",
           "team": "LAC",
-          "why": "LAC front 7 gutted: Henley Out, Mesidor Doubtful, Tuipulotu Q (DNP all week), Tomlinson Q - helps DeVito/NE run game"
+          "why": "LAC defense down LB Henley, edge Mesidor and two CBs (Still, Waxter personal) - but Tuipulotu/Tomlinson cleared, so front is less depleted than feared"
         }
       ],
       "clusters": [
-        "LAC front 7: Henley OUT, Mesidor Doubtful, Tuipulotu Q (DNP x3), Tomlinson Q (LP Fri)",
+        "LAC front 7: Henley + Mesidor INACTIVE; Tuipulotu & Tomlinson ACTIVE (Q cleared)",
         "LAC OL: Slater, Penning, Taylor, Biadasz IR",
-        "LAC skill: Herbert OUT, Mitchell OUT, Thompson Doubtful, Njoku Q",
-        "LAC secondary: Derwin James IR, Still Q (DNP x3), Williamson Q, Leonard DNP",
-        "NE WR: A.J. Brown OUT, Doubs OUT (IR)",
-        "NE OL: Onwenu IR, Rouse Q (concussion, FP Fri), Vera-Tucker Q (IR window)",
+        "LAC skill: Herbert, Mitchell, B. Thompson INACTIVE; Njoku ACTIVE",
+        "LAC secondary: Derwin James IR, Still + Waxter INACTIVE (2 CBs); Williamson ACTIVE",
+        "NE WR: A.J. Brown IR, Doubs not active",
+        "NE OL: Onwenu IR, Rouse INACTIVE; Vera-Tucker ACTIVE (LG)",
         "Both starting QBs OUT"
       ],
       "replacements": [
@@ -3954,16 +3959,19 @@
         "Deane Leonard: nfl.com shows DNP with no game status; chargers.com Fri table omits him - treated as not playing (likely IR/practice-window).",
         "Line: ESPN DK ML NE -174 vs CBS Sports DK -154 (both show NE -3 / 35.5) - ESPN game page (fetched later) used as line_now; ML moving toward NE.",
         "Search hit 'Njoku to IR' (foxsports) is a Sep 2026 article (Wk 3 knee injury); not current - ignored. Njoku stays Questionable (shoulder).",
-        "cbssports 'Barmore should play Sunday' search hit is from Nov 2024 (vs MIA) - ignored."
+        "cbssports 'Barmore should play Sunday' search hit is from Nov 2024 (vs MIA) - ignored.",
+        "Romeo Doubs: SI (Sun) says downgraded to out but he is not on the official inactive list - consistent with remaining on IR; treated as not playing.",
+        "Walter Rouse position: patriots.com T vs SI OG - used OT.",
+        "Mesidor spelled 'Medisor' on patriots.com - same player."
       ],
       "unknowns": [
         {
-          "what": "Inactives: Barmore, Rouse, Vera-Tucker, Gilliam (NE); Njoku, Tomlinson, Tuipulotu, Still, Williamson, Mesidor, Thompson (LAC). No Sunday-morning insider reports found yet",
-          "known_by": "Sun 11/29 11:35 AM PT"
+          "what": "NE right guard (Ben Brown vs Matt Pryor) - not named in inactives coverage",
+          "known_by": "Kickoff 1:05 PM PT"
         },
         {
-          "what": "Ben Brown vs Matt Pryor at RG; DeMario Douglas active?",
-          "known_by": "Sun 11/29 11:35 AM PT"
+          "what": "Post-inactives line move (no book snapshot after 11:35 AM PT found)",
+          "known_by": "Kickoff 1:05 PM PT"
         }
       ],
       "players": [
@@ -3976,9 +3984,9 @@
           "status": "Out",
           "play_pct": 0,
           "type": "injury",
-          "note": "Concussion; ruled out Fri. DJ Uiagalelei makes first NFL start, Jake Browning backup",
-          "source": "chargers.com official injury report page (Wk12, Fri 11/27, both teams); nfl.com news (Uiagalelei first start); Schefter",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "note": "INACTIVE (official inactives). Concussion; ruled out Fri. DJ Uiagalelei makes first NFL start, Jake Browning backup",
+          "source": "official inactives - patriots.com 'Week 12 Inactives: Patriots at Chargers' (Sun 11/29 2:36 PM ET); SI Patriots On SI (2:39 PM ET); wire.report (2:53 PM ET)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "LAC",
@@ -3989,9 +3997,9 @@
           "status": "Out",
           "play_pct": 0,
           "type": "injury",
-          "note": "Knee",
-          "source": "chargers.com official injury report page (Wk12, Fri 11/27, both teams); nfl.com/injuries Wk12 (Fri 11/27)",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "note": "INACTIVE (official inactives). Knee",
+          "source": "official inactives - patriots.com 'Week 12 Inactives: Patriots at Chargers' (Sun 11/29 2:36 PM ET); SI Patriots On SI (2:39 PM ET); wire.report (2:53 PM ET)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "LAC",
@@ -4002,9 +4010,9 @@
           "status": "Out",
           "play_pct": 0,
           "type": "injury",
-          "note": "Knee",
-          "source": "chargers.com official injury report page (Wk12, Fri 11/27, both teams); nfl.com/injuries Wk12 (Fri 11/27)",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "note": "INACTIVE (official inactives). Knee",
+          "source": "official inactives - patriots.com 'Week 12 Inactives: Patriots at Chargers' (Sun 11/29 2:36 PM ET); SI Patriots On SI (2:39 PM ET); wire.report (2:53 PM ET)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "LAC",
@@ -4012,12 +4020,12 @@
           "pos": "OLB",
           "practice": "Wed DNP · Thu DNP · Fri DNP",
           "estimated": false,
-          "status": "Doubtful",
-          "play_pct": 15,
+          "status": "Out",
+          "play_pct": 0,
           "type": "injury",
-          "note": "Ankle",
-          "source": "chargers.com official injury report page (Wk12, Fri 11/27, both teams); nfl.com/injuries Wk12 (Fri 11/27)",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "note": "INACTIVE (official inactives). Ankle; was Doubtful",
+          "source": "official inactives - patriots.com 'Week 12 Inactives: Patriots at Chargers' (Sun 11/29 2:36 PM ET); SI Patriots On SI (2:39 PM ET); wire.report (2:53 PM ET)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "LAC",
@@ -4025,12 +4033,12 @@
           "pos": "WR",
           "practice": "Wed DNP · Thu DNP · Fri DNP",
           "estimated": false,
-          "status": "Doubtful",
-          "play_pct": 15,
+          "status": "Out",
+          "play_pct": 0,
           "type": "injury",
-          "note": "Hamstring",
-          "source": "chargers.com official injury report page (Wk12, Fri 11/27, both teams); nfl.com/injuries Wk12 (Fri 11/27)",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "note": "INACTIVE (official inactives). Hamstring; was Doubtful",
+          "source": "official inactives - patriots.com 'Week 12 Inactives: Patriots at Chargers' (Sun 11/29 2:36 PM ET); SI Patriots On SI (2:39 PM ET); wire.report (2:53 PM ET)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "LAC",
@@ -4038,12 +4046,12 @@
           "pos": "TE",
           "practice": "Wed DNP · Thu DNP · Fri LP",
           "estimated": false,
-          "status": "Questionable",
-          "play_pct": 50,
+          "status": "none",
+          "play_pct": 100,
           "type": "injury",
-          "note": "Shoulder; trending up (first practice Fri); no game-day update found as of Sun 8:15 AM PT (still Q on ESPN/CBS)",
-          "source": "chargers.com official injury report page (Wk12, Fri 11/27, both teams); nfl.com/injuries Wk12 (Fri 11/27); ESPN game page + CBS Week 12 injury report (re-checked Sun 11/29)",
-          "pulled_at": "Sun 11/29 8:20 AM PT"
+          "note": "ACTIVE (was Questionable) - Not on inactive list",
+          "source": "official inactives - patriots.com 'Week 12 Inactives: Patriots at Chargers' (Sun 11/29 2:36 PM ET); SI Patriots On SI (2:39 PM ET); wire.report (2:53 PM ET)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "LAC",
@@ -4051,12 +4059,12 @@
           "pos": "DT",
           "practice": "Wed DNP · Thu DNP · Fri LP",
           "estimated": false,
-          "status": "Questionable",
-          "play_pct": 50,
+          "status": "none",
+          "play_pct": 100,
           "type": "injury",
-          "note": "Knee; trending up (first practice Fri); no game-day update found as of Sun 8:15 AM PT (still Q on ESPN/CBS)",
-          "source": "chargers.com official injury report page (Wk12, Fri 11/27, both teams); nfl.com/injuries Wk12 (Fri 11/27); ESPN game page + CBS Week 12 injury report (re-checked Sun 11/29)",
-          "pulled_at": "Sun 11/29 8:20 AM PT"
+          "note": "ACTIVE (was Questionable) - Not on inactive list",
+          "source": "official inactives - patriots.com 'Week 12 Inactives: Patriots at Chargers' (Sun 11/29 2:36 PM ET); SI Patriots On SI (2:39 PM ET); wire.report (2:53 PM ET)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "LAC",
@@ -4064,12 +4072,12 @@
           "pos": "S",
           "practice": "Wed DNP · Thu LP · Fri LP",
           "estimated": false,
-          "status": "Questionable",
-          "play_pct": 65,
+          "status": "none",
+          "play_pct": 100,
           "type": "injury",
-          "note": "Calf; no game-day update found as of Sun 8:15 AM PT (still Q on ESPN/CBS)",
-          "source": "chargers.com official injury report page (Wk12, Fri 11/27, both teams); nfl.com/injuries Wk12 (Fri 11/27); ESPN game page + CBS Week 12 injury report (re-checked Sun 11/29)",
-          "pulled_at": "Sun 11/29 8:20 AM PT"
+          "note": "ACTIVE (was Questionable) - Not on inactive list",
+          "source": "official inactives - patriots.com 'Week 12 Inactives: Patriots at Chargers' (Sun 11/29 2:36 PM ET); SI Patriots On SI (2:39 PM ET); wire.report (2:53 PM ET)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "LAC",
@@ -4077,12 +4085,12 @@
           "pos": "CB",
           "practice": "Wed DNP · Thu DNP · Fri DNP",
           "estimated": false,
-          "status": "Questionable",
-          "play_pct": 25,
+          "status": "Out",
+          "play_pct": 0,
           "type": "injury",
-          "note": "Ankle; no practice all week; no game-day update found as of Sun 8:15 AM PT (still Q on ESPN/CBS)",
-          "source": "chargers.com official injury report page (Wk12, Fri 11/27, both teams); nfl.com/injuries Wk12 (Fri 11/27); ESPN game page + CBS Week 12 injury report (re-checked Sun 11/29)",
-          "pulled_at": "Sun 11/29 8:20 AM PT"
+          "note": "INACTIVE (official inactives). Ankle (SI); was Questionable, DNP all week",
+          "source": "official inactives - patriots.com 'Week 12 Inactives: Patriots at Chargers' (Sun 11/29 2:36 PM ET); SI Patriots On SI (2:39 PM ET); wire.report (2:53 PM ET)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "LAC",
@@ -4090,12 +4098,12 @@
           "pos": "OLB",
           "practice": "Wed DNP · Thu DNP · Fri DNP",
           "estimated": false,
-          "status": "Questionable",
-          "play_pct": 25,
+          "status": "none",
+          "play_pct": 100,
           "type": "injury",
-          "note": "Ankle; no practice all week; no game-day update found as of Sun 8:15 AM PT (still Q on ESPN/CBS)",
-          "source": "chargers.com official injury report page (Wk12, Fri 11/27, both teams); nfl.com/injuries Wk12 (Fri 11/27); ESPN game page + CBS Week 12 injury report (re-checked Sun 11/29)",
-          "pulled_at": "Sun 11/29 8:20 AM PT"
+          "note": "ACTIVE (was Questionable) - Not on inactive list (was DNP all week)",
+          "source": "official inactives - patriots.com 'Week 12 Inactives: Patriots at Chargers' (Sun 11/29 2:36 PM ET); SI Patriots On SI (2:39 PM ET); wire.report (2:53 PM ET)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "LAC",
@@ -4132,9 +4140,9 @@
           "status": "none",
           "play_pct": 5,
           "type": "injury",
-          "note": "Groin; nfl.com shows Fri DNP with no game status; patriots.com Wed/Thu report lists him; chargers.com Fri table omits him - likely IR/practice-window player, not expected to play",
+          "note": "Not on official LAC inactive list (likely not on active roster / IR window) - status unclear, not counted",
           "source": "nfl.com/injuries Wk12 (Fri 11/27); patriots.com Wk12 report (Wed/Thu)",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "LAC",
@@ -4145,9 +4153,9 @@
           "status": "none",
           "play_pct": 100,
           "type": "depth",
-          "note": "Named starter for Sun (first NFL start) with Herbert out",
+          "note": "Starts at QB - first NFL start (SI, Sun 11/29)",
           "source": "nfl.com news; Schefter (X); Yahoo",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "LAC",
@@ -4171,9 +4179,9 @@
           "status": "Out",
           "play_pct": 0,
           "type": "injury",
-          "note": "Fractured right fibula; Tommy DeVito starts (first start since 2024)",
-          "source": "chargers.com official injury report page (Wk12, Fri 11/27, both teams); nfl.com/injuries Wk12 (Fri 11/27); 4for4; boston.com 11/27",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "note": "INACTIVE (official inactives). Fibula. Tommy DeVito starts, rookie Behren Morton backup (SI)",
+          "source": "official inactives - patriots.com 'Week 12 Inactives: Patriots at Chargers' (Sun 11/29 2:36 PM ET); SI Patriots On SI (2:39 PM ET); wire.report (2:53 PM ET)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "NE",
@@ -4197,9 +4205,9 @@
           "status": "Out",
           "play_pct": 0,
           "type": "injury",
-          "note": "Knee",
-          "source": "chargers.com official injury report page (Wk12, Fri 11/27, both teams); nfl.com/injuries Wk12 (Fri 11/27); boston.com 11/27",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "note": "INACTIVE (official inactives). Knee",
+          "source": "official inactives - patriots.com 'Week 12 Inactives: Patriots at Chargers' (Sun 11/29 2:36 PM ET); SI Patriots On SI (2:39 PM ET); wire.report (2:53 PM ET)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "NE",
@@ -4210,9 +4218,9 @@
           "status": "Out",
           "play_pct": 5,
           "type": "injury",
-          "note": "Shoulder; on IR (practice window). chargers.com + boston.com: OUT; nfl.com shows Questionable. Vrabel 'wouldn't anticipate him being up'; activation deadline Sat 1 PM PT",
+          "note": "Shoulder; on IR (practice window). chargers.com + boston.com: OUT; nfl.com shows Questionable. Vrabel 'wouldn't anticipate him being up'; activation deadline Sat 1 PM PT | Sun: NOT on official NE inactive list - consistent with still being on IR (not activated). Treat as not playing.",
           "source": "chargers.com official injury report page (Wk12, Fri 11/27, both teams); boston.com 11/27; 4for4; nfl.com/injuries Wk12 (Fri 11/27) (Q - conflict)",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "NE",
@@ -4220,12 +4228,12 @@
           "pos": "DT",
           "practice": "Thu DNP (added) · Fri DNP",
           "estimated": false,
-          "status": "Questionable",
-          "play_pct": 30,
+          "status": "none",
+          "play_pct": 100,
           "type": "injury",
-          "note": "Knee; DNP Thu/Fri; NE elevated DT Eric Gregory Sat as insurance; no game-day update found as of Sun 8:15 AM PT (still Q on ESPN/CBS)",
-          "source": "Boston Globe Sat 11/28 6:01 PM ET; ESPN game page + CBS Week 12 injury report (re-checked Sun 11/29)",
-          "pulled_at": "Sun 11/29 8:20 AM PT"
+          "note": "ACTIVE (was Questionable) - Patriots.com headline: Barmore officially active",
+          "source": "official inactives - patriots.com 'Week 12 Inactives: Patriots at Chargers' (Sun 11/29 2:36 PM ET); SI Patriots On SI (2:39 PM ET); wire.report (2:53 PM ET)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "NE",
@@ -4233,12 +4241,12 @@
           "pos": "OT",
           "practice": "Wed DNP · Thu DNP · Fri FP",
           "estimated": false,
-          "status": "Questionable",
-          "play_pct": 70,
+          "status": "Out",
+          "play_pct": 0,
           "type": "injury",
-          "note": "Concussion protocol; full Fri (must clear protocol); no game-day update found as of Sun 8:15 AM PT (still Q on ESPN/CBS)",
-          "source": "chargers.com official injury report page (Wk12, Fri 11/27, both teams); nfl.com/injuries Wk12 (Fri 11/27); ESPN game page + CBS Week 12 injury report (re-checked Sun 11/29)",
-          "pulled_at": "Sun 11/29 8:20 AM PT"
+          "note": "INACTIVE (official inactives). Concussion; was Questionable (FP Fri) - ruled inactive",
+          "source": "official inactives - patriots.com 'Week 12 Inactives: Patriots at Chargers' (Sun 11/29 2:36 PM ET); SI Patriots On SI (2:39 PM ET); wire.report (2:53 PM ET)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "NE",
@@ -4246,12 +4254,12 @@
           "pos": "G",
           "practice": "Wed LP · Thu LP · Fri LP",
           "estimated": false,
-          "status": "Questionable",
-          "play_pct": 75,
+          "status": "none",
+          "play_pct": 100,
           "type": "injury",
-          "note": "Hamstring; ACTIVATED from IR Sat 11/28 - likely first action since Oct 18; no game-day update found as of Sun 8:15 AM PT (still Q on ESPN/CBS); first game since Week 6 vs NYJ if active (SI)",
-          "source": "Boston Globe Sat 11/28 6:01 PM ET; nfltraderumors.co NFL Transactions Sat 11/28 (11:06 AM ET); ESPN game page + CBS Week 12 injury report (re-checked Sun 11/29)",
-          "pulled_at": "Sun 11/29 8:20 AM PT"
+          "note": "ACTIVE (was Questionable) - Patriots.com headline: officially active; starts at LG per SI",
+          "source": "official inactives - patriots.com 'Week 12 Inactives: Patriots at Chargers' (Sun 11/29 2:36 PM ET); SI Patriots On SI (2:39 PM ET); wire.report (2:53 PM ET)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "NE",
@@ -4259,12 +4267,12 @@
           "pos": "FB",
           "practice": "Wed LP · Thu LP · Fri LP",
           "estimated": false,
-          "status": "Questionable",
-          "play_pct": 65,
+          "status": "none",
+          "play_pct": 100,
           "type": "injury",
-          "note": "Knee; no game-day update found as of Sun 8:15 AM PT (still Q on ESPN/CBS)",
-          "source": "chargers.com official injury report page (Wk12, Fri 11/27, both teams); nfl.com/injuries Wk12 (Fri 11/27); ESPN game page + CBS Week 12 injury report (re-checked Sun 11/29)",
-          "pulled_at": "Sun 11/29 8:20 AM PT"
+          "note": "ACTIVE (was Questionable) - Not on inactive list",
+          "source": "official inactives - patriots.com 'Week 12 Inactives: Patriots at Chargers' (Sun 11/29 2:36 PM ET); SI Patriots On SI (2:39 PM ET); wire.report (2:53 PM ET)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "NE",
@@ -4288,9 +4296,9 @@
           "status": "none",
           "play_pct": 100,
           "type": "depth",
-          "note": "Starts for Maye; rookie Behren Morton expected active as emergency 3rd QB; WRs Hollins, Chism, K. Williams expected active; Marcus Jones moves to boundary CB with Davis out (SI 11/27)",
+          "note": "Starts at QB (SI, Sun 11/29); Behren Morton backup",
           "source": "4for4; sports.yahoo.com (SB Nation) Fri 11/27",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "LAC",
@@ -4486,6 +4494,58 @@
           "note": "Elevated from PS Sat 11/28",
           "source": "nfltraderumors.co NFL Transactions Saturday 11/28 (pub 11/28 8:06 AM PT)",
           "pulled_at": "Sat 11/28 6:50 PM PT"
+        },
+        {
+          "team": "NE",
+          "player": "Marcus Bryant",
+          "pos": "OT",
+          "practice": "-",
+          "estimated": false,
+          "status": "Out",
+          "play_pct": 0,
+          "type": "rest",
+          "note": "INACTIVE (official inactives). Healthy scratch (SI)",
+          "source": "official inactives - patriots.com 'Week 12 Inactives: Patriots at Chargers' (Sun 11/29 2:36 PM ET); SI Patriots On SI (2:39 PM ET); wire.report (2:53 PM ET)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
+        },
+        {
+          "team": "NE",
+          "player": "Dametrious Crownover",
+          "pos": "OT",
+          "practice": "-",
+          "estimated": false,
+          "status": "Out",
+          "play_pct": 0,
+          "type": "rest",
+          "note": "INACTIVE (official inactives). Healthy scratch (SI) - Vera-Tucker back",
+          "source": "official inactives - patriots.com 'Week 12 Inactives: Patriots at Chargers' (Sun 11/29 2:36 PM ET); SI Patriots On SI (2:39 PM ET); wire.report (2:53 PM ET)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
+        },
+        {
+          "team": "NE",
+          "player": "Joshua Farmer",
+          "pos": "DT",
+          "practice": "-",
+          "estimated": false,
+          "status": "Out",
+          "play_pct": 0,
+          "type": "rest",
+          "note": "INACTIVE (official inactives). No injury listed on inactives table",
+          "source": "official inactives - patriots.com 'Week 12 Inactives: Patriots at Chargers' (Sun 11/29 2:36 PM ET); SI Patriots On SI (2:39 PM ET); wire.report (2:53 PM ET)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
+        },
+        {
+          "team": "LAC",
+          "player": "Isas Waxter",
+          "pos": "CB",
+          "practice": "-",
+          "estimated": false,
+          "status": "Out",
+          "play_pct": 0,
+          "type": "personal",
+          "note": "INACTIVE (official inactives). Not on Fri injury report; wire.report headline says ruled out for personal reasons",
+          "source": "official inactives - patriots.com 'Week 12 Inactives: Patriots at Chargers' (Sun 11/29 2:36 PM ET); SI Patriots On SI (2:39 PM ET); wire.report (2:53 PM ET)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         }
       ],
       "roster_moves": [
@@ -4502,8 +4562,8 @@
       "home": "ARI",
       "kickoff": "2026-11-29T21:25:00Z",
       "week": 12,
-      "pulled_at": "Sun 11/29 8:20 AM PT",
-      "pulled_iso": "2026-11-29T08:20:00-08:00",
+      "pulled_at": "Sun 11/29 12:10 PM PT",
+      "pulled_iso": "2026-11-29T12:10:00-08:00",
       "sources_checked": [
         "azcardinals.com/team/injury-report/index (official Wk12 report, Wed/Thu/Fri + game status, both teams)",
         "nfl.com/injuries Wk12 (Fri statuses)",
@@ -4520,15 +4580,22 @@
         "sports.yahoo.com / Cardinals On SI 'Cardinals' quiet Saturday speaks volumes' (Sat 11/28 3:49 PM PT)",
         "cbssports.com NFL Week 12 injury report (Fri 11/27 9:36 PM ET)",
         "nfltraderumors.co NFL Transactions Sat 11/28 (re-checked)",
-        "WebSearch for Sun 11/29 insider notes on Long/Sharar/Simon - none found as of 8:15 AM PT"
+        "WebSearch for Sun 11/29 insider notes on Long/Sharar/Simon - none found as of 8:15 AM PT",
+        "si.com Cardinals On SI inactives/injury boost (Sun 2:58 PM ET) [inactives]",
+        "sports.yahoo.com Hogs Haven Commanders vs Cardinals inactives (Sun 2:57 PM ET, WSH block only)",
+        "si.com Commanders On SI live updates (Sun 2:51 PM ET)",
+        "espn.com Week 12 inactives watch (Fri 11/27, pre-Sunday)",
+        "foxsports.com Week 12 odds (bet365, 11/28)"
       ],
       "sources_unreachable": [
         "hogshaven.com Friday injury report (robots disallowed)",
-        "azcardinals.com/team/injury-report/week/reg-12 (permission timed out; /index used instead)"
+        "azcardinals.com/team/injury-report/week/reg-12 (permission timed out; /index used instead)",
+        "hogshaven.com inactives article (robots disallowed)",
+        "Cardinals inactives block on Yahoo/Hogs Haven (truncated)"
       ],
       "line_before": "WSH -6.5 (-118) / O/U 41.5 (O -111/U -108), ML WSH -343 / ARI +276 (ESPN, DraftKings, Fri 11/27 ~6:45 PM PT); Kalshi WSH 75¢, WSH -6.5 cover 52%, Over 41.5 52%",
       "line_now": "WSH -6.5 (-113) / ARI +6.5 (-106); O/U 41.5 (O -109 / U -110); ML WSH -343 / ARI +276 (DraftKings via ESPN odds page, Sun 11/29 ~8:10 AM PT). CBS Sports (DK, Nov 29 10:52 AM ET stamp): WSH -6.5, ML -346/+278, 41.5. Open WSH -4.5 / 47.5.",
-      "line_moved_on_news": "No - flat since Fri (WSH -6.5 / 41.5; spread juice -118 -> -113). No Sat/Sun injury news to move it.",
+      "line_moved_on_news": "No - flat since Fri (WSH -6.5 / 41.5; spread juice -118 -> -113). No Sat/Sun injury news to move it. Sun 12:10 PM PT: no post-inactives move found (CBS/DK 10:52 AM ET still WSH -6.5 / 41.5; bet365 11/28 WSH -6.5, ML -340/+270).",
       "top3": [
         {
           "player": "Carson Beck",
@@ -4547,13 +4614,14 @@
         }
       ],
       "clusters": [
-        "ARI QB: Beck OUT, Minshew IR -> Josh Johnson",
         "ARI OL: Paris Johnson Jr. IR, Gaines OUT",
         "ARI RB: Love, Conner, Benson IR",
-        "ARI WR: Wilson, Bourne, Brooks IR; TE Reiman out, Long Q (DNP Fri)",
-        "ARI LB: Simon Q, Sharar Q, Burch IR",
         "WSH WR: McLaurin, Brown, Lane IR (Burks full Fri, Diggs back)",
-        "WSH DL: Payne, Kinlaw IR"
+        "WSH DL: Payne, Kinlaw IR",
+        "ARI QB: Beck + Aguilar INACTIVE, Minshew IR -> Josh Johnson",
+        "ARI WR/TE: Wilson, Bourne, Brooks IR; Reiman out; Long ACTIVE",
+        "ARI LB: Simon & Sharar ACTIVE, Burch IR",
+        "ARI DL: Z. Carter + Andrew Billings INACTIVE"
       ],
       "replacements": [
         {
@@ -4571,15 +4639,20 @@
         "Stefon Diggs: nfl.com shows a DNP row with no status; official azcardinals.com Fri table and SI have him off the report since Thu - official table won (expected to play).",
         "Treylon Burks Thu: azcardinals.com Thu article said DNP/DNP; official table and commanders.com say LP/LP - official won.",
         "WSH Wed report was estimated (walk-through), so Wed participation is not real practice.",
-        "inviewpress lists TE Chig Okonkwo (back) with no designation; he is not on the official table - ignored."
+        "inviewpress lists TE Chig Okonkwo (back) with no designation; he is not on the official table - ignored.",
+        "Andrew Billings (ARI DT) inactive per SI despite not being on Fri injury report - official inactives win."
       ],
       "unknowns": [
         {
-          "what": "Inactives: Hunter Long, Karson Sharar, Cody Simon (ARI Q) - Cardinals On SI expects all three cleared (no TE/LB elevated Sat)",
-          "known_by": "Sun 11/29 11:55 AM PT"
+          "what": "Full WSH inactive list confirmation (fetched list had 5 names; Diggs/Burks/Omenihu not on it)",
+          "known_by": "Kickoff 1:25 PM PT"
         },
         {
-          "what": "Amik Robertson IR decision (no move Sat)",
+          "what": "Why Andrew Billings / Starling Thomas V / Kingsley Eguakun are inactive (no reason given)",
+          "known_by": "In-game / postgame"
+        },
+        {
+          "what": "Amik Robertson IR decision",
           "known_by": "next week"
         }
       ],
@@ -4593,9 +4666,9 @@
           "status": "Out",
           "play_pct": 0,
           "type": "injury",
-          "note": "Back spasms; ruled out by LaFleur Fri. Josh Johnson starts 2nd straight week",
-          "source": "azcardinals.com/team/injury-report (official Wk12 report, Wed/Thu/Fri + game status, both teams); arizonasports.com Fri 11/27; nfl.com/injuries Wk12 (Fri 11/27)",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "note": "INACTIVE (official inactives). Back spasms; ruled out by LaFleur Fri. Josh Johnson starts 2nd straight week",
+          "source": "official inactives - SI Cardinals On SI 'last-second injury boost' (Sun 11/29 2:58 PM ET)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "ARI",
@@ -4606,9 +4679,9 @@
           "status": "Out",
           "play_pct": 0,
           "type": "injury",
-          "note": "Ankle",
-          "source": "azcardinals.com/team/injury-report (official Wk12 report, Wed/Thu/Fri + game status, both teams); nfl.com/injuries Wk12 (Fri 11/27)",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "note": "INACTIVE (official inactives). Ankle",
+          "source": "official inactives - SI Cardinals On SI 'last-second injury boost' (Sun 11/29 2:58 PM ET)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "ARI",
@@ -4619,9 +4692,9 @@
           "status": "Out",
           "play_pct": 0,
           "type": "injury",
-          "note": "Knee; on IR (designated to return), not activated - ruled Out",
-          "source": "azcardinals.com/team/injury-report (official Wk12 report, Wed/Thu/Fri + game status, both teams); nfl.com/injuries Wk12 (Fri 11/27); si.com Commanders On SI final injury report (Fri 11/27)",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "note": "INACTIVE (official inactives). Knee; on IR (designated to return), not activated - ruled Out",
+          "source": "official inactives - SI Cardinals On SI 'last-second injury boost' (Sun 11/29 2:58 PM ET)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "ARI",
@@ -4629,12 +4702,12 @@
           "pos": "TE",
           "practice": "Wed - · Thu LP · Fri DNP",
           "estimated": false,
-          "status": "Questionable",
-          "play_pct": 55,
+          "status": "none",
+          "play_pct": 100,
           "type": "injury",
-          "note": "Ankle; downgraded to DNP Fri; Cardinals On SI (Sat 11/28) expects him cleared to play - ARI elevated only WR Zay Jones, no TE/LB insurance",
-          "source": "azcardinals.com/team/injury-report (official Wk12 report, Wed/Thu/Fri + game status, both teams); nfl.com/injuries Wk12 (Fri 11/27); Cardinals On SI via Yahoo (Sat 11/28 3:49 PM PT)",
-          "pulled_at": "Sun 11/29 8:20 AM PT"
+          "note": "ACTIVE (was Questionable) - Cleared ahead of game time",
+          "source": "official inactives - SI Cardinals On SI 'last-second injury boost' (Sun 11/29 2:58 PM ET)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "ARI",
@@ -4642,12 +4715,12 @@
           "pos": "LB",
           "practice": "Wed - · Thu LP · Fri LP",
           "estimated": false,
-          "status": "Questionable",
-          "play_pct": 75,
+          "status": "none",
+          "play_pct": 100,
           "type": "injury",
-          "note": "Groin; Cardinals On SI (Sat 11/28) expects him cleared to play - ARI elevated only WR Zay Jones, no TE/LB insurance",
-          "source": "azcardinals.com/team/injury-report (official Wk12 report, Wed/Thu/Fri + game status, both teams); nfl.com/injuries Wk12 (Fri 11/27); Cardinals On SI via Yahoo (Sat 11/28 3:49 PM PT)",
-          "pulled_at": "Sun 11/29 8:20 AM PT"
+          "note": "ACTIVE (was Questionable) - Cleared ahead of game time",
+          "source": "official inactives - SI Cardinals On SI 'last-second injury boost' (Sun 11/29 2:58 PM ET)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "ARI",
@@ -4655,12 +4728,12 @@
           "pos": "LB",
           "practice": "Wed LP · Thu LP · Fri LP",
           "estimated": false,
-          "status": "Questionable",
-          "play_pct": 80,
+          "status": "none",
+          "play_pct": 100,
           "type": "injury",
-          "note": "Calf; Cardinals On SI (Sat 11/28) expects him cleared to play - ARI elevated only WR Zay Jones, no TE/LB insurance",
-          "source": "azcardinals.com/team/injury-report (official Wk12 report, Wed/Thu/Fri + game status, both teams); nfl.com/injuries Wk12 (Fri 11/27); Cardinals On SI via Yahoo (Sat 11/28 3:49 PM PT)",
-          "pulled_at": "Sun 11/29 8:20 AM PT"
+          "note": "ACTIVE (was Questionable) - Cleared ahead of game time",
+          "source": "official inactives - SI Cardinals On SI 'last-second injury boost' (Sun 11/29 2:58 PM ET)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "ARI",
@@ -4736,9 +4809,9 @@
           "status": "none",
           "play_pct": 100,
           "type": "depth",
-          "note": "Starts for Beck (2nd straight start; started Wk11 vs KC)",
+          "note": "Starts at QB with Beck out (SI Sun 11/29 2:51 PM ET); Joey Aguilar inactive",
           "source": "si.com Commanders On SI final injury report (Fri 11/27); inviewpress Fri 11/27",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "WSH",
@@ -4749,9 +4822,9 @@
           "status": "Out",
           "play_pct": 0,
           "type": "injury",
-          "note": "Ankle; 2nd straight missed game; Rasul Douglas expected to replace; no IR decision",
-          "source": "azcardinals.com/team/injury-report (official Wk12 report, Wed/Thu/Fri + game status, both teams); nfl.com/injuries Wk12 (Fri 11/27); si.com Commanders On SI final injury report (Fri 11/27)",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "note": "INACTIVE (official inactives). Ankle; 2nd straight missed game. Rasul Douglas steps in",
+          "source": "official inactives - Hogs Haven inactives via Yahoo syndication (Sun 2:57 PM ET; Cardinals block cut off in fetch); SI Commanders On SI",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "WSH",
@@ -4760,11 +4833,11 @@
           "practice": "Wed LP (est.) · Thu LP · Fri FP",
           "estimated": true,
           "status": "none",
-          "play_pct": 95,
+          "play_pct": 97,
           "type": "injury",
-          "note": "Foot; full Fri, no designation",
+          "note": "Not on WSH inactive list as fetched (5 names) - expected active; list may be incomplete. Foot; full Fri, no designation",
           "source": "azcardinals.com/team/injury-report (official Wk12 report, Wed/Thu/Fri + game status, both teams); si.com Commanders On SI final injury report (Fri 11/27)",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "WSH",
@@ -4773,11 +4846,11 @@
           "practice": "Wed LP (est.) · Thu LP · Fri FP",
           "estimated": true,
           "status": "none",
-          "play_pct": 95,
+          "play_pct": 97,
           "type": "injury",
-          "note": "Rib; full Fri, no designation",
+          "note": "Not on WSH inactive list as fetched (5 names) - expected active; list may be incomplete. Rib; full Fri, no designation",
           "source": "azcardinals.com/team/injury-report (official Wk12 report, Wed/Thu/Fri + game status, both teams); si.com Commanders On SI final injury report (Fri 11/27)",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "WSH",
@@ -4786,11 +4859,11 @@
           "practice": "Wed DNP (personal, est.) · Thu removed · Fri not listed",
           "estimated": true,
           "status": "none",
-          "play_pct": 95,
+          "play_pct": 97,
           "type": "personal",
-          "note": "Personal (NIR) Wed only; returned, off report Thu+Fri per official azcardinals.com table and SI. nfl.com still shows a DNP row with no status (likely stale Wed entry)",
+          "note": "Not on WSH inactive list as fetched (5 names) - expected active; list may be incomplete. Personal (NIR) Wed only; returned, off report Thu+Fri per official azcardinals.com table and SI. nfl.com still shows a DNP row with no status (likely stale Wed entry)",
           "source": "azcardinals.com/team/injury-report (official Wk12 report, Wed/Thu/Fri + game status, both teams); si.com Commanders On SI final injury report (Fri 11/27); azcardinals.com Thu article",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "WSH",
@@ -5181,6 +5254,110 @@
           "note": "Elevated from PS Sat 11/28",
           "source": "nfltraderumors.co NFL Transactions Saturday 11/28 (pub 11/28 8:06 AM PT)",
           "pulled_at": "Sat 11/28 6:50 PM PT"
+        },
+        {
+          "team": "ARI",
+          "player": "Joey Aguilar",
+          "pos": "",
+          "practice": "-",
+          "estimated": false,
+          "status": "Out",
+          "play_pct": 0,
+          "type": "injury",
+          "note": "INACTIVE (official inactives). Reason/position not given in source",
+          "source": "official inactives - SI Cardinals On SI 'last-second injury boost' (Sun 11/29 2:58 PM ET)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
+        },
+        {
+          "team": "ARI",
+          "player": "Starling Thomas V",
+          "pos": "",
+          "practice": "-",
+          "estimated": false,
+          "status": "Out",
+          "play_pct": 0,
+          "type": "injury",
+          "note": "INACTIVE (official inactives). Reason/position not given in source",
+          "source": "official inactives - SI Cardinals On SI 'last-second injury boost' (Sun 11/29 2:58 PM ET)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
+        },
+        {
+          "team": "ARI",
+          "player": "Andrew Billings",
+          "pos": "",
+          "practice": "-",
+          "estimated": false,
+          "status": "Out",
+          "play_pct": 0,
+          "type": "injury",
+          "note": "INACTIVE (official inactives). Reason/position not given in source",
+          "source": "official inactives - SI Cardinals On SI 'last-second injury boost' (Sun 11/29 2:58 PM ET)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
+        },
+        {
+          "team": "ARI",
+          "player": "Kingsley Eguakun",
+          "pos": "",
+          "practice": "-",
+          "estimated": false,
+          "status": "Out",
+          "play_pct": 0,
+          "type": "injury",
+          "note": "INACTIVE (official inactives). Reason/position not given in source",
+          "source": "official inactives - SI Cardinals On SI 'last-second injury boost' (Sun 11/29 2:58 PM ET)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
+        },
+        {
+          "team": "WSH",
+          "player": "Athan Kaliakmanis",
+          "pos": "QB",
+          "practice": "-",
+          "estimated": false,
+          "status": "Out",
+          "play_pct": 0,
+          "type": "rest",
+          "note": "INACTIVE (official inactives). Emergency 3rd QB",
+          "source": "official inactives - Hogs Haven inactives via Yahoo syndication (Sun 2:57 PM ET; Cardinals block cut off in fetch)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
+        },
+        {
+          "team": "WSH",
+          "player": "Robert Henry Jr.",
+          "pos": "RB",
+          "practice": "-",
+          "estimated": false,
+          "status": "Out",
+          "play_pct": 0,
+          "type": "rest",
+          "note": "INACTIVE (official inactives). Reason not given",
+          "source": "official inactives - Hogs Haven inactives via Yahoo syndication (Sun 2:57 PM ET; Cardinals block cut off in fetch)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
+        },
+        {
+          "team": "WSH",
+          "player": "Ricky Barber",
+          "pos": "DL",
+          "practice": "-",
+          "estimated": false,
+          "status": "Out",
+          "play_pct": 0,
+          "type": "rest",
+          "note": "INACTIVE (official inactives). Reason not given",
+          "source": "official inactives - Hogs Haven inactives via Yahoo syndication (Sun 2:57 PM ET; Cardinals block cut off in fetch)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
+        },
+        {
+          "team": "WSH",
+          "player": "Tanoa Togiai",
+          "pos": "G",
+          "practice": "-",
+          "estimated": false,
+          "status": "Out",
+          "play_pct": 0,
+          "type": "rest",
+          "note": "INACTIVE (official inactives). Reason not given",
+          "source": "official inactives - Hogs Haven inactives via Yahoo syndication (Sun 2:57 PM ET; Cardinals block cut off in fetch)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         }
       ],
       "roster_moves": [
@@ -5197,8 +5374,8 @@
       "home": "SF",
       "kickoff": "2026-11-29T21:25:00Z",
       "week": 12,
-      "pulled_at": "Sun 11/29 8:20 AM PT",
-      "pulled_iso": "2026-11-29T08:20:00-08:00",
+      "pulled_at": "Sun 11/29 12:10 PM PT",
+      "pulled_iso": "2026-11-29T12:10:00-08:00",
       "sources_checked": [
         "seahawks.com/news/week-12-injury-report-seahawks-at-49ers (Fri 11/27 3:04 PM, official SEA Out list + SF statuses)",
         "49ers.com/news/brock-purdy-out-mac-jones-to-start-vs-seahawks-practice-report-seavssf (Fri 11/27 3:51 PM, official SF Wed/Thu/Fri table + statuses)",
@@ -5221,7 +5398,13 @@
         "cbssports.com Week 12 odds/lines (DK, stamped Nov 29 10:52 AM ET)",
         "cbssports.com NFL Week 12 injury report (Fri 11/27 9:36 PM ET)",
         "sports.yahoo.com HEAVY 49ers Thursday practice (Fri 11/27)",
-        "nfltraderumors.co NFL Transactions Sat 11/28 (re-checked)"
+        "nfltraderumors.co NFL Transactions Sat 11/28 (re-checked)",
+        "49erswebzone.com 49ers inactives (Sun 11:57 AM PT) [inactives]",
+        "sports.mynorthwest.com Seahawks-49ers inactives (Sun 12:06 PM PT, quoting Seahawks PR) [inactives]",
+        "sports.yahoo.com Niners Wire live (injury report 1:00 PM ET)",
+        "nbcsports.com Evans expected to play (Sun 8:35 AM ET)",
+        "vavel.com SEA-SF (2:29 PM ET)",
+        "foxsports.com Week 12 odds (bet365, 11/28)"
       ],
       "sources_unreachable": [
         "espn.com/nfl/game/_/gameId/401873091 (fetch permission not answered)",
@@ -5229,11 +5412,12 @@
         "Seahawks Friday practice participation column (seahawks.com table blank for Fri; only Out list + 'all others will go')",
         "espn.com/nfl/odds/_/gameId/401873091 and espn.com/nfl/game/_/gameId/401873091 (permission not answered)",
         "actionnetwork.com SEA-SF odds page (site error)",
-        "thespread.com SEA-SF preview (site error)"
+        "thespread.com SEA-SF preview (site error)",
+        "seahawks.com / 49ers.com inactives posts not fetched directly (quoted via Seattle Sports / 49erswebzone)"
       ],
       "line_before": "SEA -1.5 (SF +1.5) at DraftKings after Purdy ruled out (SI, Fri 11/27 5:42 PM ET); total post-news not found (last seen 45.5 DK Thu)",
       "line_now": "SEA -1.5; ML SEA -121 / SF +103; O/U 42.5 (DraftKings via CBS Sports, stamped Nov 29 10:52 AM ET). Spread juice not shown.",
-      "line_moved_on_news": "Spread held at SEA -1.5 since Fri's Purdy news; total fell from 45.5 (Thu) to 42.5 with Mac Jones starting. Evans 'expected to play' (Sun AM) - no visible move.",
+      "line_moved_on_news": "Spread held at SEA -1.5 since Fri's Purdy news; total fell from 45.5 (Thu) to 42.5 with Mac Jones starting. Evans 'expected to play' (Sun AM) - no visible move. Sun 12:10 PM PT: all SF questionables active; no post-inactives line found (bet365 11/28: SEA -1.5, ML -120/+100, 42.5).",
       "top3": [
         {
           "player": "Brock Purdy",
@@ -5252,10 +5436,10 @@
         }
       ],
       "clusters": [
-        "SEA OL: RT Lucas OUT + LG Nelson OUT (Cross back at LT, Bradford no designation)",
-        "SF WR: Watkins OUT, Evans Q but expected to play (Schefter), Kirk/Pearsall/Stribling IR",
-        "SF secondary: Stout Q (LP all week), Neal Q; Lenoir cleared (FP Fri); Hobbs activated",
-        "SF OL: McKivitz IR; Pleasants Q pending IR activation Sat"
+        "SEA OL: RT Lucas + LG Nelson INACTIVE (Lundt also inactive)",
+        "SF WR: Watkins INACTIVE; Evans ACTIVE; Kirk/Pearsall/Stribling IR",
+        "SF secondary: Stout, Neal, Hobbs ACTIVE; Prysock inactive",
+        "SF OL: McKivitz IR; Pleasants ACTIVE (off IR)"
       ],
       "replacements": [
         {
@@ -5288,16 +5472,12 @@
       ],
       "unknowns": [
         {
-          "what": "Greenlaw / Stout / Neal / Pleasants active or inactive (no game-day reports found yet); Evans confirmation",
-          "known_by": "Sun 11/29 11:55 AM PT (inactives)"
+          "what": "Evans/Greenlaw snap counts (active but questionable all week)",
+          "known_by": "In-game"
         },
         {
-          "what": "Seahawks Friday practice participation for no-designation players",
-          "known_by": "nfl.com official report (not reached)"
-        },
-        {
-          "what": "Spread juice / other books (ESPN odds page unreachable)",
-          "known_by": "pre-kick"
+          "what": "Post-inactives line move (no snapshot after 10:52 AM ET found)",
+          "known_by": "Kickoff 1:25 PM PT"
         }
       ],
       "players": [
@@ -5310,9 +5490,9 @@
           "status": "Out",
           "play_pct": 0,
           "type": "injury",
-          "note": "Ankle; ruled out",
-          "source": "seahawks.com Week 12 injury report (Fri 11/27 3:04 PM) - official Out list; all others no designation",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "note": "INACTIVE (official inactives). Ankle; ruled out",
+          "source": "official inactives - mynorthwest.com Seattle Sports inactives (Sun 11/29 12:06 PM PT, citing Seahawks PR)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "SEA",
@@ -5323,9 +5503,9 @@
           "status": "Out",
           "play_pct": 0,
           "type": "injury",
-          "note": "Knee; ruled out",
-          "source": "seahawks.com Week 12 injury report (Fri 11/27 3:04 PM) - official Out list; all others no designation",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "note": "INACTIVE (official inactives). Knee; ruled out",
+          "source": "official inactives - mynorthwest.com Seattle Sports inactives (Sun 11/29 12:06 PM PT, citing Seahawks PR)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "SEA",
@@ -5336,9 +5516,9 @@
           "status": "Out",
           "play_pct": 0,
           "type": "injury",
-          "note": "Toe; ruled out Fri (new Out vs Thu)",
-          "source": "seahawks.com Week 12 injury report (Fri 11/27 3:04 PM) - official Out list; all others no designation",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "note": "INACTIVE (official inactives). Toe; ruled out Fri (new Out vs Thu)",
+          "source": "official inactives - mynorthwest.com Seattle Sports inactives (Sun 11/29 12:06 PM PT, citing Seahawks PR)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "SEA",
@@ -5347,11 +5527,11 @@
           "practice": "Wed FP · Thu FP · Fri FP",
           "estimated": false,
           "status": "none",
-          "play_pct": 97,
+          "play_pct": 100,
           "type": "injury",
-          "note": "Quad/ribs; will start (full all 3 days per ESPN Brady Henderson); off designations",
-          "source": "seahawks.com Week 12 injury report (Fri 11/27 3:04 PM) - official Out list; all others no designation + ESPN Henderson 11/27",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "note": "Active - 'no surprises' on SEA inactives. Quad/ribs; will start (full all 3 days per ESPN Brady Henderson); off designations",
+          "source": "seahawks.com Week 12 injury report (Fri 11/27 3:04 PM) - official Out list; all others no designation + ESPN Henderson 11/27; mynorthwest.com Seattle Sports inactives (Sun 11/29 12:06 PM PT, citing Seahawks PR)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "SEA",
@@ -5360,11 +5540,11 @@
           "practice": "Wed LP · Thu LP · Fri FP",
           "estimated": false,
           "status": "none",
-          "play_pct": 95,
+          "play_pct": 100,
           "type": "injury",
-          "note": "Ankle; upgraded to full Fri, no designation",
-          "source": "seahawks.com Week 12 injury report (Fri 11/27 3:04 PM) - official Out list; all others no designation + ESPN Henderson 11/27",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "note": "Active - 'no surprises' on SEA inactives. Ankle; upgraded to full Fri, no designation",
+          "source": "seahawks.com Week 12 injury report (Fri 11/27 3:04 PM) - official Out list; all others no designation + ESPN Henderson 11/27; mynorthwest.com Seattle Sports inactives (Sun 11/29 12:06 PM PT, citing Seahawks PR)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "SEA",
@@ -5373,11 +5553,11 @@
           "practice": "Wed LP · Thu LP · Fri ?",
           "estimated": false,
           "status": "none",
-          "play_pct": 92,
+          "play_pct": 100,
           "type": "injury",
-          "note": "Stinger; returning after missing 2 games (Macdonald: 'might be our best player')",
-          "source": "seahawks.com Week 12 injury report (Fri 11/27 3:04 PM) - official Out list; all others no designation",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "note": "Active - 'no surprises' on SEA inactives. Stinger; returning after missing 2 games (Macdonald: 'might be our best player')",
+          "source": "seahawks.com Week 12 injury report (Fri 11/27 3:04 PM) - official Out list; all others no designation; mynorthwest.com Seattle Sports inactives (Sun 11/29 12:06 PM PT, citing Seahawks PR)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "SEA",
@@ -5386,11 +5566,11 @@
           "practice": "Wed LP · Thu FP · Fri ?",
           "estimated": false,
           "status": "none",
-          "play_pct": 95,
+          "play_pct": 100,
           "type": "injury",
-          "note": "Ankle; returning after missing 3 games",
-          "source": "seahawks.com Week 12 injury report (Fri 11/27 3:04 PM) - official Out list; all others no designation",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "note": "Active - 'no surprises' on SEA inactives. Ankle; returning after missing 3 games",
+          "source": "seahawks.com Week 12 injury report (Fri 11/27 3:04 PM) - official Out list; all others no designation; mynorthwest.com Seattle Sports inactives (Sun 11/29 12:06 PM PT, citing Seahawks PR)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "SEA",
@@ -5399,11 +5579,11 @@
           "practice": "Wed LP · Thu LP · Fri ?",
           "estimated": false,
           "status": "none",
-          "play_pct": 90,
+          "play_pct": 100,
           "type": "injury",
-          "note": "Right elbow; backup; no designation (Fri participation not published in sources found)",
-          "source": "seahawks.com Week 12 injury report (Fri 11/27 3:04 PM) - official Out list; all others no designation",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "note": "Active - 'no surprises' on SEA inactives. Right elbow; backup; no designation (Fri participation not published in sources found)",
+          "source": "seahawks.com Week 12 injury report (Fri 11/27 3:04 PM) - official Out list; all others no designation; mynorthwest.com Seattle Sports inactives (Sun 11/29 12:06 PM PT, citing Seahawks PR)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "SEA",
@@ -5411,12 +5591,12 @@
           "pos": "QB",
           "practice": "Wed DNP · Thu DNP · Fri ?",
           "estimated": false,
-          "status": "none",
-          "play_pct": 80,
-          "type": "injury",
-          "note": "Illness; no designation (3rd QB) (Fri participation not published in sources found)",
-          "source": "seahawks.com Week 12 injury report (Fri 11/27 3:04 PM) - official Out list; all others no designation",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "status": "Out",
+          "play_pct": 0,
+          "type": "rest",
+          "note": "INACTIVE (official inactives). Emergency 3rd QB (Seahawks PR)",
+          "source": "official inactives - mynorthwest.com Seattle Sports inactives (Sun 11/29 12:06 PM PT, citing Seahawks PR)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "SEA",
@@ -5425,11 +5605,11 @@
           "practice": "Wed LP · Thu LP · Fri ?",
           "estimated": false,
           "status": "none",
-          "play_pct": 88,
+          "play_pct": 100,
           "type": "injury",
-          "note": "Knee, illness; no designation",
-          "source": "seahawks.com Week 12 injury report (Fri 11/27 3:04 PM) - official Out list; all others no designation",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "note": "Active - 'no surprises' on SEA inactives. Knee, illness; no designation",
+          "source": "seahawks.com Week 12 injury report (Fri 11/27 3:04 PM) - official Out list; all others no designation; mynorthwest.com Seattle Sports inactives (Sun 11/29 12:06 PM PT, citing Seahawks PR)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "SEA",
@@ -5438,11 +5618,11 @@
           "practice": "Wed LP · Thu LP · Fri ?",
           "estimated": false,
           "status": "none",
-          "play_pct": 90,
+          "play_pct": 100,
           "type": "injury",
-          "note": "Knee; no designation",
-          "source": "seahawks.com Week 12 injury report (Fri 11/27 3:04 PM) - official Out list; all others no designation",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "note": "Active - 'no surprises' on SEA inactives. Knee; no designation",
+          "source": "seahawks.com Week 12 injury report (Fri 11/27 3:04 PM) - official Out list; all others no designation; mynorthwest.com Seattle Sports inactives (Sun 11/29 12:06 PM PT, citing Seahawks PR)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "SEA",
@@ -5451,11 +5631,11 @@
           "practice": "Wed DNP · Thu LP · Fri ?",
           "estimated": false,
           "status": "none",
-          "play_pct": 88,
+          "play_pct": 100,
           "type": "injury",
-          "note": "Shoulder; no designation",
-          "source": "seahawks.com Week 12 injury report (Fri 11/27 3:04 PM) - official Out list; all others no designation",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "note": "Active - 'no surprises' on SEA inactives. Shoulder; no designation",
+          "source": "seahawks.com Week 12 injury report (Fri 11/27 3:04 PM) - official Out list; all others no designation; mynorthwest.com Seattle Sports inactives (Sun 11/29 12:06 PM PT, citing Seahawks PR)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "SEA",
@@ -5464,11 +5644,11 @@
           "practice": "Wed - · Thu LP · Fri ?",
           "estimated": false,
           "status": "none",
-          "play_pct": 85,
+          "play_pct": 100,
           "type": "injury",
-          "note": "Ankle; no designation",
-          "source": "seahawks.com Week 12 injury report (Fri 11/27 3:04 PM) - official Out list; all others no designation",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "note": "Active - 'no surprises' on SEA inactives. Ankle; no designation",
+          "source": "seahawks.com Week 12 injury report (Fri 11/27 3:04 PM) - official Out list; all others no designation; mynorthwest.com Seattle Sports inactives (Sun 11/29 12:06 PM PT, citing Seahawks PR)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "SEA",
@@ -5477,11 +5657,11 @@
           "practice": "Wed FP · Thu LP · Fri ?",
           "estimated": false,
           "status": "none",
-          "play_pct": 90,
+          "play_pct": 100,
           "type": "injury",
-          "note": "Toe; no designation",
-          "source": "seahawks.com Week 12 injury report (Fri 11/27 3:04 PM) - official Out list; all others no designation",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "note": "Active - 'no surprises' on SEA inactives. Toe; no designation",
+          "source": "seahawks.com Week 12 injury report (Fri 11/27 3:04 PM) - official Out list; all others no designation; mynorthwest.com Seattle Sports inactives (Sun 11/29 12:06 PM PT, citing Seahawks PR)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "SEA",
@@ -5505,9 +5685,9 @@
           "status": "Out",
           "play_pct": 0,
           "type": "injury",
-          "note": "Ankle (mid-ankle sprain, no surgery); Shanahan optimistic for Wk 13 at NYG. Mac Jones starts, Kurtis Rourke backup",
-          "source": "49ers.com 'Brock Purdy OUT, Mac Jones to start' practice report (Fri 11/27 3:51 PM) - official + ESPN/nfl.com 11/27",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "note": "INACTIVE (official inactives). Ankle (mid-ankle sprain, no surgery); Shanahan optimistic for Wk 13 at NYG. Mac Jones starts, Kurtis Rourke backup",
+          "source": "official inactives - 49erswebzone.com '49ers announce these 5 players as inactive' (Sun 11/29 11:57 AM PT, rev 12:02 PM PT); mynorthwest.com Seattle Sports (12:06 PM PT, citing 49ers PR)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "SF",
@@ -5518,9 +5698,9 @@
           "status": "Out",
           "play_pct": 0,
           "type": "injury",
-          "note": "Groin; Demarcus Robinson expected to take his game-day spot (NBC Bay Area)",
-          "source": "49ers.com 'Brock Purdy OUT, Mac Jones to start' practice report (Fri 11/27 3:51 PM) - official",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "note": "INACTIVE (official inactives). Groin; Demarcus Robinson expected to take his game-day spot (NBC Bay Area)",
+          "source": "official inactives - 49erswebzone.com '49ers announce these 5 players as inactive' (Sun 11/29 11:57 AM PT, rev 12:02 PM PT); mynorthwest.com Seattle Sports (12:06 PM PT, citing 49ers PR)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "SF",
@@ -5528,12 +5708,12 @@
           "pos": "WR",
           "practice": "Wed DNP · Thu LP · Fri LP",
           "estimated": false,
-          "status": "Questionable",
-          "play_pct": 85,
+          "status": "none",
+          "play_pct": 100,
           "type": "injury",
-          "note": "Achilles tendinitis; Schefter (Sun AM): expected to play",
-          "source": "x.com/AdamSchefter Sun 11/29; PFT via Yahoo Sun 11/29 5:43 AM PT; 49ers.com Fri report (Q)",
-          "pulled_at": "Sun 11/29 8:20 AM PT"
+          "note": "ACTIVE (was Questionable) - Active per 49ers inactives coverage",
+          "source": "official inactives - 49erswebzone.com '49ers announce these 5 players as inactive' (Sun 11/29 11:57 AM PT, rev 12:02 PM PT); mynorthwest.com Seattle Sports (12:06 PM PT, citing 49ers PR)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "SF",
@@ -5541,12 +5721,12 @@
           "pos": "LB",
           "practice": "Wed LP · Thu LP · Fri LP",
           "estimated": false,
-          "status": "Questionable",
-          "play_pct": 70,
+          "status": "none",
+          "play_pct": 100,
           "type": "injury",
-          "note": "Neck; limited all week; no game-day update found as of Sun 8:15 AM PT",
-          "source": "49ers.com 'Brock Purdy OUT, Mac Jones to start' practice report (Fri 11/27 3:51 PM) - official; CBS Week 12 injury report (re-checked Sun)",
-          "pulled_at": "Sun 11/29 8:20 AM PT"
+          "note": "ACTIVE (was Questionable) - Active per 49ers inactives coverage",
+          "source": "official inactives - 49erswebzone.com '49ers announce these 5 players as inactive' (Sun 11/29 11:57 AM PT, rev 12:02 PM PT); mynorthwest.com Seattle Sports (12:06 PM PT, citing 49ers PR)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "SF",
@@ -5554,12 +5734,12 @@
           "pos": "CB",
           "practice": "Wed LP · Thu LP · Fri LP",
           "estimated": false,
-          "status": "Questionable",
-          "play_pct": 65,
+          "status": "none",
+          "play_pct": 100,
           "type": "injury",
-          "note": "Shoulder, neck; limited all week; no game-day update found as of Sun 8:15 AM PT",
-          "source": "49ers.com 'Brock Purdy OUT, Mac Jones to start' practice report (Fri 11/27 3:51 PM) - official; CBS Week 12 injury report (re-checked Sun)",
-          "pulled_at": "Sun 11/29 8:20 AM PT"
+          "note": "ACTIVE (was Questionable) - Active per 49ers inactives coverage",
+          "source": "official inactives - 49erswebzone.com '49ers announce these 5 players as inactive' (Sun 11/29 11:57 AM PT, rev 12:02 PM PT); mynorthwest.com Seattle Sports (12:06 PM PT, citing 49ers PR)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "SF",
@@ -5567,12 +5747,12 @@
           "pos": "S",
           "practice": "Wed DNP · Thu DNP · Fri LP",
           "estimated": false,
-          "status": "Questionable",
-          "play_pct": 40,
+          "status": "none",
+          "play_pct": 100,
           "type": "injury",
-          "note": "Knee, foot; first practice Fri; no game-day update found as of Sun 8:15 AM PT",
-          "source": "49ers.com 'Brock Purdy OUT, Mac Jones to start' practice report (Fri 11/27 3:51 PM) - official; CBS Week 12 injury report (re-checked Sun)",
-          "pulled_at": "Sun 11/29 8:20 AM PT"
+          "note": "ACTIVE (was Questionable) - Active per 49erswebzone (not mentioned by Seattle Sports)",
+          "source": "official inactives - 49erswebzone.com (Sun 11/29 11:57 AM PT)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "SF",
@@ -5580,12 +5760,12 @@
           "pos": "OT",
           "practice": "Wed LP · Thu FP · Fri FP",
           "estimated": false,
-          "status": "Questionable",
-          "play_pct": 75,
+          "status": "none",
+          "play_pct": 100,
           "type": "injury",
-          "note": "Knee; ACTIVATED from IR Sat 11/28",
-          "source": "nfltraderumors.co NFL Transactions Sat 11/28 (11:06 AM ET)",
-          "pulled_at": "Sat 11/28 6:55 PM PT"
+          "note": "ACTIVE (was Questionable) - Active per 49erswebzone (not mentioned by Seattle Sports)",
+          "source": "official inactives - 49erswebzone.com (Sun 11/29 11:57 AM PT)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "SF",
@@ -5619,12 +5799,12 @@
           "pos": "DE",
           "practice": "Wed FP · Thu FP · Fri FP",
           "estimated": false,
-          "status": "none",
-          "play_pct": 97,
-          "type": "injury",
-          "note": "Ankle",
-          "source": "49ers.com 'Brock Purdy OUT, Mac Jones to start' practice report (Fri 11/27 3:51 PM) - official",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "status": "Out",
+          "play_pct": 0,
+          "type": "rest",
+          "note": "INACTIVE (official inactives). Was FP all week, no designation",
+          "source": "official inactives - 49erswebzone.com '49ers announce these 5 players as inactive' (Sun 11/29 11:57 AM PT, rev 12:02 PM PT); mynorthwest.com Seattle Sports (12:06 PM PT, citing 49ers PR)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "SF",
@@ -5698,11 +5878,11 @@
           "practice": "-",
           "estimated": false,
           "status": "none",
-          "play_pct": 90,
+          "play_pct": 100,
           "type": "injury",
-          "note": "Hamstring; activated from IR Wed, off injury report",
+          "note": "ACTIVE (49erswebzone)",
           "source": "49ers.com 'Brock Purdy OUT, Mac Jones to start' practice report (Fri 11/27 3:51 PM) - official",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         },
         {
           "team": "SEA",
@@ -5950,6 +6130,58 @@
           "note": "Elevated from PS Sat 11/28",
           "source": "nfltraderumors.co NFL Transactions Saturday 11/28 (pub 11/28 8:06 AM PT)",
           "pulled_at": "Sat 11/28 6:50 PM PT"
+        },
+        {
+          "team": "SF",
+          "player": "Enrique Cruz Jr.",
+          "pos": "OL",
+          "practice": "-",
+          "estimated": false,
+          "status": "Out",
+          "play_pct": 0,
+          "type": "rest",
+          "note": "INACTIVE (official inactives). ",
+          "source": "official inactives - 49erswebzone.com '49ers announce these 5 players as inactive' (Sun 11/29 11:57 AM PT, rev 12:02 PM PT); mynorthwest.com Seattle Sports (12:06 PM PT, citing 49ers PR)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
+        },
+        {
+          "team": "SF",
+          "player": "Ephesians Prysock",
+          "pos": "CB",
+          "practice": "-",
+          "estimated": false,
+          "status": "Out",
+          "play_pct": 0,
+          "type": "rest",
+          "note": "INACTIVE (official inactives). ",
+          "source": "official inactives - 49erswebzone.com '49ers announce these 5 players as inactive' (Sun 11/29 11:57 AM PT, rev 12:02 PM PT); mynorthwest.com Seattle Sports (12:06 PM PT, citing 49ers PR)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
+        },
+        {
+          "team": "SEA",
+          "player": "Emanuel Wilson",
+          "pos": "RB",
+          "practice": "-",
+          "estimated": false,
+          "status": "Out",
+          "play_pct": 0,
+          "type": "rest",
+          "note": "INACTIVE (official inactives). ",
+          "source": "official inactives - mynorthwest.com Seattle Sports inactives (Sun 11/29 12:06 PM PT, citing Seahawks PR)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
+        },
+        {
+          "team": "SEA",
+          "player": "Chase Lundt",
+          "pos": "OT",
+          "practice": "-",
+          "estimated": false,
+          "status": "Out",
+          "play_pct": 0,
+          "type": "rest",
+          "note": "INACTIVE (official inactives). ",
+          "source": "official inactives - mynorthwest.com Seattle Sports inactives (Sun 11/29 12:06 PM PT, citing Seahawks PR)",
+          "pulled_at": "Sun 11/29 12:10 PM PT"
         }
       ],
       "roster_moves": [
