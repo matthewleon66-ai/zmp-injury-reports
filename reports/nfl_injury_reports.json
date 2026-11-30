@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T20:10:00Z",
+  "updated": "2026-11-30T00:08:24Z",
   "reports": [
     {
       "espn_event_id": "401873087",
@@ -6198,9 +6198,17 @@
       "home": "CLE",
       "kickoff": "2026-11-30T01:20:00Z",
       "week": 12,
-      "pulled_at": "Sun 11/29 8:11 AM PT",
-      "pulled_iso": "2026-11-29T08:11:00-08:00",
+      "pulled_at": "Sun 11/29 4:08 PM PT",
+      "pulled_iso": "2026-11-29T16:08-08:00",
       "sources_checked": [
+        "sports.yahoo.com Raiders-Browns live blog: official inactives both teams (Sun 11/29 3:59 PM PT)",
+        "nbcsports.com PFT: Bowers, Boston inactive for Raiders-Browns (Sun 11/29 4:02 PM PT)",
+        "nbcsports.com Rotoworld: Bowers inactive for second straight game (Sun 11/29)",
+        "si.com Bowers injury update / betting impact (Sun 11/29)",
+        "sportsbettingdime.com closing odds + weather (BetMGM/Polymarket/Novig as of 1:23 PM PT; pub 3:20 PM PT)",
+        "sportsbettingdime.com public splits (Sun 12:33 PM PT)",
+        "cbssports.com SNF prediction/odds (Sun 11:20 AM PT)",
+        "covers.com SNF best bets (upd Sun 12:20 PM PT; Kalshi-based tables)",
         "raiders.com/news/raiders-browns-week-12-injury-report (Fri 11/27 1:45 PM, official Wed/Thu/Fri + statuses, both teams)",
         "abc7.com (ESPN) Bowers DNP Fri, questionable (11/27)",
         "foxsports.com Bowers questionable again (11/27 4:20 PM ET)",
@@ -6222,96 +6230,84 @@
         "espn.com Week 12 odds story (DraftKings, upd Fri 11/27 7:30 PM PT)"
       ],
       "sources_unreachable": [
-        "reviewjournal.com Bowers article (client error)",
-        "silverandblackpride.com injury article (robots disallowed)",
+        "dawgsbynature.com inactives article (robots disallowed)",
+        "cbssports.com 'Raiders inactives vs Browns' (returned a 2012 article)",
         "nfl.com/injuries (not fetched)",
-        "espn.com odds page (not fetched this run)",
-        "reviewjournal.com Raiders IR story (client error Sat)",
-        "Official inactives not yet posted (due 3:50 PM PT)",
-        "No 2026 weather article found (weather only via VSiN line note)"
+        "No live sportsbook line after ~1:23 PM PT found; no 2026 team source confirming CLE starting QB"
       ],
-      "line_before": "CLE -4.5 / O/U 41.5 (BetMGM via RotoWire, Fri 11/27 5:52 PM ET); Hard Rock CLE -4.5 / 40 (VegasInsider). 97% of spread money on LV (RotoWire).",
-      "line_now": "CLE -5.5 / O/U 38.5 (Covers 'lines as of 11/29', book not named, Sun 3:43 AM PT); Circa CLE -4.5 / 38.5, ML CLE -225 / LV +195 (VSiN, Sat 11/28); DraftKings LV ML +190 (SI, Sun 6:30 AM PT).",
-      "line_moved_on_news": "Total yes, on weather not injuries: down from ~41 to 38.5 (Circa 41->38.5 on rain/wind forecast per VSiN). Spread drifted CLE -4.5 -> -5.5 at Covers' listed book, but that number predates Rapoport's Sun 7:57 AM PT 'Bowers unlikely' report and no source attributes it to injury news; watch for a further move toward CLE.",
+      "line_before": "Open BetMGM CLE -4.5 / O/U 40.5, ML CLE -205 / LV +171 (SBD). Sat Circa CLE -4.5 / 38.5.",
+      "line_now": "BetMGM CLE -6.5 (-105) / LV +6 (-112); Novig O/U 38.5; Polymarket ML CLE 70¢ (-233) / LV 31¢ (+223) (SBD, Sun 1:23 PM PT). Other Sun quotes: CLE -6 / 38, ML -256/+210 (SBD splits); CBS CLE -6 / 38.5.",
+      "line_moved_on_news": "Yes: spread moved 2 pts toward CLE (-4.5 -> -6/-6.5) after Sun-AM reports that Bowers would sit; total fell ~2 (40.5 -> 38-38.5), mostly on rain/wind forecast. Inactives confirmed what the market had priced; no further move found.",
       "top3": [
         {
           "player": "Brock Bowers",
           "team": "LV",
-          "why": "TE1 now UNLIKELY to play (Rapoport, Sun AM); Week 13 bye makes a rest week likely. Inactives at 3:50 PM PT confirm."
+          "why": "CONFIRMED INACTIVE. LV loses TE1/top target; Mayer + Runyon at TE, Bech and Jeanty absorb targets. Already priced (line moved 2 pts to CLE)."
         },
         {
-          "player": "Raiders DT room",
+          "player": "Raiders DT room (Butler, Hemingway, Pegues)",
           "team": "LV",
-          "why": "Butler, Hemingway (2 starters) + Keenan OUT; Pegues Q. LV already 32nd vs run - CLE run game edge."
+          "why": "All 3 INACTIVE plus Keenan on IR - LV down 4 DTs vs a CLE run game; supports CLE spread/rushing."
         },
         {
-          "player": "Denzel Boston / Jackson Powers-Johnson",
+          "player": "Denzel Boston + Darrell Luter",
           "team": "CLE/LV",
-          "why": "CLE WR Boston a 'long shot' to play (Fowler, Sun AM); JPJ on IR (backup G, no starter change)."
+          "why": "Boston (CLE WR) INACTIVE - thins CLE passing game; Luter (LV CB) INACTIVE - thins LV secondary. Roughly offset; both lean Under in rain."
         }
       ],
       "clusters": [
-        "LV DT: Butler OUT, Hemingway OUT, Keenan OUT, Pegues Q - healthy: Booker, Fatukasi; Kwity Paye can slide inside; PS DTs Chris Williams/Brandon Cleveland/David Blay Jr. elevation candidates",
-        "CLE DE: Barnett OUT (Wright IR); McGuire back to LP, no designation"
+        "LV DT: Butler, Hemingway, Pegues INACTIVE + Keenan IR - 4 DTs down; Booker, Fatukasi, Chris Williams, Brandon Cleveland (elevated) left; Paye may slide inside",
+        "LV secondary: CB Luter + S Dalton Johnson inactive",
+        "CLE DE: Barnett inactive, Wright IR, Kromah inactive; McGuire active and starts"
       ],
       "replacements": [
         {
-          "out": "Brock Bowers (likely out)",
-          "replacement": "Michael Mayer (FP all week, back) + Carter Runyon (signed Sat); Jack Bech main target beneficiary (16 tgts last 2 wks per Rotoworld)",
+          "out": "Brock Bowers (INACTIVE)",
+          "replacement": "Michael Mayer + Carter Runyon at TE; Jack Bech and Ashton Jeanty more targets",
           "dropoff": "Large"
         },
         {
-          "out": "LV DTs Butler/Hemingway/Keenan",
-          "replacement": "Thomas Booker IV, Folorunso Fatukasi, Pegues (Q), Paye inside; possible PS elevations",
-          "dropoff": "Moderate-large (run defense)"
+          "out": "LV DTs Butler/Hemingway/Pegues (+Keenan IR)",
+          "replacement": "Thomas Booker IV, Folorunso Fatukasi, Chris Williams, Brandon Cleveland; Paye inside",
+          "dropoff": "Large (run defense)"
+        },
+        {
+          "out": "Darrell Luter (CB, INACTIVE)",
+          "replacement": "Next CB on depth chart (not confirmed)",
+          "dropoff": "Small-moderate"
+        },
+        {
+          "out": "Denzel Boston (WR, INACTIVE)",
+          "replacement": "Jerry Jeudy, KC Concepcion, Isaiah Bond, Harold Fannin Jr.",
+          "dropoff": "Moderate"
         },
         {
           "out": "Derek Barnett (DE)",
-          "replacement": "Isaiah McGuire starts",
+          "replacement": "Isaiah McGuire (active)",
           "dropoff": "Small"
-        },
-        {
-          "out": "Jackson Powers-Johnson (G)",
-          "replacement": "Trey Zuhn III already starting RG",
-          "dropoff": "None to starting lineup"
-        },
-        {
-          "out": "Denzel Boston (likely out)",
-          "replacement": "Jerry Jeudy, KC Concepcion, Isaiah Bond, Harold Fannin Jr. more work (Sporting News)",
-          "dropoff": "Moderate"
         }
       ],
       "conflicts": [
-        "Opening line: VegasInsider CLE -5/41 vs RotoWire (BetMGM) CLE -1.5/39.5 vs ESPN-DK -2.5/39.5; current consensus -4.5.",
-        "Current total: BetMGM 41.5 vs Hard Rock 40.",
-        "Boston injury: brownsnation says 'lower-body'; official report: quad. Used official.",
-        "Browns starting QB still not confirmed by a 2026 team source in this pull (search results were 2025 Shedeur Sanders stories).",
-        "Current total: old BetMGM 41.5 / Hard Rock 40 / DK 39.5 (Fri) vs Circa 38.5 (Sat) and Covers 38.5 (Sun). Used newest 38.5.",
-        "Spread Sun: Covers CLE -5.5 vs Circa -4.5 (Sat). Book for Covers number not named.",
-        "Rotoworld note says Mayer 'hurt in Week 11'; official report has Mayer FP all week (back), no designation. Used official.",
-        "Yahoo/DBN lists Cleveland & Goodlow as DEs and suggests Pegues unlikely; raiders.com release had Cleveland as DT and official report has Pegues FP all week. Kept official; Pegues play_pct trimmed.",
-        "Footballguys attributes Bowers report to ESPN; NBC/Rotoworld credits NFL Network's Rapoport. Used Rotoworld."
+        "Luter first name: Yahoo 'Carrell Luter Jr.' vs PFT 'Darrell Luter Jr.' - same player (official injury report: Darrell Luter). Used Darrell.",
+        "Spread now: SBD table CLE -6.5 (BetMGM) vs SBD splits/CBS CLE -6. Used newest BetMGM -6.5 as line_now.",
+        "Total now: 38.5 (Novig, CBS) vs 38 (SBD splits) vs 37.5 (Covers text). Used 38.5.",
+        "Weather: SBD gives both 'clear, 41F, SSW 11 mph' and '70%+ rain, gusts to 25 mph'; CBS says likely rain. Unresolved.",
+        "JJ Pegues was FP all week but INACTIVE - official inactives override the practice trend (earlier 75% estimate was wrong; DBN's Sun read was right).",
+        "Darrell Luter Q (70% est.) -> INACTIVE. Inactives win.",
+        "Browns starting QB: no 2026 team source confirms; previews name Deshaun Watson. Backups Gabriel (emergency 3rd) and Taylen Green inactive."
       ],
       "unknowns": [
         {
-          "what": "Bowers active/inactive (expected OUT per Rapoport)",
-          "known_by": "Sun 11/29 3:50 PM PT (inactives)"
-        },
-        {
-          "what": "Boston active/inactive (long shot per Fowler)",
-          "known_by": "Sun 11/29 3:50 PM PT (inactives)"
-        },
-        {
-          "what": "Pegues, Luter, Barber, Raheim Sanders, P. Johnson game status",
-          "known_by": "Sun 11/29 3:50 PM PT (inactives)"
-        },
-        {
-          "what": "Browns starting QB (2026 team confirmation still not found)",
+          "what": "Browns starting QB confirmation (previews say Watson)",
           "known_by": "Sun 11/29 5:20 PM PT kickoff"
         },
         {
-          "what": "Final weather (rain/wind) in Cleveland",
-          "known_by": "Sun 11/29 afternoon"
+          "what": "Final weather (rain/wind) at kickoff",
+          "known_by": "Sun 11/29 5:20 PM PT"
+        },
+        {
+          "what": "Closing line (last found 1:23 PM PT)",
+          "known_by": "Sun 11/29 5:20 PM PT"
         }
       ],
       "players": [
@@ -6321,12 +6317,12 @@
           "pos": "TE",
           "practice": "Wed LP · Thu LP · Fri DNP",
           "estimated": false,
-          "status": "Questionable",
-          "play_pct": 15,
+          "status": "Out",
+          "play_pct": 0,
           "type": "injury",
-          "note": "Ankle; Rapoport (Sun AM): UNLIKELY to play; Week 13 bye -> likely rests until Wk 14. Raiders signed TE Carter Runyon Sat as insurance",
-          "source": "nbcsports.com Rotoworld: Rapoport - Bowers unlikely to play vs CLE (Sun 11/29 7:57 AM PT); footballguys.com injury watch (Sun 11/29)",
-          "pulled_at": "Sun 11/29 8:11 AM PT"
+          "note": "INACTIVE (official). Ankle; Rapoport (Sun AM): UNLIKELY to play; Week 13 bye -> likely rests until Wk 14. Raiders signed TE Carter Runyon Sat as insurance",
+          "source": "official inactives (via Yahoo Sports live blog 3:59 PM PT + PFT 4:02 PM PT)",
+          "pulled_at": "Sun 11/29 4:08 PM PT"
         },
         {
           "team": "LV",
@@ -6337,9 +6333,9 @@
           "status": "Out",
           "play_pct": 0,
           "type": "injury",
-          "note": "Concussion",
-          "source": "raiders.com Raiders-Browns Week 12 injury report (Fri 11/27 1:45 PM) - official, both teams",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "note": "INACTIVE (official). Concussion",
+          "source": "official inactives (via Yahoo Sports live blog 3:59 PM PT + PFT 4:02 PM PT)",
+          "pulled_at": "Sun 11/29 4:08 PM PT"
         },
         {
           "team": "LV",
@@ -6350,9 +6346,9 @@
           "status": "Out",
           "play_pct": 0,
           "type": "injury",
-          "note": "Stinger",
-          "source": "raiders.com Raiders-Browns Week 12 injury report (Fri 11/27 1:45 PM) - official, both teams",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "note": "INACTIVE (official). Stinger",
+          "source": "official inactives (via Yahoo Sports live blog 3:59 PM PT + PFT 4:02 PM PT)",
+          "pulled_at": "Sun 11/29 4:08 PM PT"
         },
         {
           "team": "LV",
@@ -6386,12 +6382,12 @@
           "pos": "DT",
           "practice": "Wed FP · Thu FP · Fri FP",
           "estimated": false,
-          "status": "Questionable",
-          "play_pct": 75,
+          "status": "Out",
+          "play_pct": 0,
           "type": "injury",
-          "note": "Elbow; full all week but designated; DBN (Sun) reads Sat DL moves as sign he may not play - not confirmed",
-          "source": "raiders.com official report (Fri 11/27) + Yahoo/Dawgs By Nature (Sun 11/29 5:53 AM PT)",
-          "pulled_at": "Sun 11/29 8:11 AM PT"
+          "note": "INACTIVE (official). Elbow; full all week but designated; DBN (Sun) reads Sat DL moves as sign he may not play - not confirmed",
+          "source": "official inactives (via Yahoo Sports live blog 3:59 PM PT + PFT 4:02 PM PT)",
+          "pulled_at": "Sun 11/29 4:08 PM PT"
         },
         {
           "team": "LV",
@@ -6399,12 +6395,12 @@
           "pos": "CB",
           "practice": "Wed - · Thu FP · Fri LP",
           "estimated": false,
-          "status": "Questionable",
-          "play_pct": 70,
+          "status": "Out",
+          "play_pct": 0,
           "type": "injury",
-          "note": "Knee; downgraded to LP Fri",
-          "source": "raiders.com Raiders-Browns Week 12 injury report (Fri 11/27 1:45 PM) - official, both teams",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "note": "INACTIVE (official). Knee; downgraded to LP Fri",
+          "source": "official inactives (via Yahoo Sports live blog 3:59 PM PT + PFT 4:02 PM PT)",
+          "pulled_at": "Sun 11/29 4:08 PM PT"
         },
         {
           "team": "LV",
@@ -6412,12 +6408,12 @@
           "pos": "DE",
           "practice": "Wed FP · Thu FP · Fri FP",
           "estimated": false,
-          "status": "Questionable",
-          "play_pct": 80,
+          "status": "none",
+          "play_pct": 100,
           "type": "injury",
-          "note": "Stinger; ACTIVATED from IR Sat 11/28 (DE per team; NFLTR says LB)",
-          "source": "nfltraderumors.co NFL Transactions Sat 11/28 (11:06 AM ET); dicecitysports.com Raiders roster moves (Sat 11/28 6:21 PM ET)",
-          "pulled_at": "Sat 11/28 6:55 PM PT"
+          "note": "ACTIVE - was Questionable, not on inactives list. Stinger; ACTIVATED from IR Sat 11/28 (DE per team; NFLTR says LB)",
+          "source": "official inactives (via Yahoo Sports live blog 3:59 PM PT + PFT 4:02 PM PT)",
+          "pulled_at": "Sun 11/29 4:08 PM PT"
         },
         {
           "team": "LV",
@@ -6467,9 +6463,9 @@
           "status": "Out",
           "play_pct": 0,
           "type": "injury",
-          "note": "Hamstring",
-          "source": "raiders.com Raiders-Browns Week 12 injury report (Fri 11/27 1:45 PM) - official, both teams",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "note": "INACTIVE (official). Hamstring",
+          "source": "official inactives (via Yahoo Sports live blog 3:59 PM PT + PFT 4:02 PM PT)",
+          "pulled_at": "Sun 11/29 4:08 PM PT"
         },
         {
           "team": "CLE",
@@ -6477,12 +6473,12 @@
           "pos": "WR",
           "practice": "Wed DNP · Thu DNP (est.) · Fri DNP",
           "estimated": false,
-          "status": "Questionable",
-          "play_pct": 10,
+          "status": "Out",
+          "play_pct": 0,
           "type": "injury",
-          "note": "Quad; DNP all week; Fowler (Sun AM): long shot to play, likely misses",
-          "source": "Yahoo/Sporting News citing ESPN's Jeremy Fowler (Sun 11/29 7:13 AM PT); footballguys.com injury watch (Sun 11/29)",
-          "pulled_at": "Sun 11/29 8:11 AM PT"
+          "note": "INACTIVE (official). Quad; DNP all week; Fowler (Sun AM): long shot to play, likely misses",
+          "source": "official inactives (via Yahoo Sports live blog 3:59 PM PT + PFT 4:02 PM PT)",
+          "pulled_at": "Sun 11/29 4:08 PM PT"
         },
         {
           "team": "CLE",
@@ -6490,12 +6486,12 @@
           "pos": "G",
           "practice": "Wed DNP · Thu LP (est.) · Fri LP",
           "estimated": false,
-          "status": "Questionable",
-          "play_pct": 70,
+          "status": "none",
+          "play_pct": 100,
           "type": "injury",
-          "note": "Knee; Monken feels good, trending to play",
-          "source": "raiders.com Raiders-Browns Week 12 injury report (Fri 11/27 1:45 PM) - official, both teams + 247sports 11/27",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "note": "ACTIVE - was Questionable, not on inactives list. Knee; Monken feels good, trending to play",
+          "source": "official inactives (via Yahoo Sports live blog 3:59 PM PT + PFT 4:02 PM PT)",
+          "pulled_at": "Sun 11/29 4:08 PM PT"
         },
         {
           "team": "CLE",
@@ -6503,12 +6499,12 @@
           "pos": "RB",
           "practice": "Wed LP · Thu LP (est.) · Fri LP",
           "estimated": false,
-          "status": "Questionable",
-          "play_pct": 80,
+          "status": "none",
+          "play_pct": 100,
           "type": "injury",
-          "note": "Hip; ACTIVATED from IR Sat 11/28; outlook optimistic (Footballguys)",
-          "source": "nfltraderumors.co Sat 11/28; footballguys.com injury watch (upd Sun 11/29 8:00 AM PT)",
-          "pulled_at": "Sun 11/29 8:11 AM PT"
+          "note": "ACTIVE - was Questionable, not on inactives list. Hip; ACTIVATED from IR Sat 11/28; outlook optimistic (Footballguys)",
+          "source": "official inactives (via Yahoo Sports live blog 3:59 PM PT + PFT 4:02 PM PT)",
+          "pulled_at": "Sun 11/29 4:08 PM PT"
         },
         {
           "team": "CLE",
@@ -6517,11 +6513,11 @@
           "practice": "Wed DNP · Thu DNP (est.) · Fri LP",
           "estimated": false,
           "status": "none",
-          "play_pct": 85,
+          "play_pct": 100,
           "type": "injury",
-          "note": "Calf; no designation; expected to start for Barnett (247sports)",
-          "source": "raiders.com Raiders-Browns Week 12 injury report (Fri 11/27 1:45 PM) - official, both teams + 247sports 11/27",
-          "pulled_at": "Fri 11/27 6:50 PM PT"
+          "note": "Active (not on inactives). Calf; no designation; expected to start for Barnett (247sports)",
+          "source": "official inactives (via Yahoo Sports live blog 3:59 PM PT + PFT 4:02 PM PT)",
+          "pulled_at": "Sun 11/29 4:08 PM PT"
         },
         {
           "team": "CLE",
@@ -6821,13 +6817,105 @@
           "note": "Elevated from PS Sat 11/28",
           "source": "nfltraderumors.co NFL Transactions Saturday 11/28 (pub 11/28 8:06 AM PT)",
           "pulled_at": "Sat 11/28 6:50 PM PT"
+        },
+        {
+          "team": "LV",
+          "player": "Dont'E Thornton Jr.",
+          "pos": "WR",
+          "practice": "-",
+          "estimated": false,
+          "status": "Out",
+          "play_pct": 0,
+          "type": "rest",
+          "note": "INACTIVE (official). Not on injury report - healthy scratch / coach's decision",
+          "source": "official inactives (via Yahoo Sports live blog 3:59 PM PT + PFT 4:02 PM PT)",
+          "pulled_at": "Sun 11/29 4:08 PM PT"
+        },
+        {
+          "team": "LV",
+          "player": "Dalton Johnson",
+          "pos": "S",
+          "practice": "-",
+          "estimated": false,
+          "status": "Out",
+          "play_pct": 0,
+          "type": "rest",
+          "note": "INACTIVE (official). Not on injury report - healthy scratch / coach's decision",
+          "source": "official inactives (via Yahoo Sports live blog 3:59 PM PT + PFT 4:02 PM PT)",
+          "pulled_at": "Sun 11/29 4:08 PM PT"
+        },
+        {
+          "team": "CLE",
+          "player": "Dillon Gabriel",
+          "pos": "QB",
+          "practice": "-",
+          "estimated": false,
+          "status": "Out",
+          "play_pct": 0,
+          "type": "rest",
+          "note": "INACTIVE (official). Emergency 3rd QB (can enter only if both QBs out)",
+          "source": "official inactives (via Yahoo Sports live blog 3:59 PM PT + PFT 4:02 PM PT)",
+          "pulled_at": "Sun 11/29 4:08 PM PT"
+        },
+        {
+          "team": "CLE",
+          "player": "Taylen Green",
+          "pos": "QB",
+          "practice": "-",
+          "estimated": false,
+          "status": "Out",
+          "play_pct": 0,
+          "type": "rest",
+          "note": "INACTIVE (official). Not on injury report - healthy scratch / coach's decision",
+          "source": "official inactives (via Yahoo Sports live blog 3:59 PM PT + PFT 4:02 PM PT)",
+          "pulled_at": "Sun 11/29 4:08 PM PT"
+        },
+        {
+          "team": "CLE",
+          "player": "Noah Igbinoghene",
+          "pos": "CB",
+          "practice": "-",
+          "estimated": false,
+          "status": "Out",
+          "play_pct": 0,
+          "type": "rest",
+          "note": "INACTIVE (official). Not on injury report - healthy scratch / coach's decision",
+          "source": "official inactives (via Yahoo Sports live blog 3:59 PM PT + PFT 4:02 PM PT)",
+          "pulled_at": "Sun 11/29 4:08 PM PT"
+        },
+        {
+          "team": "CLE",
+          "player": "Parker Brailsford",
+          "pos": "C",
+          "practice": "-",
+          "estimated": false,
+          "status": "Out",
+          "play_pct": 0,
+          "type": "rest",
+          "note": "INACTIVE (official). Not on injury report - healthy scratch / coach's decision",
+          "source": "official inactives (via Yahoo Sports live blog 3:59 PM PT + PFT 4:02 PM PT)",
+          "pulled_at": "Sun 11/29 4:08 PM PT"
+        },
+        {
+          "team": "CLE",
+          "player": "Jamree Kromah",
+          "pos": "DE",
+          "practice": "-",
+          "estimated": false,
+          "status": "Out",
+          "play_pct": 0,
+          "type": "rest",
+          "note": "INACTIVE (official). Not on injury report - healthy scratch / coach's decision",
+          "source": "official inactives (via Yahoo Sports live blog 3:59 PM PT + PFT 4:02 PM PT)",
+          "pulled_at": "Sun 11/29 4:08 PM PT"
         }
       ],
       "roster_moves": [
         "LV: Keenan + Powers-Johnson to IR; DE Patrick Johnson activated; signed TE Carter Runyon, DT Chris Williams; elevated DT Brandon Cleveland, DE Anthony Goodlow; waived WR Cody White",
         "CLE: activated RB Raheim Sanders from IR; elevated TE Zaire Mitchell-Paden, TE Carsen Ryan; waived RB Jaleel McLaughlin"
       ],
-      "sat_update": "Sat 11/28 6:55 PM PT"
+      "sat_update": "Sat 11/28 6:55 PM PT",
+      "inactives_update": "Sun 11/29 4:08 PM PT"
     },
     {
       "espn_event_id": "401873094",
