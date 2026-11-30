@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T06:13:19Z",
- "updated_pt": "Sun 11/29 10:13 PM PT",
+ "updated": "2026-11-30T08:44:03Z",
+ "updated_pt": "Mon 11/30 12:44 AM PT",
  "note": "Weather layer for the ZAYS MOTION PLAYS Sports tab. Built by weather/build_weather.py (GitHub Action). Fresh NWS + Open-Meteo pulls; never cached weather.",
  "columns": "Kickoff (PT) | Stadium | Roof | Wind (sustained / gust / direction) | Temp / Feels | Precip | Tags | Confidence | Total (open → now) | Source | Updated",
  "errors": [],
@@ -16,7 +16,7 @@
    "city": "Tampa, FL",
    "neutral_site": false,
    "roof": "OPEN-AIR",
-   "confidence": "HIGH",
+   "confidence": "FINAL",
    "total": {
     "open": 44.5,
     "open_source": "ESPN",
@@ -168,7 +168,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Mon 11/30 5:15 PM PT | Raymond James Stadium | OPEN-AIR | 3 mph (peak 3) / gust 9 / N | 65°F / 65°F | 9% none | CALM | HIGH | 44.5 → 43.5 | NWS + Open-Meteo | Sun 11/29 8:07 PM PT"
+   "card": "Mon 11/30 5:15 PM PT | Raymond James Stadium | OPEN-AIR | 3 mph (peak 3) / gust 9 / N | 65°F / 65°F | 9% none | CALM | FINAL | 44.5 → 43.5 | NWS + Open-Meteo | Sun 11/29 8:07 PM PT"
   },
   {
    "espn_event_id": "401873096",
@@ -210,14 +210,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Sun 11/29 10:13 PM PT",
-   "pulled_at_iso": "2026-11-30T06:13:19Z",
+   "pulled_at": "Mon 11/30 12:44 AM PT",
+   "pulled_at_iso": "2026-11-30T08:44:03Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Thu 12/3 5:15 PM PT | SoFi Stadium | INDOOR – weather N/A | — | — | — | INDOOR | MEDIUM | 47.5 → 43.5 | — | Sun 11/29 10:13 PM PT"
+   "card": "Thu 12/3 5:15 PM PT | SoFi Stadium | INDOOR – weather N/A | — | — | — | INDOOR | MEDIUM | 47.5 → 43.5 | — | Mon 11/30 12:44 AM PT"
   },
   {
    "espn_event_id": "401873098",
@@ -708,14 +708,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Sun 11/29 10:13 PM PT",
-   "pulled_at_iso": "2026-11-30T06:13:19Z",
+   "pulled_at": "Mon 11/30 12:44 AM PT",
+   "pulled_at_iso": "2026-11-30T08:44:03Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/6 10:00 AM PT | Caesars Superdome | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 45.5 → 45.5 | — | Sun 11/29 10:13 PM PT"
+   "card": "Sun 12/6 10:00 AM PT | Caesars Superdome | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 45.5 → 45.5 | — | Mon 11/30 12:44 AM PT"
   },
   {
    "espn_event_id": "401873095",
@@ -735,7 +735,7 @@
     "first_seen": 46.5,
     "prev": 46.5,
     "now": 45.5,
-    "spread": "SF -6",
+    "spread": "SF -5.5",
     "book": "DraftKings",
     "history": [
      {
@@ -1202,14 +1202,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Sun 11/29 10:13 PM PT",
-   "pulled_at_iso": "2026-11-30T06:13:19Z",
+   "pulled_at": "Mon 11/30 12:44 AM PT",
+   "pulled_at_iso": "2026-11-30T08:44:03Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/6 1:25 PM PT | U.S. Bank Stadium | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 42.5 → 42.5 | — | Sun 11/29 10:13 PM PT"
+   "card": "Sun 12/6 1:25 PM PT | U.S. Bank Stadium | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 42.5 → 42.5 | — | Mon 11/30 12:44 AM PT"
   },
   {
    "espn_event_id": "401873105",
@@ -1227,8 +1227,8 @@
     "open": 48.5,
     "open_source": "ESPN",
     "first_seen": 44.5,
-    "prev": 44.5,
-    "now": 42.5,
+    "prev": 42.5,
+    "now": 43.5,
     "spread": "BUF -10.5",
     "book": "DraftKings",
     "history": [
@@ -1239,6 +1239,10 @@
      {
       "t": "2026-11-30T06:13:19Z",
       "total": 42.5
+     },
+     {
+      "t": "2026-11-30T08:44:03Z",
+      "total": 43.5
      }
     ]
    },
@@ -1322,7 +1326,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/6 1:25 PM PT | Gillette Stadium | OPEN-AIR | 14 mph (peak 14) / gust 33 / NW | 32°F / 19°F | 2% none | BREEZY GUSTY COLD | LOW | 48.5 → 42.5 | Open-Meteo | Sun 11/29 6:57 PM PT"
+   "card": "Sun 12/6 1:25 PM PT | Gillette Stadium | OPEN-AIR | 14 mph (peak 14) / gust 33 / NW | 32°F / 19°F | 2% none | BREEZY GUSTY COLD | LOW | 48.5 → 43.5 | Open-Meteo | Sun 11/29 6:57 PM PT"
   },
   {
    "espn_event_id": "401873107",
@@ -1430,6 +1434,113 @@
    "edge_rerun_needed": false,
    "odds_display": null,
    "card": "Sun 12/6 5:20 PM PT | Acrisure Stadium | OPEN-AIR | 8 mph (peak 8) / gust 21 / ENE | 37°F / 28°F | 28% none | CALM | LOW | 41.5 → 41.5 | Open-Meteo | Sun 11/29 6:57 PM PT"
+  },
+  {
+   "espn_event_id": "401873108",
+   "away": "DAL",
+   "home": "SEA",
+   "week": 13,
+   "kickoff": "2026-12-08T01:15:00Z",
+   "kickoff_pt": "Mon 12/7 5:15 PM PT",
+   "stadium": "Lumen Field",
+   "city": "Seattle, WA",
+   "neutral_site": false,
+   "roof": "OPEN-AIR",
+   "confidence": "LOW",
+   "total": {
+    "open": 48.5,
+    "open_source": "ESPN",
+    "first_seen": 51.5,
+    "prev": null,
+    "now": 51.5,
+    "spread": "SEA -6.5",
+    "book": "DraftKings",
+    "history": [
+     {
+      "t": "2026-11-30T08:44:03Z",
+      "total": 51.5
+     }
+    ]
+   },
+   "stadium_check": {
+    "nws_city": "Seattle, WA",
+    "km_from_nws_ref": 3.1,
+    "verified": true
+   },
+   "weather": {
+    "source": "Open-Meteo",
+    "issued": null,
+    "wind_avg": 5,
+    "wind_peak": 6,
+    "gust": 16,
+    "dir": "S",
+    "dir_at_kick": "S",
+    "temp": 45,
+    "feels": 41,
+    "precip_chance": 15,
+    "precip_in": 0.17,
+    "snow_in": 0,
+    "precip_type": "rain",
+    "heavy_text": false,
+    "hours": [
+     {
+      "t": "2026-12-08T01:00:00Z",
+      "wind": 6,
+      "gust": 16,
+      "dir": "S",
+      "temp": 45,
+      "feels": 41,
+      "pop": 15,
+      "wx": "Rain"
+     },
+     {
+      "t": "2026-12-08T02:00:00Z",
+      "wind": 5,
+      "gust": 12,
+      "dir": "S",
+      "temp": 45,
+      "feels": 41,
+      "pop": 15,
+      "wx": "Rain"
+     },
+     {
+      "t": "2026-12-08T03:00:00Z",
+      "wind": 5,
+      "gust": 8,
+      "dir": "SSW",
+      "temp": 45,
+      "feels": 41,
+      "pop": 15,
+      "wx": "Rain"
+     },
+     {
+      "t": "2026-12-08T04:00:00Z",
+      "wind": 4,
+      "gust": 6,
+      "dir": "S",
+      "temp": 45,
+      "feels": 41,
+      "pop": 15,
+      "wx": "Rain"
+     }
+    ]
+   },
+   "weather_backup": null,
+   "observation": null,
+   "tags": [
+    "CALM"
+   ],
+   "sources_disagree": false,
+   "sources": [
+    "Open-Meteo"
+   ],
+   "pulled_at": "Mon 11/30 12:44 AM PT",
+   "pulled_at_iso": "2026-11-30T08:44:03Z",
+   "error": null,
+   "weather_game": false,
+   "edge_rerun_needed": false,
+   "odds_display": null,
+   "card": "Mon 12/7 5:15 PM PT | Lumen Field | OPEN-AIR | 5 mph (peak 6) / gust 16 / S | 45°F / 41°F | 15% rain 0.17\" | CALM | LOW | 48.5 → 51.5 | Open-Meteo | Mon 11/30 12:44 AM PT"
   }
  ]
 }
