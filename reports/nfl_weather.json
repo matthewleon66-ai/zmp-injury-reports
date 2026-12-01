@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T16:57:41Z",
- "updated_pt": "Tue 12/1 8:57 AM PT",
+ "updated": "2026-12-01T18:55:24Z",
+ "updated_pt": "Tue 12/1 10:55 AM PT",
  "note": "Weather layer for the ZAYS MOTION PLAYS Sports tab. Built by weather/build_weather.py (GitHub Action). Fresh NWS + Open-Meteo pulls; never cached weather.",
  "columns": "Kickoff (PT) | Stadium | Roof | Wind (sustained / gust / direction) | Temp / Feels | Precip | Tags | Confidence | Total (open → now) | Source | Updated",
  "errors": [],
@@ -24,7 +24,7 @@
     "prev": 44.5,
     "now": 43.5,
     "spread": "KC -2.5",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "history": [
      {
       "t": "2026-11-26T09:00:13Z",
@@ -45,14 +45,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Tue 12/1 8:57 AM PT",
-   "pulled_at_iso": "2026-12-01T16:57:41Z",
+   "pulled_at": "Tue 12/1 10:55 AM PT",
+   "pulled_at_iso": "2026-12-01T18:55:24Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Thu 12/3 5:15 PM PT | SoFi Stadium | INDOOR – weather N/A | — | — | — | INDOOR | MEDIUM | 47.5 → 43.5 | — | Tue 12/1 8:57 AM PT"
+   "card": "Thu 12/3 5:15 PM PT | SoFi Stadium | INDOOR – weather N/A | — | — | — | INDOOR | MEDIUM | 47.5 → 43.5 | — | Tue 12/1 10:55 AM PT"
   },
   {
    "espn_event_id": "401873098",
@@ -65,7 +65,7 @@
    "city": "Atlanta, GA",
    "neutral_site": false,
    "roof": "ROOF TBD",
-   "confidence": "LOW",
+   "confidence": "MEDIUM",
    "total": {
     "open": 47.5,
     "open_source": "ESPN",
@@ -73,7 +73,7 @@
     "prev": 51.5,
     "now": 52.5,
     "spread": "DET -5.5",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "history": [
      {
       "t": "2026-11-29T08:17:59Z",
@@ -228,13 +228,9 @@
    "pulled_at_iso": "2026-12-01T16:57:41Z",
    "error": null,
    "weather_game": false,
-   "edge_rerun_needed": true,
-   "odds_display": {
-    "now": "O/U 52.5",
-    "before": "O/U 51.5",
-    "changed": true
-   },
-   "card": "Sun 12/6 10:00 AM PT | Mercedes-Benz Stadium | ROOF TBD | 10 mph (peak 10) / gust 21 / SE | 67°F / 66°F | 56% rain 0.13\" | BREEZY ROOF TBD | LOW | 47.5 → 52.5 | NWS + Open-Meteo | Tue 12/1 8:57 AM PT"
+   "edge_rerun_needed": false,
+   "odds_display": null,
+   "card": "Sun 12/6 10:00 AM PT | Mercedes-Benz Stadium | ROOF TBD | 10 mph (peak 10) / gust 21 / SE | 67°F / 66°F | 56% rain 0.13\" | BREEZY ROOF TBD | MEDIUM | 47.5 → 52.5 | NWS + Open-Meteo | Tue 12/1 8:57 AM PT"
   },
   {
    "espn_event_id": "401873100",
@@ -247,7 +243,7 @@
    "city": "Chicago, IL",
    "neutral_site": false,
    "roof": "OPEN-AIR",
-   "confidence": "LOW",
+   "confidence": "MEDIUM",
    "total": {
     "open": 47.5,
     "open_source": "ESPN",
@@ -255,7 +251,7 @@
     "prev": 48.5,
     "now": 47.5,
     "spread": "CHI -3.5",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "history": [
      {
       "t": "2026-11-29T08:17:59Z",
@@ -405,13 +401,9 @@
    "pulled_at_iso": "2026-12-01T16:57:41Z",
    "error": null,
    "weather_game": false,
-   "edge_rerun_needed": true,
-   "odds_display": {
-    "now": "O/U 47.5",
-    "before": "O/U 48.5",
-    "changed": true
-   },
-   "card": "Sun 12/6 10:00 AM PT | Soldier Field | OPEN-AIR | 9 mph (peak 10) / gust 16 / E | 50°F / 46°F | 63% rain | CALM | LOW | 47.5 → 47.5 | NWS + Open-Meteo | Tue 12/1 8:57 AM PT"
+   "edge_rerun_needed": false,
+   "odds_display": null,
+   "card": "Sun 12/6 10:00 AM PT | Soldier Field | OPEN-AIR | 9 mph (peak 10) / gust 16 / E | 50°F / 46°F | 63% rain | CALM | MEDIUM | 47.5 → 47.5 | NWS + Open-Meteo | Tue 12/1 8:57 AM PT"
   },
   {
    "espn_event_id": "401873097",
@@ -424,7 +416,7 @@
    "city": "Cleveland, OH",
    "neutral_site": false,
    "roof": "OPEN-AIR",
-   "confidence": "LOW",
+   "confidence": "MEDIUM",
    "total": {
     "open": 45.5,
     "open_source": "ESPN",
@@ -432,7 +424,7 @@
     "prev": 42.5,
     "now": 43.5,
     "spread": "CIN -7",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "history": [
      {
       "t": "2026-11-29T08:17:59Z",
@@ -588,13 +580,9 @@
    "error": null,
    "disagree_detail": "NWS 8 mph vs Open-Meteo 15 mph sustained",
    "weather_game": false,
-   "edge_rerun_needed": true,
-   "odds_display": {
-    "now": "O/U 43.5",
-    "before": "O/U 42.5",
-    "changed": true
-   },
-   "card": "Sun 12/6 10:00 AM PT | Huntington Bank Field | OPEN-AIR | 8 mph (peak 9) / gust 14 / SE [Open-Meteo 15] | 51°F / 47°F | 52% rain 0.07\" | CALM SOURCES DISAGREE | LOW | 45.5 → 43.5 | NWS + Open-Meteo | Tue 12/1 8:57 AM PT"
+   "edge_rerun_needed": false,
+   "odds_display": null,
+   "card": "Sun 12/6 10:00 AM PT | Huntington Bank Field | OPEN-AIR | 8 mph (peak 9) / gust 14 / SE [Open-Meteo 15] | 51°F / 47°F | 52% rain 0.07\" | CALM SOURCES DISAGREE | MEDIUM | 45.5 → 43.5 | NWS + Open-Meteo | Tue 12/1 8:57 AM PT"
   },
   {
    "espn_event_id": "401873102",
@@ -607,15 +595,15 @@
    "city": "Nashville, TN",
    "neutral_site": false,
    "roof": "OPEN-AIR",
-   "confidence": "LOW",
+   "confidence": "MEDIUM",
    "total": {
     "open": 46.5,
     "open_source": "ESPN",
     "first_seen": 47.5,
-    "prev": 48.5,
-    "now": 47.5,
+    "prev": 47.5,
+    "now": 46.5,
     "spread": "WSH -5.5",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "history": [
      {
       "t": "2026-11-29T08:17:59Z",
@@ -640,6 +628,10 @@
      {
       "t": "2026-12-01T15:06:17Z",
       "total": 47.5
+     },
+     {
+      "t": "2026-12-01T18:55:24Z",
+      "total": 46.5
      }
     ]
    },
@@ -781,11 +773,11 @@
    "weather_game": true,
    "edge_rerun_needed": true,
    "odds_display": {
-    "now": "O/U 47.5",
-    "before": "O/U 48.5",
+    "now": "O/U 46.5",
+    "before": "O/U 47.5",
     "changed": true
    },
-   "card": "Sun 12/6 10:00 AM PT | Nissan Stadium | OPEN-AIR | 15 mph (peak 15) / gust 26 / S | 67°F / 65°F | 85% rain 0.31\" | WINDY GUSTY WET | LOW | 46.5 → 47.5 | NWS + Open-Meteo | Tue 12/1 8:57 AM PT"
+   "card": "Sun 12/6 10:00 AM PT | Nissan Stadium | OPEN-AIR | 15 mph (peak 15) / gust 26 / S | 67°F / 65°F | 85% rain 0.31\" | WINDY GUSTY WET | MEDIUM | 46.5 → 46.5 | NWS + Open-Meteo | Tue 12/1 8:57 AM PT"
   },
   {
    "espn_event_id": "401873099",
@@ -798,7 +790,7 @@
    "city": "New Orleans, LA",
    "neutral_site": false,
    "roof": "INDOOR",
-   "confidence": "LOW",
+   "confidence": "MEDIUM",
    "total": {
     "open": 45.5,
     "open_source": "ESPN",
@@ -806,7 +798,7 @@
     "prev": 45.5,
     "now": 44.5,
     "spread": "GB -7",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "history": [
      {
       "t": "2026-11-29T08:17:59Z",
@@ -827,14 +819,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Tue 12/1 8:57 AM PT",
-   "pulled_at_iso": "2026-12-01T16:57:41Z",
+   "pulled_at": "Tue 12/1 10:55 AM PT",
+   "pulled_at_iso": "2026-12-01T18:55:24Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/6 10:00 AM PT | Caesars Superdome | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 45.5 → 44.5 | — | Tue 12/1 8:57 AM PT"
+   "card": "Sun 12/6 10:00 AM PT | Caesars Superdome | INDOOR – weather N/A | — | — | — | INDOOR | MEDIUM | 45.5 → 44.5 | — | Tue 12/1 10:55 AM PT"
   },
   {
    "espn_event_id": "401873095",
@@ -847,7 +839,7 @@
    "city": "East Rutherford, NJ",
    "neutral_site": false,
    "roof": "OPEN-AIR",
-   "confidence": "LOW",
+   "confidence": "MEDIUM",
    "total": {
     "open": 47.5,
     "open_source": "ESPN",
@@ -855,7 +847,7 @@
     "prev": 45.5,
     "now": 46.5,
     "spread": "SF -6.5",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "history": [
      {
       "t": "2026-11-29T23:44:05Z",
@@ -1007,7 +999,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/6 10:00 AM PT | MetLife Stadium | OPEN-AIR | 5 mph (peak 5) / gust 9 / NE | 53°F / 52°F | 7% none | CALM | LOW | 47.5 → 46.5 | NWS + Open-Meteo | Tue 12/1 8:57 AM PT"
+   "card": "Sun 12/6 10:00 AM PT | MetLife Stadium | OPEN-AIR | 5 mph (peak 5) / gust 9 / NE | 53°F / 52°F | 7% none | CALM | MEDIUM | 47.5 → 46.5 | NWS + Open-Meteo | Tue 12/1 8:57 AM PT"
   },
   {
    "espn_event_id": "401873101",
@@ -1020,7 +1012,7 @@
    "city": "Tampa, FL",
    "neutral_site": false,
    "roof": "OPEN-AIR",
-   "confidence": "LOW",
+   "confidence": "MEDIUM",
    "total": {
     "open": 46.5,
     "open_source": "ESPN",
@@ -1028,7 +1020,7 @@
     "prev": null,
     "now": 40.5,
     "spread": "TB -7",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "history": [
      {
       "t": "2026-11-29T08:17:59Z",
@@ -1172,7 +1164,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/6 10:00 AM PT | Raymond James Stadium | OPEN-AIR | 7 mph (peak 7) / gust 12 / S | 81°F / 84°F | 2% none | CALM | LOW | 46.5 → 40.5 | NWS + Open-Meteo | Tue 12/1 8:57 AM PT"
+   "card": "Sun 12/6 10:00 AM PT | Raymond James Stadium | OPEN-AIR | 7 mph (peak 7) / gust 12 / S | 81°F / 84°F | 2% none | CALM | MEDIUM | 46.5 → 40.5 | NWS + Open-Meteo | Tue 12/1 8:57 AM PT"
   },
   {
    "espn_event_id": "401873103",
@@ -1193,7 +1185,7 @@
     "prev": 36.5,
     "now": 35.5,
     "spread": "DEN -14.5",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "history": [
      {
       "t": "2026-11-29T22:45:06Z",
@@ -1374,7 +1366,7 @@
     "prev": 37.5,
     "now": 38.5,
     "spread": "PHI -4.5",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "history": [
      {
       "t": "2026-11-29T08:17:59Z",
@@ -1568,7 +1560,7 @@
     "prev": null,
     "now": 43.5,
     "spread": "MIN -6.5",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "history": [
      {
       "t": "2026-11-29T08:17:59Z",
@@ -1589,14 +1581,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Tue 12/1 8:57 AM PT",
-   "pulled_at_iso": "2026-12-01T16:57:41Z",
+   "pulled_at": "Tue 12/1 10:55 AM PT",
+   "pulled_at_iso": "2026-12-01T18:55:24Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/6 1:25 PM PT | U.S. Bank Stadium | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 42.5 → 43.5 | — | Tue 12/1 8:57 AM PT"
+   "card": "Sun 12/6 1:25 PM PT | U.S. Bank Stadium | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 42.5 → 43.5 | — | Tue 12/1 10:55 AM PT"
   },
   {
    "espn_event_id": "401873105",
@@ -1617,7 +1609,7 @@
     "prev": 43.5,
     "now": 42.5,
     "spread": "BUF -9.5",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "history": [
      {
       "t": "2026-11-29T08:17:59Z",
@@ -1791,10 +1783,10 @@
     "open": 41.5,
     "open_source": "ESPN",
     "first_seen": 41.5,
-    "prev": 41.5,
-    "now": 40.5,
+    "prev": 40.5,
+    "now": 39.5,
     "spread": "HOU -2.5",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "history": [
      {
       "t": "2026-11-29T22:45:06Z",
@@ -1803,6 +1795,10 @@
      {
       "t": "2026-11-30T20:04:39Z",
       "total": 40.5
+     },
+     {
+      "t": "2026-12-01T18:55:24Z",
+      "total": 39.5
      }
     ]
    },
@@ -1940,13 +1936,9 @@
    "pulled_at_iso": "2026-12-01T16:57:41Z",
    "error": null,
    "weather_game": false,
-   "edge_rerun_needed": true,
-   "odds_display": {
-    "now": "O/U 40.5",
-    "before": "O/U 41.5",
-    "changed": true
-   },
-   "card": "Sun 12/6 5:20 PM PT | Acrisure Stadium | OPEN-AIR | 8 mph (peak 8) / gust 16 / SE | 48°F / 44°F | 75% rain | CALM | LOW | 41.5 → 40.5 | NWS + Open-Meteo | Tue 12/1 8:57 AM PT"
+   "edge_rerun_needed": false,
+   "odds_display": null,
+   "card": "Sun 12/6 5:20 PM PT | Acrisure Stadium | OPEN-AIR | 8 mph (peak 8) / gust 16 / SE | 48°F / 44°F | 75% rain | CALM | LOW | 41.5 → 39.5 | NWS + Open-Meteo | Tue 12/1 8:57 AM PT"
   },
   {
    "espn_event_id": "401873108",
@@ -1967,7 +1959,7 @@
     "prev": null,
     "now": 51.5,
     "spread": "SEA -6.5",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "history": [
      {
       "t": "2026-11-30T08:44:03Z",
