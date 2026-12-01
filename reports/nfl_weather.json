@@ -1,183 +1,10 @@
 {
- "updated": "2026-11-30T23:08:22Z",
- "updated_pt": "Mon 11/30 3:08 PM PT",
+ "updated": "2026-12-01T01:34:54Z",
+ "updated_pt": "Mon 11/30 5:34 PM PT",
  "note": "Weather layer for the ZAYS MOTION PLAYS Sports tab. Built by weather/build_weather.py (GitHub Action). Fresh NWS + Open-Meteo pulls; never cached weather.",
  "columns": "Kickoff (PT) | Stadium | Roof | Wind (sustained / gust / direction) | Temp / Feels | Precip | Tags | Confidence | Total (open → now) | Source | Updated",
  "errors": [],
  "games": [
-  {
-   "espn_event_id": "401873094",
-   "away": "CAR",
-   "home": "TB",
-   "week": 12,
-   "kickoff": "2026-12-01T01:15:00Z",
-   "kickoff_pt": "Mon 11/30 5:15 PM PT",
-   "stadium": "Raymond James Stadium",
-   "city": "Tampa, FL",
-   "neutral_site": false,
-   "roof": "OPEN-AIR",
-   "confidence": "FINAL",
-   "total": {
-    "open": 44.5,
-    "open_source": "ESPN",
-    "first_seen": 43.5,
-    "prev": null,
-    "now": 43.5,
-    "spread": "TB -3.5",
-    "book": "DraftKings",
-    "history": [
-     {
-      "t": "2026-11-23T09:21:15Z",
-      "total": 43.5
-     }
-    ]
-   },
-   "stadium_check": {
-    "nws_city": "Tampa, FL",
-    "km_from_nws_ref": 2.4,
-    "verified": true
-   },
-   "weather": {
-    "source": "NWS",
-    "issued": "2026-11-30T18:57:10+00:00",
-    "wind_avg": 3,
-    "wind_peak": 3,
-    "gust": 9,
-    "dir": "N",
-    "dir_at_kick": "N",
-    "temp": 67,
-    "feels": 66,
-    "precip_chance": 16,
-    "precip_in": 0.01,
-    "snow_in": 0,
-    "precip_type": "rain",
-    "heavy_text": false,
-    "hours": [
-     {
-      "t": "2026-12-01T01:00:00Z",
-      "wind": 3,
-      "gust": 8,
-      "dir": "N",
-      "temp": 68,
-      "feels": 68,
-      "pop": 16,
-      "wx": "Slight Chance Rain Showers"
-     },
-     {
-      "t": "2026-12-01T02:00:00Z",
-      "wind": 3,
-      "gust": 9,
-      "dir": "N",
-      "temp": 67,
-      "feels": 67,
-      "pop": 13,
-      "wx": "Mostly Cloudy"
-     },
-     {
-      "t": "2026-12-01T03:00:00Z",
-      "wind": 3,
-      "gust": 9,
-      "dir": "N",
-      "temp": 67,
-      "feels": 67,
-      "pop": 10,
-      "wx": "Mostly Cloudy"
-     },
-     {
-      "t": "2026-12-01T04:00:00Z",
-      "wind": 3,
-      "gust": 9,
-      "dir": "N",
-      "temp": 66,
-      "feels": 66,
-      "pop": 11,
-      "wx": "Mostly Cloudy"
-     }
-    ]
-   },
-   "weather_backup": {
-    "source": "Open-Meteo",
-    "issued": null,
-    "wind_avg": 5,
-    "wind_peak": 6,
-    "gust": 12,
-    "dir": "NNW",
-    "dir_at_kick": "NW",
-    "temp": 70,
-    "feels": 73,
-    "precip_chance": 17,
-    "precip_in": 0,
-    "snow_in": 0,
-    "precip_type": "none",
-    "heavy_text": false,
-    "hours": [
-     {
-      "t": "2026-12-01T01:00:00Z",
-      "wind": 5,
-      "gust": 12,
-      "dir": "NW",
-      "temp": 71,
-      "feels": 76,
-      "pop": 17,
-      "wx": ""
-     },
-     {
-      "t": "2026-12-01T02:00:00Z",
-      "wind": 6,
-      "gust": 11,
-      "dir": "NNW",
-      "temp": 70,
-      "feels": 75,
-      "pop": 7,
-      "wx": ""
-     },
-     {
-      "t": "2026-12-01T03:00:00Z",
-      "wind": 5,
-      "gust": 11,
-      "dir": "NNW",
-      "temp": 69,
-      "feels": 74,
-      "pop": 5,
-      "wx": ""
-     },
-     {
-      "t": "2026-12-01T04:00:00Z",
-      "wind": 5,
-      "gust": 11,
-      "dir": "N",
-      "temp": 69,
-      "feels": 73,
-      "pop": 8,
-      "wx": ""
-     }
-    ]
-   },
-   "observation": {
-    "station": "KTPA",
-    "time": "2026-11-30T22:40:00+00:00",
-    "text": "Cloudy",
-    "wind": 5,
-    "gust": null,
-    "dir": "N",
-    "temp": 73
-   },
-   "tags": [
-    "CALM"
-   ],
-   "sources_disagree": false,
-   "sources": [
-    "NWS",
-    "Open-Meteo"
-   ],
-   "pulled_at": "Mon 11/30 3:08 PM PT",
-   "pulled_at_iso": "2026-11-30T23:08:22Z",
-   "error": null,
-   "weather_game": false,
-   "edge_rerun_needed": false,
-   "odds_display": null,
-   "card": "Mon 11/30 5:15 PM PT | Raymond James Stadium | OPEN-AIR | 3 mph (peak 3) / gust 9 / N | 67°F / 66°F | 16% rain 0.01\" | CALM | FINAL | 44.5 → 43.5 | NWS + Open-Meteo | Mon 11/30 3:08 PM PT"
-  },
   {
    "espn_event_id": "401873096",
    "away": "KC",
@@ -218,14 +45,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Mon 11/30 3:08 PM PT",
-   "pulled_at_iso": "2026-11-30T23:08:22Z",
+   "pulled_at": "Mon 11/30 5:34 PM PT",
+   "pulled_at_iso": "2026-12-01T01:34:54Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Thu 12/3 5:15 PM PT | SoFi Stadium | INDOOR – weather N/A | — | — | — | INDOOR | MEDIUM | 47.5 → 43.5 | — | Mon 11/30 3:08 PM PT"
+   "card": "Thu 12/3 5:15 PM PT | SoFi Stadium | INDOOR – weather N/A | — | — | — | INDOOR | MEDIUM | 47.5 → 43.5 | — | Mon 11/30 5:34 PM PT"
   },
   {
    "espn_event_id": "401873098",
@@ -976,14 +803,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Mon 11/30 3:08 PM PT",
-   "pulled_at_iso": "2026-11-30T23:08:22Z",
+   "pulled_at": "Mon 11/30 5:34 PM PT",
+   "pulled_at_iso": "2026-12-01T01:34:54Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/6 10:00 AM PT | Caesars Superdome | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 45.5 → 44.5 | — | Mon 11/30 3:08 PM PT"
+   "card": "Sun 12/6 10:00 AM PT | Caesars Superdome | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 45.5 → 44.5 | — | Mon 11/30 5:34 PM PT"
   },
   {
    "espn_event_id": "401873095",
@@ -1172,10 +999,10 @@
     "open": 46.5,
     "open_source": "ESPN",
     "first_seen": 40.5,
-    "prev": null,
-    "now": 40.5,
-    "spread": "TB -6.5",
-    "book": "DraftKings",
+    "prev": 40.5,
+    "now": null,
+    "spread": null,
+    "book": null,
     "history": [
      {
       "t": "2026-11-29T08:17:59Z",
@@ -1319,7 +1146,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/6 10:00 AM PT | Raymond James Stadium | OPEN-AIR | 6 mph (peak 6) / gust 9 / S | 80°F / 79°F | 7% none | CALM | LOW | 46.5 → 40.5 | NWS + Open-Meteo | Mon 11/30 7:02 AM PT"
+   "card": "Sun 12/6 10:00 AM PT | Raymond James Stadium | OPEN-AIR | 6 mph (peak 6) / gust 9 / S | 80°F / 79°F | 7% none | CALM | LOW | 46.5 → — | NWS + Open-Meteo | Mon 11/30 7:02 AM PT"
   },
   {
    "espn_event_id": "401873103",
@@ -1518,8 +1345,8 @@
     "open": 43.5,
     "open_source": "ESPN",
     "first_seen": 37.5,
-    "prev": 38.5,
-    "now": 37.5,
+    "prev": 37.5,
+    "now": 38.5,
     "spread": "PHI -4.5",
     "book": "DraftKings",
     "history": [
@@ -1542,6 +1369,10 @@
      {
       "t": "2026-11-30T21:55:14Z",
       "total": 37.5
+     },
+     {
+      "t": "2026-12-01T01:34:54Z",
+      "total": 38.5
      }
     ]
    },
@@ -1682,7 +1513,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/6 1:05 PM PT | State Farm Stadium | ROOF TBD | 2 mph (peak 5) / gust 9 / SE | 66°F / 65°F | 37% rain | CALM ROOF TBD | LOW | 43.5 → 37.5 | NWS + Open-Meteo | Mon 11/30 7:02 AM PT"
+   "card": "Sun 12/6 1:05 PM PT | State Farm Stadium | ROOF TBD | 2 mph (peak 5) / gust 9 / SE | 66°F / 65°F | 37% rain | CALM ROOF TBD | LOW | 43.5 → 38.5 | NWS + Open-Meteo | Mon 11/30 7:02 AM PT"
   },
   {
    "espn_event_id": "401873106",
@@ -1700,10 +1531,10 @@
     "open": 42.5,
     "open_source": "ESPN",
     "first_seen": 43.5,
-    "prev": 43.5,
-    "now": 42.5,
-    "spread": "MIN -6.5",
-    "book": "DraftKings",
+    "prev": 42.5,
+    "now": null,
+    "spread": null,
+    "book": null,
     "history": [
      {
       "t": "2026-11-29T08:17:59Z",
@@ -1720,14 +1551,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Mon 11/30 3:08 PM PT",
-   "pulled_at_iso": "2026-11-30T23:08:22Z",
+   "pulled_at": "Mon 11/30 5:34 PM PT",
+   "pulled_at_iso": "2026-12-01T01:34:54Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/6 1:25 PM PT | U.S. Bank Stadium | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 42.5 → 42.5 | — | Mon 11/30 3:08 PM PT"
+   "card": "Sun 12/6 1:25 PM PT | U.S. Bank Stadium | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 42.5 → — | — | Mon 11/30 5:34 PM PT"
   },
   {
    "espn_event_id": "401873105",
