@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T00:39:34Z",
- "updated_pt": "Tue 12/1 4:39 PM PT",
+ "updated": "2026-12-02T03:21:12Z",
+ "updated_pt": "Tue 12/1 7:21 PM PT",
  "note": "Weather layer for the ZAYS MOTION PLAYS Sports tab. Built by weather/build_weather.py (GitHub Action). Fresh NWS + Open-Meteo pulls; never cached weather.",
  "columns": "Kickoff (PT) | Stadium | Roof | Wind (sustained / gust / direction) | Temp / Feels | Precip | Tags | Confidence | Total (open → now) | Source | Updated",
  "errors": [],
@@ -16,13 +16,13 @@
    "city": "Inglewood, CA",
    "neutral_site": false,
    "roof": "INDOOR",
-   "confidence": "MEDIUM",
+   "confidence": "HIGH",
    "total": {
     "open": 47.5,
     "open_source": "ESPN",
     "first_seen": 45.5,
-    "prev": 43.5,
-    "now": 42.5,
+    "prev": 42.5,
+    "now": 43.5,
     "spread": "KC -2.5",
     "book": "DraftKings",
     "history": [
@@ -41,6 +41,10 @@
      {
       "t": "2026-12-01T22:41:39Z",
       "total": 42.5
+     },
+     {
+      "t": "2026-12-02T03:21:12Z",
+      "total": 43.5
      }
     ]
    },
@@ -49,14 +53,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Tue 12/1 4:39 PM PT",
-   "pulled_at_iso": "2026-12-02T00:39:34Z",
+   "pulled_at": "Tue 12/1 7:21 PM PT",
+   "pulled_at_iso": "2026-12-02T03:21:12Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Thu 12/3 5:15 PM PT | SoFi Stadium | INDOOR – weather N/A | — | — | — | INDOOR | MEDIUM | 47.5 → 42.5 | — | Tue 12/1 4:39 PM PT"
+   "card": "Thu 12/3 5:15 PM PT | SoFi Stadium | INDOOR – weather N/A | — | — | — | INDOOR | HIGH | 47.5 → 43.5 | — | Tue 12/1 7:21 PM PT"
   },
   {
    "espn_event_id": "401873098",
@@ -433,8 +437,8 @@
     "open": 45.5,
     "open_source": "ESPN",
     "first_seen": 46.5,
-    "prev": 42.5,
-    "now": 43.5,
+    "prev": 43.5,
+    "now": 42.5,
     "spread": "CIN -6.5",
     "book": "DraftKings",
     "history": [
@@ -453,6 +457,10 @@
      {
       "t": "2026-12-01T06:12:47Z",
       "total": 43.5
+     },
+     {
+      "t": "2026-12-02T03:21:12Z",
+      "total": 42.5
      }
     ]
    },
@@ -594,7 +602,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/6 10:00 AM PT | Huntington Bank Field | OPEN-AIR | 8 mph (peak 9) / gust 14 / SE [Open-Meteo 15] | 51°F / 47°F | 52% rain 0.07\" | CALM SOURCES DISAGREE | MEDIUM | 45.5 → 43.5 | NWS + Open-Meteo | Tue 12/1 8:57 AM PT"
+   "card": "Sun 12/6 10:00 AM PT | Huntington Bank Field | OPEN-AIR | 8 mph (peak 9) / gust 14 / SE [Open-Meteo 15] | 51°F / 47°F | 52% rain 0.07\" | CALM SOURCES DISAGREE | MEDIUM | 45.5 → 42.5 | NWS + Open-Meteo | Tue 12/1 8:57 AM PT"
   },
   {
    "espn_event_id": "401873102",
@@ -614,7 +622,7 @@
     "first_seen": 47.5,
     "prev": 46.5,
     "now": 45.5,
-    "spread": "WSH -5.5",
+    "spread": "WSH -4.5",
     "book": "DraftKings",
     "history": [
      {
@@ -839,14 +847,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Tue 12/1 4:39 PM PT",
-   "pulled_at_iso": "2026-12-02T00:39:34Z",
+   "pulled_at": "Tue 12/1 7:21 PM PT",
+   "pulled_at_iso": "2026-12-02T03:21:12Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/6 10:00 AM PT | Caesars Superdome | INDOOR – weather N/A | — | — | — | INDOOR | MEDIUM | 45.5 → 43.5 | — | Tue 12/1 4:39 PM PT"
+   "card": "Sun 12/6 10:00 AM PT | Caesars Superdome | INDOOR – weather N/A | — | — | — | INDOOR | MEDIUM | 45.5 → 43.5 | — | Tue 12/1 7:21 PM PT"
   },
   {
    "espn_event_id": "401873095",
@@ -864,8 +872,8 @@
     "open": 47.5,
     "open_source": "ESPN",
     "first_seen": 46.5,
-    "prev": 45.5,
-    "now": 46.5,
+    "prev": 46.5,
+    "now": 45.5,
     "spread": "SF -6.5",
     "book": "DraftKings",
     "history": [
@@ -880,6 +888,10 @@
      {
       "t": "2026-12-01T16:57:41Z",
       "total": 46.5
+     },
+     {
+      "t": "2026-12-02T03:21:12Z",
+      "total": 45.5
      }
     ]
    },
@@ -1019,7 +1031,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/6 10:00 AM PT | MetLife Stadium | OPEN-AIR | 5 mph (peak 5) / gust 9 / NE | 53°F / 52°F | 7% none | CALM | MEDIUM | 47.5 → 46.5 | NWS + Open-Meteo | Tue 12/1 8:57 AM PT"
+   "card": "Sun 12/6 10:00 AM PT | MetLife Stadium | OPEN-AIR | 5 mph (peak 5) / gust 9 / NE | 53°F / 52°F | 7% none | CALM | MEDIUM | 47.5 → 45.5 | NWS + Open-Meteo | Tue 12/1 8:57 AM PT"
   },
   {
    "espn_event_id": "401873101",
@@ -1605,14 +1617,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Tue 12/1 4:39 PM PT",
-   "pulled_at_iso": "2026-12-02T00:39:34Z",
+   "pulled_at": "Tue 12/1 7:21 PM PT",
+   "pulled_at_iso": "2026-12-02T03:21:12Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/6 1:25 PM PT | U.S. Bank Stadium | INDOOR – weather N/A | — | — | — | INDOOR | MEDIUM | 42.5 → 43.5 | — | Tue 12/1 4:39 PM PT"
+   "card": "Sun 12/6 1:25 PM PT | U.S. Bank Stadium | INDOOR – weather N/A | — | — | — | INDOOR | MEDIUM | 42.5 → 43.5 | — | Tue 12/1 7:21 PM PT"
   },
   {
    "espn_event_id": "401873105",
@@ -1802,7 +1814,7 @@
    "city": "Pittsburgh, PA",
    "neutral_site": false,
    "roof": "OPEN-AIR",
-   "confidence": "LOW",
+   "confidence": "MEDIUM",
    "total": {
     "open": 41.5,
     "open_source": "ESPN",
@@ -1962,7 +1974,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/6 5:20 PM PT | Acrisure Stadium | OPEN-AIR | 8 mph (peak 8) / gust 16 / SE | 48°F / 44°F | 75% rain | CALM | LOW | 41.5 → 39.5 | NWS + Open-Meteo | Tue 12/1 8:57 AM PT"
+   "card": "Sun 12/6 5:20 PM PT | Acrisure Stadium | OPEN-AIR | 8 mph (peak 8) / gust 16 / SE | 48°F / 44°F | 75% rain | CALM | MEDIUM | 41.5 → 39.5 | NWS + Open-Meteo | Tue 12/1 8:57 AM PT"
   },
   {
    "espn_event_id": "401873108",
