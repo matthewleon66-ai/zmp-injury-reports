@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T16:47:59Z",
- "updated_pt": "Sat 12/5 8:47 AM PT",
+ "updated": "2026-12-05T17:45:36Z",
+ "updated_pt": "Sat 12/5 9:45 AM PT",
  "note": "Weather layer for the ZAYS MOTION PLAYS Sports tab. Built by weather/build_weather.py (GitHub Action). Fresh NWS + Open-Meteo pulls; never cached weather.",
  "columns": "Kickoff (PT) | Stadium | Roof | Wind (sustained / gust / direction) | Temp / Feels | Precip | Tags | Confidence | Total (open → now) | Source | Updated",
  "errors": [],
@@ -602,8 +602,8 @@
     "open": 46.5,
     "open_source": "ESPN",
     "first_seen": 47.5,
-    "prev": 44.5,
-    "now": 43.5,
+    "prev": 43.5,
+    "now": 42.5,
     "spread": "WSH -3.5",
     "book": "DraftKings",
     "history": [
@@ -646,6 +646,10 @@
      {
       "t": "2026-12-03T19:53:59Z",
       "total": 43.5
+     },
+     {
+      "t": "2026-12-05T17:45:36Z",
+      "total": 42.5
      }
     ]
    },
@@ -786,13 +790,13 @@
    "pulled_at_iso": "2026-12-05T15:44:08Z",
    "error": null,
    "weather_game": true,
-   "edge_rerun_needed": false,
+   "edge_rerun_needed": true,
    "odds_display": {
-    "now": "O/U 43.5",
-    "before": "O/U 44.5",
+    "now": "O/U 42.5",
+    "before": "O/U 43.5",
     "changed": true
    },
-   "card": "Sun 12/6 10:00 AM PT | Nissan Stadium | OPEN-AIR | 16 mph (peak 20) / gust 31 / SSW | 72°F / 70°F | 93% rain 0.25\" | WINDY GUSTY WET PRICED IN | HIGH | 46.5 → 43.5 | NWS + Open-Meteo | Sat 12/5 7:44 AM PT"
+   "card": "Sun 12/6 10:00 AM PT | Nissan Stadium | OPEN-AIR | 16 mph (peak 20) / gust 31 / SSW | 72°F / 70°F | 93% rain 0.25\" | WINDY GUSTY WET PRICED IN | HIGH | 46.5 → 42.5 | NWS + Open-Meteo | Sat 12/5 7:44 AM PT"
   },
   {
    "espn_event_id": "401873099",
@@ -838,14 +842,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Sat 12/5 8:47 AM PT",
-   "pulled_at_iso": "2026-12-05T16:47:59Z",
+   "pulled_at": "Sat 12/5 9:45 AM PT",
+   "pulled_at_iso": "2026-12-05T17:45:36Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/6 10:00 AM PT | Caesars Superdome | INDOOR – weather N/A | — | — | — | INDOOR | HIGH | 45.5 → 43.5 | — | Sat 12/5 8:47 AM PT"
+   "card": "Sun 12/6 10:00 AM PT | Caesars Superdome | INDOOR – weather N/A | — | — | — | INDOOR | HIGH | 45.5 → 43.5 | — | Sat 12/5 9:45 AM PT"
   },
   {
    "espn_event_id": "401873095",
@@ -1646,14 +1650,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Sat 12/5 8:47 AM PT",
-   "pulled_at_iso": "2026-12-05T16:47:59Z",
+   "pulled_at": "Sat 12/5 9:45 AM PT",
+   "pulled_at_iso": "2026-12-05T17:45:36Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/6 1:25 PM PT | U.S. Bank Stadium | INDOOR – weather N/A | — | — | — | INDOOR | HIGH | 42.5 → 44.5 | — | Sat 12/5 8:47 AM PT"
+   "card": "Sun 12/6 1:25 PM PT | U.S. Bank Stadium | INDOOR – weather N/A | — | — | — | INDOOR | HIGH | 42.5 → 44.5 | — | Sat 12/5 9:45 AM PT"
   },
   {
    "espn_event_id": "401873105",
