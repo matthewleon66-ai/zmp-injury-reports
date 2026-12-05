@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T17:45:36Z",
- "updated_pt": "Sat 12/5 9:45 AM PT",
+ "updated": "2026-12-05T18:49:08Z",
+ "updated_pt": "Sat 12/5 10:49 AM PT",
  "note": "Weather layer for the ZAYS MOTION PLAYS Sports tab. Built by weather/build_weather.py (GitHub Action). Fresh NWS + Open-Meteo pulls; never cached weather.",
  "columns": "Kickoff (PT) | Stadium | Roof | Wind (sustained / gust / direction) | Temp / Feels | Precip | Tags | Confidence | Total (open → now) | Source | Updated",
  "errors": [],
@@ -790,7 +790,7 @@
    "pulled_at_iso": "2026-12-05T15:44:08Z",
    "error": null,
    "weather_game": true,
-   "edge_rerun_needed": true,
+   "edge_rerun_needed": false,
    "odds_display": {
     "now": "O/U 42.5",
     "before": "O/U 43.5",
@@ -842,14 +842,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Sat 12/5 9:45 AM PT",
-   "pulled_at_iso": "2026-12-05T17:45:36Z",
+   "pulled_at": "Sat 12/5 10:49 AM PT",
+   "pulled_at_iso": "2026-12-05T18:49:08Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/6 10:00 AM PT | Caesars Superdome | INDOOR – weather N/A | — | — | — | INDOOR | HIGH | 45.5 → 43.5 | — | Sat 12/5 9:45 AM PT"
+   "card": "Sun 12/6 10:00 AM PT | Caesars Superdome | INDOOR – weather N/A | — | — | — | INDOOR | HIGH | 45.5 → 43.5 | — | Sat 12/5 10:49 AM PT"
   },
   {
    "espn_event_id": "401873095",
@@ -1650,14 +1650,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Sat 12/5 9:45 AM PT",
-   "pulled_at_iso": "2026-12-05T17:45:36Z",
+   "pulled_at": "Sat 12/5 10:49 AM PT",
+   "pulled_at_iso": "2026-12-05T18:49:08Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/6 1:25 PM PT | U.S. Bank Stadium | INDOOR – weather N/A | — | — | — | INDOOR | HIGH | 42.5 → 44.5 | — | Sat 12/5 9:45 AM PT"
+   "card": "Sun 12/6 1:25 PM PT | U.S. Bank Stadium | INDOOR – weather N/A | — | — | — | INDOOR | HIGH | 42.5 → 44.5 | — | Sat 12/5 10:49 AM PT"
   },
   {
    "espn_event_id": "401873105",
@@ -2067,9 +2067,9 @@
     "open": 48.5,
     "open_source": "ESPN",
     "first_seen": 51.5,
-    "prev": 51.5,
-    "now": 52.5,
-    "spread": "SEA -6.5",
+    "prev": 52.5,
+    "now": 51.5,
+    "spread": "SEA -7",
     "book": "DraftKings",
     "history": [
      {
@@ -2079,6 +2079,10 @@
      {
       "t": "2026-12-05T16:47:59Z",
       "total": 52.5
+     },
+     {
+      "t": "2026-12-05T18:49:08Z",
+      "total": 51.5
      }
     ]
    },
@@ -2218,7 +2222,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Mon 12/7 5:15 PM PT | Lumen Field | OPEN-AIR | 9 mph (peak 10) / gust 16 / S | 49°F / 45°F | 25% rain | CALM | MEDIUM | 48.5 → 52.5 | NWS + Open-Meteo | Sat 12/5 7:44 AM PT"
+   "card": "Mon 12/7 5:15 PM PT | Lumen Field | OPEN-AIR | 9 mph (peak 10) / gust 16 / S | 49°F / 45°F | 25% rain | CALM | MEDIUM | 48.5 → 51.5 | NWS + Open-Meteo | Sat 12/5 7:44 AM PT"
   },
   {
    "espn_event_id": "401873109",
