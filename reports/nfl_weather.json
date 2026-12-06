@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T01:01:47Z",
- "updated_pt": "Sat 12/5 5:01 PM PT",
+ "updated": "2026-12-06T02:13:49Z",
+ "updated_pt": "Sat 12/5 6:13 PM PT",
  "note": "Weather layer for the ZAYS MOTION PLAYS Sports tab. Built by weather/build_weather.py (GitHub Action). Fresh NWS + Open-Meteo pulls; never cached weather.",
  "columns": "Kickoff (PT) | Stadium | Roof | Wind (sustained / gust / direction) | Temp / Feels | Precip | Tags | Confidence | Total (open → now) | Source | Updated",
  "errors": [],
@@ -846,14 +846,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Sat 12/5 5:01 PM PT",
-   "pulled_at_iso": "2026-12-06T01:01:47Z",
+   "pulled_at": "Sat 12/5 6:13 PM PT",
+   "pulled_at_iso": "2026-12-06T02:13:49Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/6 10:00 AM PT | Caesars Superdome | INDOOR – weather N/A | — | — | — | INDOOR | HIGH | 45.5 → 43.5 | — | Sat 12/5 5:01 PM PT"
+   "card": "Sun 12/6 10:00 AM PT | Caesars Superdome | INDOOR – weather N/A | — | — | — | INDOOR | HIGH | 45.5 → 43.5 | — | Sat 12/5 6:13 PM PT"
   },
   {
    "espn_event_id": "401873095",
@@ -1658,14 +1658,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Sat 12/5 5:01 PM PT",
-   "pulled_at_iso": "2026-12-06T01:01:47Z",
+   "pulled_at": "Sat 12/5 6:13 PM PT",
+   "pulled_at_iso": "2026-12-06T02:13:49Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/6 1:25 PM PT | U.S. Bank Stadium | INDOOR – weather N/A | — | — | — | INDOOR | HIGH | 42.5 → 44.5 | — | Sat 12/5 5:01 PM PT"
+   "card": "Sun 12/6 1:25 PM PT | U.S. Bank Stadium | INDOOR – weather N/A | — | — | — | INDOOR | HIGH | 42.5 → 44.5 | — | Sat 12/5 6:13 PM PT"
   },
   {
    "espn_event_id": "401873105",
@@ -2070,7 +2070,7 @@
    "city": "Seattle, WA",
    "neutral_site": false,
    "roof": "OPEN-AIR",
-   "confidence": "MEDIUM",
+   "confidence": "HIGH",
    "total": {
     "open": 48.5,
     "open_source": "ESPN",
@@ -2230,7 +2230,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Mon 12/7 5:15 PM PT | Lumen Field | OPEN-AIR | 10 mph (peak 12) / gust 18 / S | 49°F / 44°F | 32% rain | BREEZY | MEDIUM | 48.5 → 51.5 | NWS + Open-Meteo | Sat 12/5 1:45 PM PT"
+   "card": "Mon 12/7 5:15 PM PT | Lumen Field | OPEN-AIR | 10 mph (peak 12) / gust 18 / S | 49°F / 44°F | 32% rain | BREEZY | HIGH | 48.5 → 51.5 | NWS + Open-Meteo | Sat 12/5 1:45 PM PT"
   },
   {
    "espn_event_id": "401873109",
@@ -2243,7 +2243,7 @@
    "city": "Foxborough, MA",
    "neutral_site": false,
    "roof": "OPEN-AIR",
-   "confidence": "LOW",
+   "confidence": "MEDIUM",
    "total": {
     "open": 43.5,
     "open_source": "ESPN",
@@ -2407,7 +2407,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Thu 12/10 5:15 PM PT | Gillette Stadium | OPEN-AIR | 3 mph (peak 3) / gust 10 / NE | 37°F / 34°F | 32% rain 0.04\" | CALM | LOW | 43.5 → 38.5 | NWS + Open-Meteo | Sat 12/5 1:45 PM PT"
+   "card": "Thu 12/10 5:15 PM PT | Gillette Stadium | OPEN-AIR | 3 mph (peak 3) / gust 10 / NE | 37°F / 34°F | 32% rain 0.04\" | CALM | MEDIUM | 43.5 → 38.5 | NWS + Open-Meteo | Sat 12/5 1:45 PM PT"
   }
  ]
 }
