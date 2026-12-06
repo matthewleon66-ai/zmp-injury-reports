@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:20:00Z",
+ "updated": "2026-12-06T20:25:00Z",
  "reports": [
   {
    "espn_event_id": "401873097",
@@ -5594,6 +5594,11 @@
    "week": 13,
    "pulled_at": "Sun 12/6 12:20 PM PT",
    "sources_checked": [
+    "buffalobills.com 'Buffalo Bills inactives vs. Patriots' (official, posted Dec 06 2:54 PM ET) - read 12:20 PM PT: BUF inactives WR Keon Coleman, S Jalon Kilgore, OLB Mike Danna, T/G Jude Bowry, DL T.J. Sanders; Benford active; no PS elevations",
+    "bostonglobe.com Patriots-Bills live blog (pub 20:00 UTC, latest entry 2:45 PM ET) - DeVito starts; no inactives list",
+    "patriots.com Week 13 injury report + Doubs roster analysis (stored copies) - no inactives article",
+    "nfl.com Week 13 inactives page (stored copy 9:36 AM PT) - BUF-NE lists empty",
+    "WebSearch: Pats Pulpit 'Patriots vs. Bills inactives: O-line at full strength after all' (headline only)",
     "SUN 12:20 PM PT: NBC Sports player news 'Keon Coleman inactive for Week 13 vs. Patriots' (11:58 AM PT)",
     "Heavy 'Bills Make Shocking Keon Coleman Decision' (11:57 AM PT)",
     "NBC Sports Boston live blog (11:36 AM PT; no inactive lists)",
@@ -5636,11 +5641,16 @@
     "nfl.com/transactions December page - permission timed out",
     "profootballrumors.com 12/5 minor transactions - fetch failed",
     "patspulpit.com 'What Romeo Doubs activation... mean' - robots disallowed",
-    "patriots.com/team/injury-report (official) - not re-attempted (timed out Fri)"
+    "patriots.com/team/injury-report (official) - not re-attempted (timed out Fri)",
+    "patspulpit.com NE inactives post (robots-blocked)",
+    "buffalorumblings.com inactives post (robots-blocked)",
+    "nfl.com 'Week 13 injuries Sunday pregame' (fetch not permitted)",
+    "Official NE inactives list (not found on any readable page at 12:20 PM PT)",
+    "Live post-inactives line (only Dec 4-5 odds snapshots readable)"
    ],
    "line_before": "BUF -10 to -10.5 / O/U 45-48.5 (opening, Sun 11/29-Mon 11/30; ESPN/DraftKings shows total opened 48.5, VegasInsider open BUF -10.5 / 45; some books reached BUF -13.5 per Yahoo 11/30)",
    "line_now": "BUF -8.5 / O/U 44.5, ML BUF about -450 to -467 / NE +351 to +361 (Fox Sports Sun 12/6 4:20 AM PT: -8.5 / 44.5 / -467/+361; ESPN/DraftKings stored Sun 1:09 AM PT: -8.5 (-109) / 44.5 (u-117) / -451/+351; Kalshi Sun 6:05 AM PT: BUF 80c, BUF by 9.5+ 48c, O44.5 50c).",
-   "line_moved_on_news": "No post-inactives line found (Fox/VegasInsider/RotoWire pages fetched 12:15 PM PT were Dec 4-5 snapshots); line_now kept from the morning pull.",
+   "line_moved_on_news": "No post-inactives line found (odds pages readable at 12:20 PM PT were Dec 4-5 snapshots); line_now kept from the morning pull. Benford active/Sanders out not yet reflected in any line seen.",
    "top3": [
     {
      "player": "Drake Maye",
@@ -5648,9 +5658,9 @@
      "why": "Officially OUT (fibula). Tommy DeVito starts, rookie Behren Morton is the backup. Main reason BUF is an ~8.5-point road favorite."
     },
     {
-     "player": "Christian Barmore",
-     "team": "NE",
-     "why": "NEW: ruled OUT Fri (knee), a surprise per Yahoo; DNP all week. Joins CB Carlton Davis III (Out) - weakens NE's run defense against a BUF offense that gets James Cook back (illness cleared, FP Fri, no designation)."
+     "player": "T.J. Sanders / Christian Benford",
+     "team": "BUF",
+     "why": "Official BUF inactives: DL Sanders OUT, CB Benford ACTIVE after 2 missed games - BUF secondary at full strength vs DeVito; small DL rotation hit."
     },
     {
      "player": "Will Campbell + Romeo Doubs",
@@ -5703,12 +5713,13 @@
     "Benton Whitley position: patriots.com calls him LB; nfltraderumors lists DE. Team site wins (LB).",
     "Line: VegasInsider -8.5 / 44.5 vs Dimers Hard Rock -9.5 (Fri 2:40 PM ET) vs TeamRankings 44 total. Newest (Fox Sat 3:55 AM PT, VegasInsider 12/5) -8.5 / 44.5 used.",
     "BUF elevations: search hits for 'Bills elevate Kani Walker... Benford's status in doubt' (Buffalo News) mirror a heavy.com story dated Oct 3 (Week 4 vs NE) - not treated as a Week 13 move.",
-    "Line: Fox (-467/+361) and ESPN/DK (-451/+351) ML vs Saturday's -498 to -521; spread and total identical across all Sunday sources (-8.5 / 44.5)."
+    "Line: Fox (-467/+361) and ESPN/DK (-451/+351) ML vs Saturday's -498 to -521; spread and total identical across all Sunday sources (-8.5 / 44.5).",
+    "Pats Pulpit headline says NE 'O-line at full strength after all' but article unreadable; official Patriots list not found - Campbell/Vera-Tucker/Wilson kept Questionable with play_pct unchanged."
    ],
    "unknowns": [
     {
-     "what": "Full official inactive lists for BUF and NE (only Keon Coleman confirmed). Benford, Sanders, Campbell, Elliss, Doubs, Vera-Tucker, Wilson, Woods still unresolved here",
-     "known_by": "Already posted ~11:55 AM PT; check team X accounts / ESPN game page before 1:25 PM PT kickoff"
+     "what": "Official NE inactives (Campbell, Vera-Tucker, Wilson, Elliss, Doubs, Woods unresolved; headline lead says OL all active)",
+     "known_by": "Already posted ~11:55 AM PT; confirm on ESPN game page / @Patriots before 1:25 PM PT kickoff"
     },
     {
      "what": "Post-inactives line",
@@ -5716,7 +5727,7 @@
     },
     {
      "what": "Walter Rouse (concussion) clearance",
-     "known_by": "Sun ~11:55 AM PT (inactives)"
+     "known_by": "NE inactives / in-game"
     }
    ],
    "players": [
@@ -5742,9 +5753,9 @@
      "status": "Questionable",
      "play_pct": 90,
      "type": "injury",
-     "note": "Ankle. Starting LT. DNP -> LP -> LP, Questionable. Rapoport (Sun 12/6): expected to play vs BUF. Caleb Lomu is LT depth.",
+     "note": "Ankle. Starting LT. DNP -> LP -> LP, Questionable. Rapoport (Sun 12/6): expected to play vs BUF. Caleb Lomu is LT depth. | 12:20 PM PT: NE inactives list not readable (patriots.com had none posted in fetched copy; Pats Pulpit inactives post headlined 'O-line at full strength after all' but blocked - headline-only lead that Campbell/Vera-Tucker/Wilson are active, unconfirmed).",
      "source": "Rapoport via nfl.com 'Week 13 injuries to monitor' and RotoWire (Sun 12/6); Friday status per bangedupbills, Bills Wire/Yahoo, Pats Pulpit/Yahoo",
-     "pulled_at": "Sun 12/6 8:16 AM PT"
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "NE",
@@ -5781,9 +5792,9 @@
      "status": "Questionable",
      "play_pct": 40,
      "type": "injury",
-     "note": "Foot. Questionable after DNP Wed/Thu. NE elevated LB Benton Whitley Sat; patriots.com says that suggests Elliss may be at risk of missing the game.",
+     "note": "Foot. Questionable after DNP Wed/Thu. NE elevated LB Benton Whitley Sat; patriots.com says that suggests Elliss may be at risk of missing the game. | 12:20 PM PT: NE inactives list not readable (patriots.com had none posted in fetched copy; Pats Pulpit inactives post headlined 'O-line at full strength after all' but blocked - headline-only lead that Campbell/Vera-Tucker/Wilson are active, unconfirmed).",
      "source": "patriots.com Roster Analysis (Sat 12/5 4:00 PM ET); Friday status per Pats Pulpit/Yahoo, Bills Wire/Yahoo",
-     "pulled_at": "Sat 12/5 7:15 PM PT"
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "NE",
@@ -5794,9 +5805,9 @@
      "status": "Questionable",
      "play_pct": 90,
      "type": "injury",
-     "note": "Shoulder/scapula (hurt Week 6 vs NYJ). Activated from IR Sat 12/5; OL Greg Van Roten waived for the spot. ESPN says he is set to return vs BUF. Official status still Questionable. Patriots Wire (Sat 10:33 AM PT) also reports him expected to play; still Q on ESPN Sun.",
+     "note": "Shoulder/scapula (hurt Week 6 vs NYJ). Activated from IR Sat 12/5; OL Greg Van Roten waived for the spot. ESPN says he is set to return vs BUF. Official status still Questionable. Patriots Wire (Sat 10:33 AM PT) also reports him expected to play; still Q on ESPN Sun. | 12:20 PM PT: NE inactives list not readable (patriots.com had none posted in fetched copy; Pats Pulpit inactives post headlined 'O-line at full strength after all' but blocked - headline-only lead that Campbell/Vera-Tucker/Wilson are active, unconfirmed).",
      "source": "Patriots Wire/Yahoo 'expected to get top offensive weapon back' (Sat 12/5 10:33 AM PT); patriots.com Roster Analysis (Sat 12/5 4:00 PM ET); Yahoo (Sat 12/5 2:20 PM PT); ESPN 'set for return vs. Bills'; Friday status per Pats Pulpit/Yahoo",
-     "pulled_at": "Sun 12/6 8:16 AM PT"
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "NE",
@@ -5846,9 +5857,9 @@
      "status": "Questionable",
      "play_pct": 75,
      "type": "injury",
-     "note": "Hamstring. Back from IR in Week 12. Questionable; bangedupbills expects him to play.",
+     "note": "Hamstring. Back from IR in Week 12. Questionable; bangedupbills expects him to play. | 12:20 PM PT: NE inactives list not readable (patriots.com had none posted in fetched copy; Pats Pulpit inactives post headlined 'O-line at full strength after all' but blocked - headline-only lead that Campbell/Vera-Tucker/Wilson are active, unconfirmed).",
      "source": "Bills Wire/Yahoo (pub Fri 12/4 1:00 PM PT), Pats Pulpit/Yahoo (11:18 AM PT), Patriots Wire/Yahoo (1:37 PM PT); bangedupbills",
-     "pulled_at": "Fri 12/4 7:05 PM PT"
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "NE",
@@ -5921,12 +5932,12 @@
      "pos": "CB",
      "practice": "Wed LP · Thu LP · Fri not confirmed",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 60,
+     "status": "none",
+     "play_pct": 100,
      "type": "injury",
-     "note": "Groin. Missed last 2 games. Questionable; Joe Brady called him a game-time decision Fri. Rookie Davison Igbinosun has started in his place. No BUF CB elevation confirmed Sat.",
-     "source": "heavy.com 'Bills Face Key Decision Before Patriots Game' (Fri 12/4 1:32 PM ET, Brady quote); Bills Wire/Yahoo (Fri 1:00 PM PT)",
-     "pulled_at": "Sat 12/5 7:15 PM PT"
+     "note": "ACTIVE (official) - returns after missing 2 games (groin). Was Questionable/GTD. | prior: Groin. Missed last 2 games. Questionable; Joe Brady called him a game-time decision Fri. Rookie Davison Igbinosun has started in his place. No BUF CB elevation confirmed Sat.",
+     "source": "buffalobills.com 'Buffalo Bills inactives vs. Patriots' (official, posted Dec 06 2:54 PM ET)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "BUF",
@@ -5934,12 +5945,12 @@
      "pos": "DL",
      "practice": "Wed LP · Thu LP · Fri not confirmed",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 75,
+     "status": "Out",
+     "play_pct": 0,
      "type": "injury",
-     "note": "Shoulder. Questionable; LP all week, Brady called him a game-time decision. Season-low 19% snaps in Week 12.",
-     "source": "heavy.com (Fri 12/4 1:32 PM ET); Bills Wire/Yahoo (Fri 1:00 PM PT)",
-     "pulled_at": "Sat 12/5 7:15 PM PT"
+     "note": "INACTIVE (official). Shoulder; was Questionable/GTD. BUF DL down a rotational piece. | prior: Shoulder. Questionable; LP all week, Brady called him a game-time decision. Season-low 19% snaps in Week 12.",
+     "source": "buffalobills.com 'Buffalo Bills inactives vs. Patriots' (official, posted Dec 06 2:54 PM ET)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "BUF",
@@ -6015,9 +6026,9 @@
      "status": "Questionable",
      "play_pct": 80,
      "type": "injury",
-     "note": "Elbow. Added Thu. Questionable per Bills Wire and Patriots Wire; bangedupbills says coach has no concern.",
+     "note": "Elbow. Added Thu. Questionable per Bills Wire and Patriots Wire; bangedupbills says coach has no concern. | 12:20 PM PT: NE inactives list not readable (patriots.com had none posted in fetched copy; Pats Pulpit inactives post headlined 'O-line at full strength after all' but blocked - headline-only lead that Campbell/Vera-Tucker/Wilson are active, unconfirmed).",
      "source": "Bills Wire/Yahoo (pub Fri 12/4 1:00 PM PT), Pats Pulpit/Yahoo (11:18 AM PT), Patriots Wire/Yahoo (1:37 PM PT); bangedupbills",
-     "pulled_at": "Fri 12/4 7:05 PM PT"
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "NE",
@@ -6028,9 +6039,9 @@
      "status": "Questionable",
      "play_pct": 55,
      "type": "injury",
-     "note": "Ankle. NEW - added to Friday's report as limited. play_pct basis: late-week addition, LP.",
+     "note": "Ankle. NEW - added to Friday's report as limited. play_pct basis: late-week addition, LP. | 12:20 PM PT: NE inactives list not readable (patriots.com had none posted in fetched copy; Pats Pulpit inactives post headlined 'O-line at full strength after all' but blocked - headline-only lead that Campbell/Vera-Tucker/Wilson are active, unconfirmed).",
      "source": "bangedupbills (Fri 4:04 PM PT); Bills Wire/Yahoo; Patriots Wire/Yahoo",
-     "pulled_at": "Fri 12/4 7:05 PM PT"
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "BUF",
@@ -6093,8 +6104,47 @@
      "status": "Out",
      "play_pct": 0,
      "type": "discipline",
-     "note": "INACTIVE - coaching decision (discipline: missed meetings/lateness per Wolfson); expected back next week. Bills posted 5 inactives on X but names not readable.",
-     "source": "NBC Sports player news + PFT 'Keon Coleman inactive' (11:58 AM PT), Heavy (11:57 AM PT), citing CBS's Tracy Wolfson",
+     "note": "INACTIVE - confirmed on official Bills list (2:54 PM ET). Coaching decision (discipline: missed meetings/lateness per Wolfson); expected back next week.",
+     "source": "buffalobills.com 'Buffalo Bills inactives vs. Patriots' (official, posted Dec 06 2:54 PM ET); NBC/PFT citing Tracy Wolfson",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
+    },
+    {
+     "team": "BUF",
+     "player": "Jalon Kilgore",
+     "pos": "S",
+     "practice": "not on Week 13 report",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official). Not on injury report - healthy scratch.",
+     "source": "buffalobills.com 'Buffalo Bills inactives vs. Patriots' (official, posted Dec 06 2:54 PM ET)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
+    },
+    {
+     "team": "BUF",
+     "player": "Mike Danna",
+     "pos": "OLB",
+     "practice": "not on Week 13 report",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official). Not on injury report - healthy scratch.",
+     "source": "buffalobills.com 'Buffalo Bills inactives vs. Patriots' (official, posted Dec 06 2:54 PM ET)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
+    },
+    {
+     "team": "BUF",
+     "player": "Jude Bowry",
+     "pos": "T/G",
+     "practice": "not on Week 13 report",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official). Not on injury report - healthy scratch.",
+     "source": "buffalobills.com 'Buffalo Bills inactives vs. Patriots' (official, posted Dec 06 2:54 PM ET)",
      "pulled_at": "Sun 12/6 12:20 PM PT"
     }
    ],
