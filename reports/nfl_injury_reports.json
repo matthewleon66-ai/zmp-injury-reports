@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T16:50:15Z",
+ "updated": "2026-12-06T20:20:00Z",
  "reports": [
   {
    "espn_event_id": "401873097",
@@ -4215,8 +4215,12 @@
    "home": "DEN",
    "kickoff": "2026-12-06T21:05:00Z",
    "week": 13,
-   "pulled_at": "Sun 12/6 8:40 AM PT",
+   "pulled_at": "Sun 12/6 12:20 PM PT",
    "sources_checked": [
+    "SUN 12:20 PM PT: denverbroncos.com 'Broncos announce inactives for Week 13 game vs. Dolphins' (Dec 06 12:30 PM MT)",
+    "denversports.com 'Broncos-Dolphins inactives: RJ Harvey good to go' (pub 11:42 AM PT, upd 11:49 AM PT)",
+    "NBC Sports player news 'Dolphins declare OT Austin Jackson inactive' (pub 11:43 AM PT; page partly read via summary)",
+    "nfl.com Week 13 inactives (stored 9:36 AM PT, MIA-DEN empty)",
     "SUN: ESPN preview gameId 401873103 (Dolphins at Broncos Dec 6 2026; 'Broncos by 16 1/2'; AP preview names Willis, Achane, Sieler, Washington as sidelined) - stored copy Fri 12/4; used for espn_event_id",
     "SUN: VegasInsider Broncos vs Dolphins matchup (consensus DEN -17.5 / 37.5; BetMGM/Caesars/HardRock/Fanatics -17, FD -16.5, bet365/DK/Kalshi -17.5; totals 36.5-37.5; ML ~-2000/+1040) - live fetch Sun ~8:20 AM PT (page has no timestamp)",
     "SUN: VegasInsider Week 13 odds board (DEN -16.5 / 36.5, open -15.5 / 38) - stored copy Sun 12/6 04:00 UTC (Sat 8 PM PT)",
@@ -4236,6 +4240,7 @@
     "Friday sources from previous report (miamidolphins.com, Dolphins Wire, SI, denverbroncos.com) still underlie unchanged items"
    ],
    "sources_unreachable": [
+    "milehighreport.com inactives article (robots blocked)",
     "Official inactives - not posted yet (due ~11:35 AM PT Sun)",
     "No Sunday-morning insider/beat report found for Brewer, Gay, Brents, Z. Anderson",
     "actionnetwork.com Dolphins-Broncos odds page (client error Sun)",
@@ -4246,7 +4251,7 @@
    ],
    "line_before": "DEN -15.5 / O/U 38 (open, Sun 11/29, VegasInsider); ESPN/DK Mon 11/30 DEN -15.5, total opened 42.5 (lookahead) -> 36.5",
    "line_now": "DEN -17 to -17.5 / O/U 36.5-37.5 (VegasInsider matchup page fetched Sun ~8:20 AM PT, no timestamp: consensus/DK/bet365/Kalshi -17.5, BetMGM/Caesars/HardRock/Fanatics -17, FD -16.5; totals 37.5 consensus/DK, 37 BetMGM/Caesars/HardRock/Fanatics, 36.5 bet365/FD/Kalshi; ML ~DEN -2000/MIA +1040)",
-   "line_moved_on_news": "Spread drifted up ~1 point toward DEN (-16.5/-17 Sat -> -17/-17.5 Sun AM) and total up ~1 (36-36.5 -> 36.5-37.5), consistent with a snow forecast that now has most snow falling before kickoff; no injury news found to explain it (no new MIA/DEN injury items Sun).",
+   "line_moved_on_news": "No post-inactives line found (Fox/VegasInsider/RotoWire pages fetched 12:15 PM PT were Dec 4-5 snapshots); line_now kept from the morning pull.",
    "top3": [
     {
      "player": "Austin Jackson",
@@ -4256,19 +4261,20 @@
     {
      "player": "Aaron Brewer",
      "team": "MIA",
-     "why": "Starting C Questionable, limited all week (shoulder); Andrew Meyer would start if he sits - OL could be down 2 starters. No Saturday change."
+     "why": "Not among MIA's 7 inactives -> plays at C (inferred). Removes the worst-case MIA OL scenario; RT Austin Jackson still OUT."
     },
     {
-     "player": "RJ Harvey",
-     "team": "DEN",
-     "why": "Activated from IR Sat; full all week; first game since Week 7 - adds to DEN backfield (Dobbins was waived)."
+     "player": "JuJu Brents + Willie Gay Jr.",
+     "team": "MIA",
+     "why": "Both INACTIVE: MIA loses a starting outside CB and an ILB vs a DEN offense with RJ Harvey active. Supports DEN in a game already -17ish."
     }
    ],
    "clusters": [
     "MIA OL: RT Austin Jackson (OUT), C Aaron Brewer (Q, LP all week)",
     "MIA offense skill/QB: QB Malik Willis (IR; on track for next week per Hafley), WR Malik Washington (IR), RB De'Von Achane (IR), WR Jared Wayne (OUT)",
     "MIA defense: LB Willie Gay Jr. (Q), CB JuJu Brents (Q), S Zayne Anderson (Q); LB Ronnie Harrison Jr. (IR); LB Liam Anderson + DT Matthew Butler elevated Sat",
-    "MIA specialists: P Bradley Pinion (OUT) - Jack Browning expected to punt (CBS); K Daniel Carlson signed to 53 from PS Sat"
+    "MIA specialists: P Bradley Pinion (OUT) - Jack Browning expected to punt (CBS); K Daniel Carlson signed to 53 from PS Sat",
+    "MIA defense (official inactives): CB JuJu Brents, ILB Willie Gay Jr. out; DT Zach Sieler not playing"
    ],
    "replacements": [
     {
@@ -4322,24 +4328,25 @@
     "SI Saturday recap lists Harrison Jr. IR and Washington IR/Reagor signing alongside Saturday moves; previous report had these as earlier-in-week moves - not new Saturday changes.",
     "Old report listed MIA's 2nd punter as unnamed on 53; CBS names Jack Browning (SI notes he was a PS elevation in Week 11). Roster status of Browning not independently confirmed.",
     "Line: VegasInsider matchup page (fetched Sun, no timestamp) shows DEN -17.5 / 37.5 consensus vs its Week 13 board (stored Sat 8 PM PT) DEN -16.5 / 36.5; the line-movement subpage has no dates. Newer matchup snapshot used, timing unconfirmed.",
-    "ESPN preview lists kickoff 9:05 PM (UTC display) vs AP 4:05 PM ET - same time; kickoff unchanged."
+    "ESPN preview lists kickoff 9:05 PM (UTC display) vs AP 4:05 PM ET - same time; kickoff unchanged.",
+    "NFL.com Week 13 inactives page (stored copy 9:36 AM PT) had empty lists for MIA-DEN; team site/NBC/denversports lists used instead."
    ],
    "unknowns": [
     {
-     "what": "Game-time calls on Brewer, Gay, Brents, Z. Anderson; confirm Jack Browning punts",
-     "known_by": "Sun 12/6 ~11:35 AM PT (inactives)"
-    },
-    {
-     "what": "Harvey workload in first game back",
-     "known_by": "In-game"
-    },
-    {
-     "what": "Snow: 2-3 in mostly before kickoff, low 30s, leftover flurries / ~50% in-game snow chance (Sat night forecast)",
+     "what": "Who starts at RT for Austin Jackson (no replacement named on any page)",
      "known_by": "Kickoff 1:05 PM PT"
     },
     {
-     "what": "DT Zach Sieler status (AP preview lists him sidelined; not on weekly report - presumed IR, not confirmed)",
-     "known_by": "Inactives / roster"
+     "what": "Brewer/Z. Anderson snap counts (active by omission only)",
+     "known_by": "In-game"
+    },
+    {
+     "what": "Snow during game (flurries ~50% chance)",
+     "known_by": "Kickoff 1:05 PM PT"
+    },
+    {
+     "what": "Post-inactives line (no live line found at 12:20 PM PT)",
+     "known_by": "Kickoff 1:05 PM PT"
     }
    ],
    "players": [
@@ -4352,9 +4359,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "Elbow/knee - OUT (Hafley confirmed before Fri practice); Godrick starts at RT",
-     "source": "miamidolphins.com Fri 12/4 4:51 PM report (statuses); Yahoo/Dolphins Wire final report Fri 1:39 PM PT (Fri practice); SI All Dolphins final report Fri 2:21 PM PT",
-     "pulled_at": "Fri 12/4 ~7:30 PM PT"
+     "note": "INACTIVE (official). | prior: Elbow/knee - OUT (Hafley confirmed before Fri practice); Godrick starts at RT",
+     "source": "official inactives (NBC Sports player news pub 11:43 AM PT; denversports.com 11:42 AM PT; denverbroncos.com)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "MIA",
@@ -4365,9 +4372,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "Right groin - OUT; Jack Browning figures to punt (CBS Fri 8:36 PM ET)",
-     "source": "miamidolphins.com Fri 12/4 4:51 PM report (statuses); Yahoo/Dolphins Wire final report Fri 1:39 PM PT (Fri practice); SI All Dolphins final report Fri 2:21 PM PT; CBS Sports Fri 12/4 8:36 PM ET",
-     "pulled_at": "Sat 12/5 6:45 PM PT"
+     "note": "INACTIVE (official). | prior: Right groin - OUT; Jack Browning figures to punt (CBS Fri 8:36 PM ET)",
+     "source": "official inactives (NBC Sports player news pub 11:43 AM PT; denversports.com 11:42 AM PT; denverbroncos.com)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "MIA",
@@ -4378,9 +4385,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "Quad - OUT; Jalen Reagor expected active",
-     "source": "miamidolphins.com Fri 12/4 4:51 PM report (statuses); Yahoo/Dolphins Wire final report Fri 1:39 PM PT (Fri practice); SI All Dolphins final report Fri 2:21 PM PT",
-     "pulled_at": "Fri 12/4 ~7:30 PM PT"
+     "note": "INACTIVE (official). | prior: Quad - OUT; Jalen Reagor expected active",
+     "source": "official inactives (NBC Sports player news pub 11:43 AM PT; denversports.com 11:42 AM PT; denverbroncos.com)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "MIA",
@@ -4388,12 +4395,12 @@
      "pos": "S",
      "practice": "Wed LP · Thu LP · Fri FP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 80,
+     "status": "none",
+     "play_pct": 95,
      "type": "injury",
-     "note": "Neck - Questionable; SI says full Fri (Dolphins Wire omits him)",
-     "source": "miamidolphins.com Fri 12/4 4:51 PM report (statuses); Yahoo/Dolphins Wire final report Fri 1:39 PM PT (Fri practice); SI All Dolphins final report Fri 2:21 PM PT",
-     "pulled_at": "Fri 12/4 ~7:30 PM PT"
+     "note": "Not on MIA's 7-man official inactive list -> active (inferred; no page named him active). | prior: Neck - Questionable; SI says full Fri (Dolphins Wire omits him)",
+     "source": "official inactives (NBC Sports player news pub 11:43 AM PT; denversports.com 11:42 AM PT; denverbroncos.com)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "MIA",
@@ -4401,12 +4408,12 @@
      "pos": "CB",
      "practice": "Wed LP · Thu LP · Fri LP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 60,
+     "status": "Out",
+     "play_pct": 0,
      "type": "injury",
-     "note": "Neck/shoulder - limited all week",
-     "source": "miamidolphins.com Fri 12/4 4:51 PM report (statuses); Yahoo/Dolphins Wire final report Fri 1:39 PM PT (Fri practice); SI All Dolphins final report Fri 2:21 PM PT",
-     "pulled_at": "Fri 12/4 ~7:30 PM PT"
+     "note": "INACTIVE (official). | prior: Neck/shoulder - limited all week",
+     "source": "official inactives (NBC Sports player news pub 11:43 AM PT; denversports.com 11:42 AM PT; denverbroncos.com)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "MIA",
@@ -4414,12 +4421,12 @@
      "pos": "C",
      "practice": "Wed LP · Thu LP · Fri LP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 65,
+     "status": "none",
+     "play_pct": 95,
      "type": "injury",
-     "note": "Shoulder - starting C, limited all week; Andrew Meyer next up",
-     "source": "miamidolphins.com Fri 12/4 4:51 PM report (statuses); Yahoo/Dolphins Wire final report Fri 1:39 PM PT (Fri practice); SI All Dolphins final report Fri 2:21 PM PT",
-     "pulled_at": "Fri 12/4 ~7:30 PM PT"
+     "note": "Not on MIA's 7-man official inactive list -> active (inferred; no page named him active). | prior: Shoulder - starting C, limited all week; Andrew Meyer next up",
+     "source": "official inactives (NBC Sports player news pub 11:43 AM PT; denversports.com 11:42 AM PT; denverbroncos.com)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "MIA",
@@ -4440,12 +4447,12 @@
      "pos": "ILB",
      "practice": "Wed LP · Thu LP · Fri LP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 60,
+     "status": "Out",
+     "play_pct": 0,
      "type": "injury",
-     "note": "Neck - limited all week; LB depth thin (Harrison Jr. on IR)",
-     "source": "miamidolphins.com Fri 12/4 4:51 PM report (statuses); Yahoo/Dolphins Wire final report Fri 1:39 PM PT (Fri practice); SI All Dolphins final report Fri 2:21 PM PT",
-     "pulled_at": "Fri 12/4 ~7:30 PM PT"
+     "note": "INACTIVE (official). | prior: Neck - limited all week; LB depth thin (Harrison Jr. on IR)",
+     "source": "official inactives (NBC Sports player news pub 11:43 AM PT; denversports.com 11:42 AM PT; denverbroncos.com)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "MIA",
@@ -4610,11 +4617,11 @@
      "practice": "Wed FP · Thu FP · Fri FP",
      "estimated": false,
      "status": "none",
-     "play_pct": 93,
+     "play_pct": 99,
      "type": "injury",
-     "note": "Knee - ACTIVATED from IR Sat; full all 3 practices; expected to play, first game since Week 7",
-     "source": "denverbroncos.com - Broncos activate RB RJ Harvey from IR, Sat 12/5 2:38 PM",
-     "pulled_at": "Sat 12/5 6:45 PM PT"
+     "note": "ACTIVE (both Broncos pages) in first game back from IR. | prior: Knee - ACTIVATED from IR Sat; full all 3 practices; expected to play, first game since Week 7",
+     "source": "official inactives (denverbroncos.com 'Dec 06 12:30 PM' MT = 11:30 AM PT; denversports.com 11:42 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "DEN",
@@ -4638,9 +4645,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "Foot - remains Reserve/Injured (Designated for Return); ruled out",
-     "source": "denverbroncos.com injury report article Fri 12/4 2:36 PM; SI All Dolphins final report (DEN: all full Fri)",
-     "pulled_at": "Fri 12/4 ~7:30 PM PT"
+     "note": "Ruled out Fri; not on game-day list shown (on 21-day window, not on 53). | prior: Foot - remains Reserve/Injured (Designated for Return); ruled out",
+     "source": "official inactives (denverbroncos.com 'Dec 06 12:30 PM' MT = 11:30 AM PT; denversports.com 11:42 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "DEN",
@@ -4648,12 +4655,12 @@
      "pos": "S",
      "practice": "Wed FP · Thu FP · Fri FP",
      "estimated": false,
-     "status": "none",
-     "play_pct": 97,
+     "status": "Out",
+     "play_pct": 0,
      "type": "injury",
-     "note": "Quad - no status",
-     "source": "denverbroncos.com injury report article Fri 12/4 2:36 PM; SI All Dolphins final report (DEN: all full Fri)",
-     "pulled_at": "Fri 12/4 ~7:30 PM PT"
+     "note": "INACTIVE (official). | prior: Quad - no status",
+     "source": "official inactives (denverbroncos.com 'Dec 06 12:30 PM' MT = 11:30 AM PT; denversports.com 11:42 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "DEN",
@@ -4732,9 +4739,87 @@
      "note": "AP preview (via ESPN) names him among sidelined MIA starters; not on Week 13 report - presumed IR, status not independently confirmed",
      "source": "ESPN preview gameId 401873103 (AP preview, stored Fri 12/4)",
      "pulled_at": "Sun 12/6 8:40 AM PT"
+    },
+    {
+     "team": "MIA",
+     "player": "Christian Haynes",
+     "pos": "OL",
+     "practice": "not on weekly injury report",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official).",
+     "source": "official inactives (NBC Sports player news pub 11:43 AM PT; denversports.com 11:42 AM PT; denverbroncos.com)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
+    },
+    {
+     "team": "MIA",
+     "player": "Justin Joly",
+     "pos": "TE",
+     "practice": "not on weekly injury report",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official).",
+     "source": "official inactives (NBC Sports player news pub 11:43 AM PT; denversports.com 11:42 AM PT; denverbroncos.com)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
+    },
+    {
+     "team": "DEN",
+     "player": "Sam Ehlinger",
+     "pos": "QB",
+     "practice": "not on weekly injury report",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official). No. 3 QB.",
+     "source": "official inactives (denverbroncos.com 'Dec 06 12:30 PM' MT = 11:30 AM PT; denversports.com 11:42 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
+    },
+    {
+     "team": "DEN",
+     "player": "Lil'Jordan Humphrey",
+     "pos": "WR",
+     "practice": "not on weekly injury report",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official).",
+     "source": "official inactives (denverbroncos.com 'Dec 06 12:30 PM' MT = 11:30 AM PT; denversports.com 11:42 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
+    },
+    {
+     "team": "DEN",
+     "player": "Kage Casey",
+     "pos": "OL",
+     "practice": "not on weekly injury report",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official).",
+     "source": "official inactives (denverbroncos.com 'Dec 06 12:30 PM' MT = 11:30 AM PT; denversports.com 11:42 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
+    },
+    {
+     "team": "DEN",
+     "player": "Dallen Bentley",
+     "pos": "TE",
+     "practice": "not on weekly injury report",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official).",
+     "source": "official inactives (denverbroncos.com 'Dec 06 12:30 PM' MT = 11:30 AM PT; denversports.com 11:42 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     }
    ],
-   "pulled_iso": "2026-12-06T08:40:00-08:00"
+   "pulled_iso": "2026-12-06T12:20:00-08:00"
   },
   {
    "espn_event_id": "401873104",
@@ -4742,8 +4827,14 @@
    "home": "ARI",
    "kickoff": "2026-12-06T21:05:00Z",
    "week": 13,
-   "pulled_at": "Sun 12/6 8:40 AM PT",
+   "pulled_at": "Sun 12/6 12:20 PM PT",
    "sources_checked": [
+    "SUN 12:20 PM PT: philadelphiaeagles.com 'Eagles at Cardinals Inactives' (Dec 06 02:35 PM ET)",
+    "SI All Cardinals 'Cardinals-Eagles Final Inactives' (11:39 AM PT)",
+    "PhillyVoice inactives w/ analysis (11:37 AM PT, upd 11:42)",
+    "NBC Sports Philadelphia inactives (11:41 AM PT)",
+    "NBC Sports player news 'Max Melton (foot) inactive' (11:42 AM PT)",
+    "Fox Sports / VegasInsider / RotoWire Week 13 odds (Dec 4-5 snapshots)",
     "SUN: NBC Sports/Rotoworld - Rap: DeVonta Smith (glute/elbow) is likely to play (Ian Rapoport, NFL Network) - Sun 12/6 12:59 UTC (4:59 AM PT)",
     "SUN: Eagles Wire/Yahoo - Is DeVonta Smith playing today? (still Q, no decision; Lemon/E. Moore more targets if limited) - Sun 12/6 11:05 UTC",
     "SUN: RotoWire Cardinals vs Eagles game page (Smith 'likely' per Rapoport; no inactives yet; other statuses match Friday) - fetched Sun ~8:25 AM PT",
@@ -4771,72 +4862,50 @@
    ],
    "line_before": "PHI -3.5 / O/U 39 (open, Sun 11/29, VegasInsider); DK Mon 11/30 PHI -3.5 / 38.5 (ESPN)",
    "line_now": "PHI -3.5 / O/U 37.5 consensus (VegasInsider Week 13 board, stored Sat 8 PM PT: PHI -3.5 / 37.5, ML -204/+170; Sat midday matchup page: BetMGM/Caesars/HardRock/Fanatics -4, totals 37.5-38.5). No Sunday-morning-timestamped line found.",
-   "line_moved_on_news": "No change found since Saturday midday (PHI -3.5/-4, total 37.5-38.5). Rapoport's Sun-morning 'Smith likely to play' came after the last line snapshot; no source ties a move to it.",
+   "line_moved_on_news": "No post-inactives line found (Fox/VegasInsider/RotoWire pages fetched 12:15 PM PT were Dec 4-5 snapshots); line_now kept from the morning pull. Beck's absence was priced pre-game (ruled out earlier).",
    "top3": [
     {
      "player": "Carson Beck",
      "team": "ARI",
-     "why": "Starting QB OUT (back); Kedon Slovis makes first career start."
+     "why": "INACTIVE (back). Kedon Slovis makes his first career start; Aguilar emergency QB. Biggest swing toward PHI and the Under."
     },
     {
      "player": "DeVonta Smith",
      "team": "PHI",
-     "why": "WR1 Questionable (DNP -> LP -> LP); Rapoport Sun AM: 'likely' to play - not yet official."
+     "why": "ACTIVE (was Q). PHI keeps its WR1 for QB Joe Milton (Milton, not McKee, starts per Eagles.com)."
     },
     {
      "player": "Dallas Goedert",
      "team": "PHI",
-     "why": "Starting TE OUT (shoulder); no IR move Saturday."
+     "why": "INACTIVE as expected; PHI also without CB Jonathan Jones and S Marcus Epps."
     }
    ],
    "clusters": [
-    "PHI pass catchers: TE Dallas Goedert (OUT), WR DeVonta Smith (Q - likely plays per Rapoport Sun); 4 healthy WRs (Cooper, Lemon, Moore, Covey), no WR elevation",
-    "PHI backfield: Tank Bigsby (OUT - not activated); A.J. Dillon elevated; Barkley/Shipley no status",
-    "PHI secondary: S Marcus Epps (OUT), CB Jonathan Jones (OUT); DeJean cleared",
-    "ARI edge rushers: Zaven Collins (Q), Eku Leota (Q, DNP all week)",
-    "ARI backfield/QB: QB Beck (OUT), RB Knight (OUT), RB Love (OUT, IR), RB Conner (IR); RB Jerome Ford elevated; QB Minshew (IR)",
-    "ARI LB: Cody Simon (OUT); LB Riley Wilson signed to 53 Sat"
+    "ARI pass rush/LB: OLB Eku Leota and LB Cody Simon inactive (Zaven Collins active)",
+    "ARI secondary: CB Max Melton inactive, CB Will Johnson IR",
+    "ARI OL: G Jon Gaines II inactive, LT Paris Johnson Jr. IR",
+    "PHI secondary: CB Jonathan Jones and S Marcus Epps inactive"
    ],
    "replacements": [
     {
-     "out": "ARI QB Carson Beck (OUT)",
-     "replacement": "Kedon Slovis (first career start; cut by ARI in Aug, back after time in GB)",
-     "dropoff": "Large - 5th ARI starter"
+     "out": "Carson Beck (QB, ARI)",
+     "replacement": "Kedon Slovis (1st career start); Joey Aguilar emergency",
+     "dropoff": "Large - unproven QB behind a depleted OL."
     },
     {
-     "out": "ARI RB Bam Knight (OUT) / Jeremiyah Love (OUT, IR)",
-     "replacement": "Tyler Allgeier starts; Jerome Ford elevated Sat (Evan Hull not elevated)",
-     "dropoff": "Moderate"
+     "out": "Tanner McKee (QB, PHI) as starter",
+     "replacement": "Joe Milton starts, McKee backup",
+     "dropoff": "Unclear - coaching choice, not injury (Hurts on IR)."
     },
     {
-     "out": "PHI QB Jalen Hurts (IR, blood clots)",
-     "replacement": "Joe Milton III",
-     "dropoff": "Priced in"
+     "out": "Dallas Goedert (TE, PHI)",
+     "replacement": "PHI TE depth (not named)",
+     "dropoff": "Moderate."
     },
     {
-     "out": "PHI TE Dallas Goedert (OUT)",
-     "replacement": "TE committee",
-     "dropoff": "Moderate"
-    },
-    {
-     "out": "PHI S Marcus Epps (OUT)",
-     "replacement": "Rookie Cole Wisniewski may see more snaps (NBC Phila)",
-     "dropoff": "Small-moderate"
-    },
-    {
-     "out": "PHI WR DeVonta Smith (Q)",
-     "replacement": "Makai Lemon / Elijah Moore more targets if limited (Eagles Wire Sun); Rapoport says likely plays",
-     "dropoff": "Significant if out - WR1 (200 yds at DAL); now less likely"
-    },
-    {
-     "out": "ARI LB Cody Simon (OUT)",
-     "replacement": "Not named; LB Riley Wilson signed from PS Sat (role not stated)",
-     "dropoff": "Moderate"
-    },
-    {
-     "out": "PHI RB Tank Bigsby (OUT, not activated)",
-     "replacement": "A.J. Dillon elevated; also a possible KR (BGN)",
-     "dropoff": "Small"
+     "out": "Jon Gaines II (G, ARI)",
+     "replacement": "Not named",
+     "dropoff": "Small-moderate; ARI already without LT Paris Johnson Jr."
     }
    ],
    "conflicts": [
@@ -4849,20 +4918,18 @@
     "Opening line: lookahead PHI -8.5 / 43.5 vs game-week open -3.5 / 39 - kept game-week open as line_before.",
     "Spread: Friday sources PHI -4.5; VegasInsider Saturday midday shows -3.5 consensus with 4 books at -4 - books split; listed as -3.5 to -4.",
     "VegasInsider 'open' on matchup page (PHI -8.5 / 43.5) is the lookahead line, not game-week open - line_before kept.",
-    "DeVonta Smith: Eagles Wire (Sun 11:05 UTC) says no final decision; Rapoport (Sun 12:59 UTC, newer, insider) says likely plays - insider report used; official status remains Questionable until inactives."
+    "DeVonta Smith: Eagles Wire (Sun 11:05 UTC) says no final decision; Rapoport (Sun 12:59 UTC, newer, insider) says likely plays - insider report used; official status remains Questionable until inactives.",
+    "Pre-game lines differ: Fox (bet365, Dec 4) PHI -4.5 / 38.5 vs VegasInsider table PHI -3.5 / 37.5. Kept morning consensus -3.5; neither is post-inactives.",
+    "Eagles.com spells 'John Gaines II'; SI/others 'Jon' - used Jon."
    ],
    "unknowns": [
     {
-     "what": "Official inactives: DeVonta Smith (likely plays per Rapoport), Collins, Leota, Gaines, Melton",
-     "known_by": "Sun 12/6 ~11:35 AM PT (inactives)"
+     "what": "Post-inactives line with Slovis confirmed (no live line found at 12:20 PM PT)",
+     "known_by": "Kickoff 1:05 PM PT"
     },
     {
-     "what": "Sunday-morning line (none timestamped found)",
-     "known_by": "Pre-kickoff odds check"
-    },
-    {
-     "what": "Goedert IR move (none Sat) - likely just week-to-week",
-     "known_by": "Next week"
+     "what": "ARI replacement at RG for Gaines",
+     "known_by": "Kickoff 1:05 PM PT"
     }
    ],
    "players": [
@@ -4888,9 +4955,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "Foot - OUT",
-     "source": "PhillyVoice Eagles-Cardinals injury report (Wed/Thu/Fri + status, updated Fri 12/4 5:40 PM ET); Inquirer Fri 4:11 PM ET; NBC Philadelphia Fri 4:01 PM ET",
-     "pulled_at": "Fri 12/4 ~7:30 PM PT"
+     "note": "INACTIVE (official). | prior: Foot - OUT",
+     "source": "official inactives (philadelphiaeagles.com 11:35 AM PT; SI All Cardinals 11:39 AM PT; PhillyVoice 11:37 AM PT; NBCSP 11:41 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "PHI",
@@ -4901,9 +4968,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "Shoulder - OUT; possible IR Sat (PhillyVoice)",
-     "source": "PhillyVoice Eagles-Cardinals injury report (Wed/Thu/Fri + status, updated Fri 12/4 5:40 PM ET); Inquirer Fri 4:11 PM ET; NBC Philadelphia Fri 4:01 PM ET",
-     "pulled_at": "Fri 12/4 ~7:30 PM PT"
+     "note": "INACTIVE (official). | prior: Shoulder - OUT; possible IR Sat (PhillyVoice)",
+     "source": "official inactives (philadelphiaeagles.com 11:35 AM PT; SI All Cardinals 11:39 AM PT; PhillyVoice 11:37 AM PT; NBCSP 11:41 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "PHI",
@@ -4914,9 +4981,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "Ankle - OUT, 2nd straight game missed",
-     "source": "PhillyVoice Eagles-Cardinals injury report (Wed/Thu/Fri + status, updated Fri 12/4 5:40 PM ET); Inquirer Fri 4:11 PM ET; NBC Philadelphia Fri 4:01 PM ET",
-     "pulled_at": "Fri 12/4 ~7:30 PM PT"
+     "note": "INACTIVE (official). | prior: Ankle - OUT, 2nd straight game missed",
+     "source": "official inactives (philadelphiaeagles.com 11:35 AM PT; SI All Cardinals 11:39 AM PT; PhillyVoice 11:37 AM PT; NBCSP 11:41 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "PHI",
@@ -4924,12 +4991,12 @@
      "pos": "WR",
      "practice": "Wed DNP · Thu LP · Fri LP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 85,
+     "status": "none",
+     "play_pct": 99,
      "type": "injury",
-     "note": "Glute/elbow - Questionable; Ian Rapoport (Sun AM): 'likely' to play; no WR elevation Sat also pointed that way",
-     "source": "NBC Sports/Rotoworld - Rap: DeVonta Smith (glute/elbow) is likely to play (Ian Rapoport, NFL Network) - Sun 12/6 12:59 UTC (4:59 AM PT); Eagles Wire/Yahoo Sun 12/6",
-     "pulled_at": "Sun 12/6 8:40 AM PT"
+     "note": "ACTIVE (official; all 5 sources). | prior: Glute/elbow - Questionable; Ian Rapoport (Sun AM): 'likely' to play; no WR elevation Sat also pointed that way",
+     "source": "official inactives (philadelphiaeagles.com 11:35 AM PT; SI All Cardinals 11:39 AM PT; PhillyVoice 11:37 AM PT; NBCSP 11:41 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "PHI",
@@ -4953,9 +5020,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "Abdomen - not activated from IR by Sat 4 PM ET deadline -> downgraded to OUT; could return Week 14",
-     "source": "Yahoo/Eagles Wire Sat 12/5 1:31 PM PT; Yahoo/SB Nation Sat 12/5 1:33 PM PT",
-     "pulled_at": "Sat 12/5 6:45 PM PT"
+     "note": "Not activated from IR. | prior: Abdomen - not activated from IR by Sat 4 PM ET deadline -> downgraded to OUT; could return Week 14",
+     "source": "official inactives (philadelphiaeagles.com 11:35 AM PT; SI All Cardinals 11:39 AM PT; PhillyVoice 11:37 AM PT; NBCSP 11:41 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "PHI",
@@ -5148,9 +5215,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "Back spasms - OUT (3rd straight game); Kedon Slovis confirmed starter",
-     "source": "Yahoo/Cardinals Wire final report (Wed/Thu/Fri + status) Fri 12/4 4:00 PM PT; PhillyVoice Fri table; SI Cardinals On SI Fri 2:28 PM MST",
-     "pulled_at": "Fri 12/4 ~7:30 PM PT"
+     "note": "INACTIVE (official). | prior: Back spasms - OUT (3rd straight game); Kedon Slovis confirmed starter",
+     "source": "official inactives (philadelphiaeagles.com 11:35 AM PT; SI All Cardinals 11:39 AM PT; PhillyVoice 11:37 AM PT; NBCSP 11:41 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "ARI",
@@ -5158,12 +5225,12 @@
      "pos": "OLB",
      "practice": "Wed DNP · Thu DNP · Fri LP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 45,
+     "status": "none",
+     "play_pct": 97,
      "type": "injury",
-     "note": "Hip (Cardinals Wire: groin) - first practice Fri, limited",
-     "source": "Yahoo/Cardinals Wire final report (Wed/Thu/Fri + status) Fri 12/4 4:00 PM PT; PhillyVoice Fri table; SI Cardinals On SI Fri 2:28 PM MST",
-     "pulled_at": "Fri 12/4 ~7:30 PM PT"
+     "note": "ACTIVE - SI: 'All but Collins are out for Arizona.' | prior: Hip (Cardinals Wire: groin) - first practice Fri, limited",
+     "source": "official inactives (philadelphiaeagles.com 11:35 AM PT; SI All Cardinals 11:39 AM PT; PhillyVoice 11:37 AM PT; NBCSP 11:41 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "ARI",
@@ -5187,9 +5254,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "Back - OUT; Allgeier starts, Hull/Ford need elevation",
-     "source": "Yahoo/Cardinals Wire final report (Wed/Thu/Fri + status) Fri 12/4 4:00 PM PT; PhillyVoice Fri table; SI Cardinals On SI Fri 2:28 PM MST",
-     "pulled_at": "Fri 12/4 ~7:30 PM PT"
+     "note": "INACTIVE (official). | prior: Back - OUT; Allgeier starts, Hull/Ford need elevation",
+     "source": "official inactives (philadelphiaeagles.com 11:35 AM PT; SI All Cardinals 11:39 AM PT; PhillyVoice 11:37 AM PT; NBCSP 11:41 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "ARI",
@@ -5197,12 +5264,12 @@
      "pos": "OLB",
      "practice": "Wed DNP · Thu DNP · Fri DNP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 20,
+     "status": "Out",
+     "play_pct": 0,
      "type": "injury",
-     "note": "Ribs - DNP all week yet only Questionable",
-     "source": "Yahoo/Cardinals Wire final report (Wed/Thu/Fri + status) Fri 12/4 4:00 PM PT; PhillyVoice Fri table; SI Cardinals On SI Fri 2:28 PM MST",
-     "pulled_at": "Fri 12/4 ~7:30 PM PT"
+     "note": "INACTIVE (official). | prior: Ribs - DNP all week yet only Questionable",
+     "source": "official inactives (philadelphiaeagles.com 11:35 AM PT; SI All Cardinals 11:39 AM PT; PhillyVoice 11:37 AM PT; NBCSP 11:41 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "ARI",
@@ -5226,9 +5293,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "Shoulder - OUT",
-     "source": "Yahoo/Cardinals Wire final report (Wed/Thu/Fri + status) Fri 12/4 4:00 PM PT; PhillyVoice Fri table; SI Cardinals On SI Fri 2:28 PM MST",
-     "pulled_at": "Fri 12/4 ~7:30 PM PT"
+     "note": "INACTIVE (official). | prior: Shoulder - OUT",
+     "source": "official inactives (philadelphiaeagles.com 11:35 AM PT; SI All Cardinals 11:39 AM PT; PhillyVoice 11:37 AM PT; NBCSP 11:41 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "ARI",
@@ -5249,12 +5316,12 @@
      "pos": "G",
      "practice": "Wed LP · Thu LP · Fri LP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 60,
+     "status": "Out",
+     "play_pct": 0,
      "type": "injury",
-     "note": "Ankle - starting RG, limited all week",
-     "source": "Yahoo/Cardinals Wire final report (Wed/Thu/Fri + status) Fri 12/4 4:00 PM PT; PhillyVoice Fri table; SI Cardinals On SI Fri 2:28 PM MST",
-     "pulled_at": "Fri 12/4 ~7:30 PM PT"
+     "note": "INACTIVE (official). | prior: Ankle - starting RG, limited all week",
+     "source": "official inactives (philadelphiaeagles.com 11:35 AM PT; SI All Cardinals 11:39 AM PT; PhillyVoice 11:37 AM PT; NBCSP 11:41 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "ARI",
@@ -5366,12 +5433,12 @@
      "pos": "CB",
      "practice": "Wed not listed · Thu LP · Fri LP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 60,
+     "status": "Out",
+     "play_pct": 0,
      "type": "injury",
-     "note": "Foot - limited Thu+Fri",
-     "source": "Yahoo/Cardinals Wire final report (Wed/Thu/Fri + status) Fri 12/4 4:00 PM PT; PhillyVoice Fri table; SI Cardinals On SI Fri 2:28 PM MST",
-     "pulled_at": "Fri 12/4 ~7:30 PM PT"
+     "note": "INACTIVE (official). | prior: Foot - limited Thu+Fri",
+     "source": "official inactives (philadelphiaeagles.com 11:35 AM PT; SI All Cardinals 11:39 AM PT; PhillyVoice 11:37 AM PT; NBCSP 11:41 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "PHI",
@@ -5437,9 +5504,87 @@
      "note": "Signed from PS to 53 Sat; OL Kingsley Eguakun released",
      "source": "SI Cardinals On SI - 4 moves, Sat 12/5 2:13 PM MST; NFLTradeRumors 12/5",
      "pulled_at": "Sat 12/5 6:45 PM PT"
+    },
+    {
+     "team": "PHI",
+     "player": "Cole Payton",
+     "pos": "QB",
+     "practice": "not on weekly injury report",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official). Emergency 3rd QB.",
+     "source": "official inactives (philadelphiaeagles.com 11:35 AM PT; SI All Cardinals 11:39 AM PT; PhillyVoice 11:37 AM PT; NBCSP 11:41 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
+    },
+    {
+     "team": "PHI",
+     "player": "A.J. Epenesa",
+     "pos": "OLB",
+     "practice": "not on weekly injury report",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official).",
+     "source": "official inactives (philadelphiaeagles.com 11:35 AM PT; SI All Cardinals 11:39 AM PT; PhillyVoice 11:37 AM PT; NBCSP 11:41 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
+    },
+    {
+     "team": "PHI",
+     "player": "Ajani Cornelius",
+     "pos": "OT",
+     "practice": "not on weekly injury report",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official).",
+     "source": "official inactives (philadelphiaeagles.com 11:35 AM PT; SI All Cardinals 11:39 AM PT; PhillyVoice 11:37 AM PT; NBCSP 11:41 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
+    },
+    {
+     "team": "PHI",
+     "player": "Joe Milton",
+     "pos": "QB",
+     "practice": "not on weekly injury report",
+     "estimated": false,
+     "status": "none",
+     "play_pct": 100,
+     "type": "rest",
+     "note": "Starts at QB per Eagles.com/PhillyVoice; Tanner McKee is the backup.",
+     "source": "official inactives (philadelphiaeagles.com 11:35 AM PT; SI All Cardinals 11:39 AM PT; PhillyVoice 11:37 AM PT; NBCSP 11:41 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
+    },
+    {
+     "team": "ARI",
+     "player": "Joey Aguilar",
+     "pos": "QB",
+     "practice": "not on weekly injury report",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official). Emergency 3rd QB.",
+     "source": "official inactives (philadelphiaeagles.com 11:35 AM PT; SI All Cardinals 11:39 AM PT; PhillyVoice 11:37 AM PT; NBCSP 11:41 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
+    },
+    {
+     "team": "ARI",
+     "player": "Kedon Slovis",
+     "pos": "QB",
+     "practice": "not on weekly injury report",
+     "estimated": false,
+     "status": "none",
+     "play_pct": 100,
+     "type": "rest",
+     "note": "Makes first career start with Beck out (Eagles.com, SI).",
+     "source": "official inactives (philadelphiaeagles.com 11:35 AM PT; SI All Cardinals 11:39 AM PT; PhillyVoice 11:37 AM PT; NBCSP 11:41 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     }
    ],
-   "pulled_iso": "2026-12-06T08:40:00-08:00"
+   "pulled_iso": "2026-12-06T12:20:00-08:00"
   },
   {
    "espn_event_id": "401873105",
@@ -5447,8 +5592,13 @@
    "home": "NE",
    "kickoff": "2026-12-06T21:25:00Z",
    "week": 13,
-   "pulled_at": "Sun 12/6 8:16 AM PT",
+   "pulled_at": "Sun 12/6 12:20 PM PT",
    "sources_checked": [
+    "SUN 12:20 PM PT: NBC Sports player news 'Keon Coleman inactive for Week 13 vs. Patriots' (11:58 AM PT)",
+    "Heavy 'Bills Make Shocking Keon Coleman Decision' (11:57 AM PT)",
+    "NBC Sports Boston live blog (11:36 AM PT; no inactive lists)",
+    "CBS Sports Week 13 inactives live tracker (stored 5:55 AM PT; no BUF-NE)",
+    "nfl.com Week 13 inactives (stored 9:36 AM PT; BUF-NE empty)",
     "SUN: nfl.com 'NFL Week 13 injuries to monitor for Sunday's games' (read ~8:15 AM PT) - Rapoport: Will Campbell expected to play vs BUF",
     "SUN: rotowire.com 'Will Campbell Injury: Expected to play vs. Buffalo' (pub Sun 12/6, citing Rapoport) - Caleb Lomu is LT depth",
     "SUN: sports.yahoo.com (Patriots Wire) 'Patriots reportedly expected to get top offensive weapon back vs Bills' - pub Sat 12/5 10:33 AM PT (Doubs expected to play)",
@@ -5476,6 +5626,8 @@
     "vegasinsider.com Week 13 odds page - 'Last Updated Dec 4 2026 1:39 AM' - read ~7:00 PM PT"
    ],
    "sources_unreachable": [
+    "Buffalo Rumblings Week 13 inactives (robots blocked)",
+    "Bills/Patriots official inactive lists - not found on any reachable page by 12:20 PM PT",
     "SUN: buffalonews.com 'Bills elevate Kani Walker...; Benford's status in doubt' - redirect to tollbit, permission timed out (likely the Oct Week 4 article per heavy.com mirror dated 10/3)",
     "SUN: buffalorumblings.com / twobillsdrive.com - robots disallowed; wgrz.com 'Benford eyes return against Patriots' - fetch failed (client error)",
     "SUN: bleachernation.com BUF@NE odds (12/6) - fetch failed",
@@ -5488,7 +5640,7 @@
    ],
    "line_before": "BUF -10 to -10.5 / O/U 45-48.5 (opening, Sun 11/29-Mon 11/30; ESPN/DraftKings shows total opened 48.5, VegasInsider open BUF -10.5 / 45; some books reached BUF -13.5 per Yahoo 11/30)",
    "line_now": "BUF -8.5 / O/U 44.5, ML BUF about -450 to -467 / NE +351 to +361 (Fox Sports Sun 12/6 4:20 AM PT: -8.5 / 44.5 / -467/+361; ESPN/DraftKings stored Sun 1:09 AM PT: -8.5 (-109) / 44.5 (u-117) / -451/+351; Kalshi Sun 6:05 AM PT: BUF 80c, BUF by 9.5+ 48c, O44.5 50c).",
-   "line_moved_on_news": "Spread/total unchanged at BUF -8.5 / 44.5 since Friday; NE moneyline shortened slightly (about +379-397 Sat -> +351-361 Sun), consistent with Doubs' activation and Rapoport's Campbell-expected-to-play report, but no source ties the move to news.",
+   "line_moved_on_news": "No post-inactives line found (Fox/VegasInsider/RotoWire pages fetched 12:15 PM PT were Dec 4-5 snapshots); line_now kept from the morning pull.",
    "top3": [
     {
      "player": "Drake Maye",
@@ -5503,7 +5655,7 @@
     {
      "player": "Will Campbell + Romeo Doubs",
      "team": "NE",
-     "why": "Rapoport (Sun): LT Campbell expected to play despite Q (ankle) - protection for DeVito intact. WR Doubs activated from IR Sat and reported expected to play (Patriots Wire/ESPN), giving NE back an outside target with A.J. Brown on IR."
+     "why": "Rapoport (Sun): LT Campbell expected to play despite Q (ankle) - protection for DeVito intact. WR Doubs activated from IR Sat and reported expected to play (Patriots Wire/ESPN), giving NE back an outside target with A.J. Brown on IR. Final game-day status NOT confirmed this run (NE inactive list not found by 12:20 PM PT)."
     }
    ],
    "clusters": [
@@ -5555,20 +5707,12 @@
    ],
    "unknowns": [
     {
-     "what": "Official inactives (Benford, Sanders, Elliss, Woods, Vera-Tucker, Wilson, Doubs, Campbell) - not posted as of 8:16 AM PT",
-     "known_by": "Official inactives - Sun 12/6 ~11:55 AM PT"
+     "what": "Full official inactive lists for BUF and NE (only Keon Coleman confirmed). Benford, Sanders, Campbell, Elliss, Doubs, Vera-Tucker, Wilson, Woods still unresolved here",
+     "known_by": "Already posted ~11:55 AM PT; check team X accounts / ESPN game page before 1:25 PM PT kickoff"
     },
     {
-     "what": "BUF practice-squad elevations for Week 13 - none found in any reachable source",
-     "known_by": "Sun ~11:55 AM PT (inactives list)"
-    },
-    {
-     "what": "Benford and Sanders - Brady game-time decisions; no Sat-night/Sun-morning insider report found",
-     "known_by": "Sun 12/6 ~11:55 AM PT (inactives)"
-    },
-    {
-     "what": "Elliss (foot) - Whitley elevation hints at risk; no Sunday insider report found",
-     "known_by": "Sun 12/6 ~11:55 AM PT (inactives)"
+     "what": "Post-inactives line",
+     "known_by": "Kickoff 1:25 PM PT"
     },
     {
      "what": "Walter Rouse (concussion) clearance",
@@ -5939,9 +6083,22 @@
      "note": "Veteran rest day Fri, no designation - expected to play.",
      "source": "Bills Wire/Yahoo (Fri 1:00 PM PT)",
      "pulled_at": "Fri 12/4 7:05 PM PT"
+    },
+    {
+     "team": "BUF",
+     "player": "Keon Coleman",
+     "pos": "WR",
+     "practice": "not on weekly injury report",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "discipline",
+     "note": "INACTIVE - coaching decision (discipline: missed meetings/lateness per Wolfson); expected back next week. Bills posted 5 inactives on X but names not readable.",
+     "source": "NBC Sports player news + PFT 'Keon Coleman inactive' (11:58 AM PT), Heavy (11:57 AM PT), citing CBS's Tracy Wolfson",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     }
    ],
-   "pulled_iso": "2026-12-06T08:16:00-08:00"
+   "pulled_iso": "2026-12-06T12:20:00-08:00"
   },
   {
    "espn_event_id": "401873106",
@@ -5949,8 +6106,10 @@
    "home": "MIN",
    "kickoff": "2026-12-06T21:25:00Z",
    "week": 13,
-   "pulled_at": "Sun 12/6 8:16 AM PT",
+   "pulled_at": "Sun 12/6 12:20 PM PT",
    "sources_checked": [
+    "SUN 12:20 PM PT: panthers.com 'Week 13 Inactives at Minnesota: All the running backs up today' (11:58 AM PT; both teams' lists)",
+    "ESPN fantasy Week 13 inactives (pre-game version only)",
     "SUN: x.com/RapSheet (Rapoport, Sun 12/6 AM): Addison 'has a realistic chance to play today... considered to be a game-time decision'",
     "SUN: nbcsports.com Rotoworld 'Addison (thumb) remains a GTD for Week 13 vs. CAR' - pub Sun 12/6 4:46 AM PT",
     "SUN: nfl.com 'NFL Week 13 injuries to monitor for Sunday's games' - Addison GTD (Rapoport); no CAR items",
@@ -5976,6 +6135,9 @@
     "vegasinsider.com Week 13 odds page - 'Last Updated Dec 4 2026 1:39 AM'"
    ],
    "sources_unreachable": [
+    "startribune.com live blog (robots blocked)",
+    "legionreport.com Vikings inactives (robots blocked)",
+    "cbssports.com 'Vikings announce inactives for Week 13' (returned a 2014 article)",
     "SUN: espn.com CAR@MIN game page - permission timed out",
     "SUN: actionnetwork.com CAR@MIN preview - fetch failed",
     "SUN: startribune.com Vikings injury report (Addison update) - robots disallowed (not attempted)",
@@ -5986,22 +6148,22 @@
    ],
    "line_before": "MIN -5.5 / O/U 42.5-43 (open, Sun 11/29-Mon 11/30; Borgata open per VegasInsider, ESPN/DraftKings 11/30)",
    "line_now": "MIN -7 / O/U 44.5, ML MIN -328 / CAR +264 (Fox Sports Sun 12/6 6:39 AM PT). Kalshi Sun 8:01 AM PT: MIN ~74%, MIN by 6.5+ 53c, Over 44.5 51c.",
-   "line_moved_on_news": "No move since Friday: still MIN -7 / 44.5 with ML essentially unchanged (-331/+265 Sat -> -328/+264 Sun); Addison's GTD report has not moved the number.",
+   "line_moved_on_news": "No post-inactives line found (Fox/VegasInsider/RotoWire pages fetched 12:15 PM PT were Dec 4-5 snapshots); line_now kept from the morning pull.",
    "top3": [
     {
      "player": "Blake Cashman / Isaiah Rodgers",
      "team": "MIN",
-     "why": "Both officially OUT (DNP all week). MIN plays without its starting LB and a starting CB - the main injury counterweight to MIN -7."
+     "why": "Both INACTIVE as expected - MIN defense without its LB and a starting CB."
     },
     {
      "player": "Monroe Freeling + Rasheed Walker",
      "team": "CAR",
-     "why": "Both starting tackles Questionable. Freeling (knee) upgraded DNP/DNP -> LP Fri; Walker (groin) LP Thu and Fri. Bryce Young's protection depends on both suiting up. Canales reportedly 'feels good' about both playing (aggregator, Sun)."
+     "why": "Both starting tackles NOT inactive -> play (inferred). Removes CAR's worst-case pass-pro scenario."
     },
     {
-     "player": "Christian Darrisaw / Jordan Addison / Myles Price",
+     "player": "Jordan Addison / Christian Darrisaw / Myles Price",
      "team": "MIN",
-     "why": "All Questionable. Rapoport (Sun AM): Addison a game-time decision with a 'realistic chance' to play ~4 weeks after thumb surgery. Darrisaw's Fri DNP was rest (Ryan Van Demark starts if he sits). Price could sit (Tai Felton on returns). No WR elevated Sat."
+     "why": "Addison and Darrisaw active (not on list); WR Price INACTIVE. MIN offense near full strength."
     }
    ],
    "clusters": [
@@ -6047,20 +6209,21 @@
     "Rasheed Walker position: Thursday file had 'T'; panthers.com calls him LT (starter). Updated.",
     "Opening line: VegasInsider matchup page shows open MIN -3.5 / 42.5 / ML -198 (likely a look-ahead line) vs -5.5 / 43 (-235) on its Week 13 page and TheSpread. line_before kept at -5.5.",
     "Nick Hampton (OLB, CAR) standard elevation: Yahoo/CatScratchReader (Fri 12/4) lists it 'this week', but nfltraderumors Sat 12/5 shows no CAR moves and panthers.com showed none - unconfirmed for Week 13.",
-    "Spread: Fox Sports/sportsbooks MIN -7; Kalshi/Covers prediction-market coin-flip line MIN -6.5. Sportsbook number (-7) used."
+    "Spread: Fox Sports/sportsbooks MIN -7; Kalshi/Covers prediction-market coin-flip line MIN -6.5. Sportsbook number (-7) used.",
+    "Earlier 'Nick Hampton elevated' lead (Fri) - panthers.com says no PS elevations; team site wins."
    ],
    "unknowns": [
     {
-     "what": "Official inactives - not posted as of 8:16 AM PT. Game-day calls on Addison (GTD per Rapoport), Darrisaw, Price (MIN); Freeling, Walker, Okereke, Franks (CAR)",
-     "known_by": "Official inactives - Sun 12/6 ~11:55 AM PT"
+     "what": "Starting QBs not stated on any page (Cousins/Young implied by inactive QBs)",
+     "known_by": "Kickoff 1:25 PM PT"
     },
     {
-     "what": "Panthers practice-squad elevations (Nick Hampton listed 'this week' by one Fri source; unconfirmed)",
-     "known_by": "Sun ~11:55 AM PT (inactives)"
+     "what": "Vikings-published inactive list (MIN list taken from panthers.com only)",
+     "known_by": "Already posted ~11:55 AM PT"
     },
     {
-     "what": "Why MIN elevated G Henry Byrd - possible OL insurance for Darrisaw",
-     "known_by": "Sun ~11:55 AM PT (inactives)"
+     "what": "Post-inactives line",
+     "known_by": "Kickoff 1:25 PM PT"
     }
    ],
    "players": [
@@ -6073,9 +6236,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "Back. Ruled OUT.",
-     "source": "vikings.com official final report (pub Fri 12/4 1:10 PM) read ~6:50 PM PT; Yahoo 12/4",
-     "pulled_at": "Fri 12/4 7:05 PM PT"
+     "note": "INACTIVE (official, per panthers.com list). | prior: Back. Ruled OUT.",
+     "source": "official inactives as listed on panthers.com 'Week 13 Inactives at Minnesota' (Darin Gantt, 2:58 PM ET = 11:58 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "MIN",
@@ -6086,9 +6249,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "Thigh. Ruled OUT.",
-     "source": "vikings.com official final report (pub Fri 12/4 1:10 PM) read ~6:50 PM PT; Yahoo 12/4",
-     "pulled_at": "Fri 12/4 7:05 PM PT"
+     "note": "INACTIVE (official, per panthers.com list). | prior: Thigh. Ruled OUT.",
+     "source": "official inactives as listed on panthers.com 'Week 13 Inactives at Minnesota' (Darin Gantt, 2:58 PM ET = 11:58 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "MIN",
@@ -6096,12 +6259,12 @@
      "pos": "WR",
      "practice": "Wed LP · Thu LP · Fri LP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 65,
+     "status": "none",
+     "play_pct": 95,
      "type": "injury",
-     "note": "Thumb (surgery before Week 11). Missed last 3 games; LP all week. Rapoport (Sun 12/6): game-time decision with a 'realistic chance to play'. Said Fri 'not a definite yes'. MIN elevated no WR Sat (only G Henry Byrd), read as positive by Ragatz (BMTN). play_pct trimmed: GTD label from insider on game day.",
-     "source": "Rapoport on X (Sun 12/6 AM), via nbcsports Rotoworld (Sun 4:46 AM PT), nfl.com Sunday injuries, si.com (Sun 4:05 AM PT); heavy.com (Sat 12/5); vikings.com official final report",
-     "pulled_at": "Sun 12/6 8:16 AM PT"
+     "note": "Not on MIN's 6-man inactive list -> active (inferred). | prior: Thumb (surgery before Week 11). Missed last 3 games; LP all week. Rapoport (Sun 12/6): game-time decision with a 'realistic chance to play'. Said Fri 'not a definite yes'. MIN elevated no WR Sat (only G Henry Byrd), read as positive by Ragatz (BMTN). play_pct trimmed: GTD label from insider on game day.",
+     "source": "official inactives as listed on panthers.com 'Week 13 Inactives at Minnesota' (Darin Gantt, 2:58 PM ET = 11:58 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "MIN",
@@ -6109,12 +6272,12 @@
      "pos": "T",
      "practice": "Wed LP · Thu LP · Fri DNP (rest)",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 75,
+     "status": "none",
+     "play_pct": 95,
      "type": "injury",
-     "note": "Shoulder. Fri DNP was a planned 'veteran rest day' per O'Connell, not a setback. Missed the Falcons game. Starting LT. If out, Ryan Van Demark would start again (purpleptsd Sun).",
-     "source": "vikings.com official final report (pub Fri 12/4 1:10 PM) read ~6:50 PM PT; Yahoo 'Vikings Final Injury Report' (Fri 12:01 PM PT); purpleptsd.com (Sun 4:10 AM PT)",
-     "pulled_at": "Sun 12/6 8:16 AM PT"
+     "note": "Not on MIN's 6-man inactive list -> active (inferred). | prior: Shoulder. Fri DNP was a planned 'veteran rest day' per O'Connell, not a setback. Missed the Falcons game. Starting LT. If out, Ryan Van Demark would start again (purpleptsd Sun).",
+     "source": "official inactives as listed on panthers.com 'Week 13 Inactives at Minnesota' (Darin Gantt, 2:58 PM ET = 11:58 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "MIN",
@@ -6174,12 +6337,12 @@
      "pos": "WR",
      "practice": "Wed LP · Thu DNP · Fri LP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 60,
+     "status": "Out",
+     "play_pct": 0,
      "type": "injury",
-     "note": "Groin. LP/DNP/LP, Questionable. WR/return specialist. No WR elevated Sat, read as a positive sign (Ragatz). Could sit; Tai Felton would handle returns (purpleptsd Sun).",
-     "source": "heavy.com 'Vikings Indicate Good News for Jordan Addison, Myles Price in Latest Move' (updated Sat 12/5 7:42 PM ET); Friday status per vikings.com official final report; purpleptsd.com (Sun 4:10 AM PT)",
-     "pulled_at": "Sun 12/6 8:16 AM PT"
+     "note": "INACTIVE (official, per panthers.com list). | prior: Groin. LP/DNP/LP, Questionable. WR/return specialist. No WR elevated Sat, read as a positive sign (Ragatz). Could sit; Tai Felton would handle returns (purpleptsd Sun).",
+     "source": "official inactives as listed on panthers.com 'Week 13 Inactives at Minnesota' (Darin Gantt, 2:58 PM ET = 11:58 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "CAR",
@@ -6200,12 +6363,12 @@
      "pos": "T",
      "practice": "Wed DNP (est.) · Thu DNP · Fri LP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 55,
+     "status": "none",
+     "play_pct": 95,
      "type": "injury",
-     "note": "Knee. Rookie starting RT. First practice of the week Fri (limited). play_pct basis: DNP -> DNP -> LP. Coach Dave Canales said he 'feels good' about Walker and Freeling playing (via purpleptsd, Sun 4:10 AM PT, aggregator; quote likely Fri).",
-     "source": "panthers.com Friday injury report article (pub Fri 12/4 12:21 PM) read ~7:00 PM PT; vikings.com official final report (pub Fri 12/4 1:10 PM) read ~6:50 PM PT; purpleptsd.com (Sun 4:10 AM PT)",
-     "pulled_at": "Sun 12/6 8:16 AM PT"
+     "note": "Not on CAR's 5-man inactive list -> active (inferred). | prior: Knee. Rookie starting RT. First practice of the week Fri (limited). play_pct basis: DNP -> DNP -> LP. Coach Dave Canales said he 'feels good' about Walker and Freeling playing (via purpleptsd, Sun 4:10 AM PT, aggregator; quote likely Fri).",
+     "source": "official inactives as listed on panthers.com 'Week 13 Inactives at Minnesota' (Darin Gantt, 2:58 PM ET = 11:58 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "CAR",
@@ -6239,12 +6402,12 @@
      "pos": "LB",
      "practice": "Wed FP (est.) · Thu LP · Fri FP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 75,
+     "status": "none",
+     "play_pct": 95,
      "type": "injury",
-     "note": "Foot. Missed last 4 games; full Fri. play_pct basis: FP Fri after 4 missed games.",
-     "source": "panthers.com Friday injury report article (pub Fri 12/4 12:21 PM) read ~7:00 PM PT; vikings.com official final report (pub Fri 12/4 1:10 PM) read ~6:50 PM PT",
-     "pulled_at": "Fri 12/4 7:05 PM PT"
+     "note": "Not on CAR's 5-man inactive list -> active (inferred). | prior: Foot. Missed last 4 games; full Fri. play_pct basis: FP Fri after 4 missed games.",
+     "source": "official inactives as listed on panthers.com 'Week 13 Inactives at Minnesota' (Darin Gantt, 2:58 PM ET = 11:58 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "CAR",
@@ -6279,11 +6442,11 @@
      "practice": "Wed FP (est.) · Thu FP · Fri FP",
      "estimated": false,
      "status": "none",
-     "play_pct": 97,
+     "play_pct": 99,
      "type": "injury",
-     "note": "Groin. Activated from IR 12/2. No designation.",
-     "source": "vikings.com official final report (pub Fri 12/4 1:10 PM) read ~6:50 PM PT",
-     "pulled_at": "Fri 12/4 7:05 PM PT"
+     "note": "ACTIVE - panthers.com: all four RBs up; no PS elevations. | prior: Groin. Activated from IR 12/2. No designation.",
+     "source": "official inactives as listed on panthers.com 'Week 13 Inactives at Minnesota' (Darin Gantt, 2:58 PM ET = 11:58 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "CAR",
@@ -6317,12 +6480,12 @@
      "pos": "TE",
      "practice": "Wed FP (est.) · Thu FP · Fri FP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 90,
+     "status": "none",
+     "play_pct": 95,
      "type": "injury",
-     "note": "Wrist. panthers.com lists him Questionable despite full practice all week (vikings.com table shows no designation - see conflicts).",
-     "source": "panthers.com Friday injury report article (pub Fri 12/4 12:21 PM) read ~7:00 PM PT; vikings.com official final report (pub Fri 12/4 1:10 PM) read ~6:50 PM PT",
-     "pulled_at": "Fri 12/4 7:05 PM PT"
+     "note": "Not on CAR's 5-man inactive list -> active (inferred). | prior: Wrist. panthers.com lists him Questionable despite full practice all week (vikings.com table shows no designation - see conflicts).",
+     "source": "official inactives as listed on panthers.com 'Week 13 Inactives at Minnesota' (Darin Gantt, 2:58 PM ET = 11:58 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "CAR",
@@ -6343,12 +6506,12 @@
      "pos": "T",
      "practice": "Wed not listed · Thu LP · Fri LP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 70,
+     "status": "none",
+     "play_pct": 95,
      "type": "injury",
-     "note": "Groin. Starting LT. Added Thu; limited Thu and Fri. Coach Dave Canales said he 'feels good' about Walker and Freeling playing (via purpleptsd, Sun 4:10 AM PT, aggregator; quote likely Fri).",
-     "source": "panthers.com Friday injury report article (pub Fri 12/4 12:21 PM) read ~7:00 PM PT; vikings.com official final report (pub Fri 12/4 1:10 PM) read ~6:50 PM PT; purpleptsd.com (Sun 4:10 AM PT)",
-     "pulled_at": "Sun 12/6 8:16 AM PT"
+     "note": "Not on CAR's 5-man inactive list -> active (inferred). | prior: Groin. Starting LT. Added Thu; limited Thu and Fri. Coach Dave Canales said he 'feels good' about Walker and Freeling playing (via purpleptsd, Sun 4:10 AM PT, aggregator; quote likely Fri).",
+     "source": "official inactives as listed on panthers.com 'Week 13 Inactives at Minnesota' (Darin Gantt, 2:58 PM ET = 11:58 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     },
     {
      "team": "MIN",
@@ -6362,9 +6525,113 @@
      "note": "Not injury related (rest). No designation.",
      "source": "vikings.com official final report (pub Fri 12/4 1:10 PM) read ~6:50 PM PT",
      "pulled_at": "Fri 12/4 7:05 PM PT"
+    },
+    {
+     "team": "CAR",
+     "player": "Ja'Tavion Sanders",
+     "pos": "TE",
+     "practice": "not on weekly injury report",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official).",
+     "source": "official inactives as listed on panthers.com 'Week 13 Inactives at Minnesota' (Darin Gantt, 2:58 PM ET = 11:58 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
+    },
+    {
+     "team": "CAR",
+     "player": "Haynes King",
+     "pos": "QB",
+     "practice": "not on weekly injury report",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official). Emergency 3rd QB.",
+     "source": "official inactives as listed on panthers.com 'Week 13 Inactives at Minnesota' (Darin Gantt, 2:58 PM ET = 11:58 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
+    },
+    {
+     "team": "CAR",
+     "player": "Sam Hecht",
+     "pos": "C",
+     "practice": "not on weekly injury report",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official).",
+     "source": "official inactives as listed on panthers.com 'Week 13 Inactives at Minnesota' (Darin Gantt, 2:58 PM ET = 11:58 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
+    },
+    {
+     "team": "CAR",
+     "player": "TeRah Edwards",
+     "pos": "DT",
+     "practice": "not on weekly injury report",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official).",
+     "source": "official inactives as listed on panthers.com 'Week 13 Inactives at Minnesota' (Darin Gantt, 2:58 PM ET = 11:58 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
+    },
+    {
+     "team": "CAR",
+     "player": "Aaron Hall",
+     "pos": "DT",
+     "practice": "not on weekly injury report",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official).",
+     "source": "official inactives as listed on panthers.com 'Week 13 Inactives at Minnesota' (Darin Gantt, 2:58 PM ET = 11:58 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
+    },
+    {
+     "team": "MIN",
+     "player": "Carson Wentz",
+     "pos": "QB",
+     "practice": "not on weekly injury report",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official, per panthers.com list). Emergency 3rd QB.",
+     "source": "official inactives as listed on panthers.com 'Week 13 Inactives at Minnesota' (Darin Gantt, 2:58 PM ET = 11:58 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
+    },
+    {
+     "team": "MIN",
+     "player": "Max Brosmer",
+     "pos": "QB",
+     "practice": "not on weekly injury report",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official, per panthers.com list).",
+     "source": "official inactives as listed on panthers.com 'Week 13 Inactives at Minnesota' (Darin Gantt, 2:58 PM ET = 11:58 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
+    },
+    {
+     "team": "MIN",
+     "player": "Henry Byrd",
+     "pos": "OL",
+     "practice": "not on weekly injury report",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official, per panthers.com list).",
+     "source": "official inactives as listed on panthers.com 'Week 13 Inactives at Minnesota' (Darin Gantt, 2:58 PM ET = 11:58 AM PT)",
+     "pulled_at": "Sun 12/6 12:20 PM PT"
     }
    ],
-   "pulled_iso": "2026-12-06T08:16:00-08:00"
+   "pulled_iso": "2026-12-06T12:20:00-08:00"
   },
   {
    "espn_event_id": "401873107",
