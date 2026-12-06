@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T21:46:09Z",
- "updated_pt": "Sun 12/6 1:46 PM PT",
+ "updated": "2026-12-06T22:45:09Z",
+ "updated_pt": "Sun 12/6 2:45 PM PT",
  "note": "Weather layer for the ZAYS MOTION PLAYS Sports tab. Built by weather/build_weather.py (GitHub Action). Fresh NWS + Open-Meteo pulls; never cached weather.",
  "columns": "Kickoff (PT) | Stadium | Roof | Wind (sustained / gust / direction) | Temp / Feels | Precip | Tags | Confidence | Total (open → now) | Source | Updated",
  "errors": [],
@@ -127,55 +127,55 @@
     "source": "Open-Meteo",
     "issued": null,
     "wind_avg": 15,
-    "wind_peak": 17,
-    "gust": 38,
+    "wind_peak": 21,
+    "gust": 40,
     "dir": "S",
     "dir_at_kick": "S",
     "temp": 58,
-    "feels": 52,
-    "precip_chance": 93,
-    "precip_in": 0.17,
+    "feels": 51,
+    "precip_chance": 94,
+    "precip_in": 0.07,
     "snow_in": 0,
     "precip_type": "rain",
     "heavy_text": false,
     "hours": [
      {
       "t": "2026-12-07T01:00:00Z",
-      "wind": 14,
-      "gust": 33,
+      "wind": 11,
+      "gust": 30,
       "dir": "S",
-      "temp": 57,
+      "temp": 56,
       "feels": 52,
-      "pop": 93,
+      "pop": 94,
       "wx": "Rain"
      },
      {
       "t": "2026-12-07T02:00:00Z",
-      "wind": 12,
-      "gust": 30,
+      "wind": 13,
+      "gust": 31,
       "dir": "S",
-      "temp": 58,
-      "feels": 54,
-      "pop": 81,
+      "temp": 57,
+      "feels": 53,
+      "pop": 82,
       "wx": "Rain"
      },
      {
       "t": "2026-12-07T03:00:00Z",
-      "wind": 15,
-      "gust": 38,
+      "wind": 21,
+      "gust": 40,
       "dir": "S",
-      "temp": 59,
-      "feels": 54,
-      "pop": 39,
+      "temp": 58,
+      "feels": 51,
+      "pop": 42,
       "wx": ""
      },
      {
       "t": "2026-12-07T04:00:00Z",
-      "wind": 17,
-      "gust": 32,
+      "wind": 16,
+      "gust": 30,
       "dir": "S",
-      "temp": 60,
-      "feels": 54,
+      "temp": 59,
+      "feels": 53,
       "pop": 29,
       "wx": ""
      }
@@ -183,10 +183,10 @@
    },
    "observation": {
     "station": "KAGC",
-    "time": "2026-12-06T21:20:00+00:00",
-    "text": "Light Rain and Fog/Mist",
-    "wind": 14,
-    "gust": 20,
+    "time": "2026-12-06T21:53:00+00:00",
+    "text": "Light Rain",
+    "wind": 16,
+    "gust": 24,
     "dir": "SE",
     "temp": 54
    },
@@ -200,17 +200,17 @@
     "NWS",
     "Open-Meteo"
    ],
-   "pulled_at": "Sun 12/6 1:46 PM PT",
-   "pulled_at_iso": "2026-12-06T21:46:09Z",
+   "pulled_at": "Sun 12/6 2:45 PM PT",
+   "pulled_at_iso": "2026-12-06T22:45:09Z",
    "error": null,
    "weather_game": true,
-   "edge_rerun_needed": true,
+   "edge_rerun_needed": false,
    "odds_display": {
     "now": "O/U 36.5",
     "before": "O/U 37.5",
     "changed": true
    },
-   "card": "Sun 12/6 5:20 PM PT | Acrisure Stadium | OPEN-AIR | 16 mph (peak 16) / gust 31 / S | 58°F / 58°F | 94% rain 0.14\" | WINDY GUSTY PRICED IN | FINAL | 41.5 → 36.5 | NWS + Open-Meteo | Sun 12/6 1:46 PM PT"
+   "card": "Sun 12/6 5:20 PM PT | Acrisure Stadium | OPEN-AIR | 16 mph (peak 16) / gust 31 / S | 58°F / 58°F | 94% rain 0.14\" | WINDY GUSTY PRICED IN | FINAL | 41.5 → 36.5 | NWS + Open-Meteo | Sun 12/6 2:45 PM PT"
   },
   {
    "espn_event_id": "401873108",
@@ -401,8 +401,8 @@
     "open": 43.5,
     "open_source": "ESPN",
     "first_seen": 39.5,
-    "prev": 39.5,
-    "now": 38.5,
+    "prev": 38.5,
+    "now": 39.5,
     "spread": "MIN -6",
     "book": "DraftKings",
     "history": [
@@ -421,6 +421,10 @@
      {
       "t": "2026-12-05T23:42:08Z",
       "total": 38.5
+     },
+     {
+      "t": "2026-12-06T22:45:09Z",
+      "total": 39.5
      }
     ]
    },
@@ -558,13 +562,9 @@
    "pulled_at_iso": "2026-12-06T21:46:09Z",
    "error": null,
    "weather_game": false,
-   "edge_rerun_needed": true,
-   "odds_display": {
-    "now": "O/U 38.5",
-    "before": "O/U 39.5",
-    "changed": true
-   },
-   "card": "Thu 12/10 5:15 PM PT | Gillette Stadium | OPEN-AIR | 3 mph (peak 3) / gust 10 / N | 38°F / 36°F | 59% rain 0.08\" | CALM | MEDIUM | 43.5 → 38.5 | NWS + Open-Meteo | Sun 12/6 1:46 PM PT"
+   "edge_rerun_needed": false,
+   "odds_display": null,
+   "card": "Thu 12/10 5:15 PM PT | Gillette Stadium | OPEN-AIR | 3 mph (peak 3) / gust 10 / N | 38°F / 36°F | 59% rain 0.08\" | CALM | MEDIUM | 43.5 → 39.5 | NWS + Open-Meteo | Sun 12/6 1:46 PM PT"
   },
   {
    "espn_event_id": "401873119",
@@ -582,14 +582,18 @@
     "open": 48.5,
     "open_source": "ESPN",
     "first_seen": 48.5,
-    "prev": null,
-    "now": 48.5,
+    "prev": 48.5,
+    "now": 47.5,
     "spread": "KC -1.5",
     "book": "DraftKings",
     "history": [
      {
       "t": "2026-12-06T08:18:48Z",
       "total": 48.5
+     },
+     {
+      "t": "2026-12-06T22:45:09Z",
+      "total": 47.5
      }
     ]
    },
@@ -672,7 +676,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/13 10:00 AM PT | Paycor Stadium | OPEN-AIR | 6 mph (peak 7) / gust 28 / SSW | 52°F / 45°F | 46% none | CALM GUSTY | LOW | 48.5 → 48.5 | Open-Meteo | Sun 12/6 12:48 PM PT"
+   "card": "Sun 12/13 10:00 AM PT | Paycor Stadium | OPEN-AIR | 6 mph (peak 7) / gust 28 / SSW | 52°F / 45°F | 46% none | CALM GUSTY | LOW | 48.5 → 47.5 | Open-Meteo | Sun 12/6 12:48 PM PT"
   },
   {
    "espn_event_id": "401873110",
@@ -690,14 +694,18 @@
     "open": 40.5,
     "open_source": "ESPN",
     "first_seen": 40.5,
-    "prev": null,
-    "now": 40.5,
-    "spread": "CLE -1.5",
+    "prev": 40.5,
+    "now": 37.5,
+    "spread": "CLE -3.5",
     "book": "DraftKings",
     "history": [
      {
       "t": "2026-12-06T08:18:48Z",
       "total": 40.5
+     },
+     {
+      "t": "2026-12-06T22:45:09Z",
+      "total": 37.5
      }
     ]
    },
@@ -780,7 +788,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/13 10:00 AM PT | Huntington Bank Field | OPEN-AIR | 13 mph (peak 13) / gust 30 / SSW | 47°F / 39°F | 34% rain 0.05\" | BREEZY GUSTY | LOW | 40.5 → 40.5 | Open-Meteo | Sun 12/6 12:48 PM PT"
+   "card": "Sun 12/13 10:00 AM PT | Huntington Bank Field | OPEN-AIR | 13 mph (peak 13) / gust 30 / SSW | 47°F / 39°F | 34% rain 0.05\" | BREEZY GUSTY | LOW | 40.5 → 37.5 | Open-Meteo | Sun 12/6 12:48 PM PT"
   },
   {
    "espn_event_id": "401873117",
@@ -798,14 +806,18 @@
     "open": 47.5,
     "open_source": "ESPN",
     "first_seen": 55.5,
-    "prev": null,
-    "now": 55.5,
-    "spread": "DET -12.5",
+    "prev": 55.5,
+    "now": 54.5,
+    "spread": "DET -9.5",
     "book": "DraftKings",
     "history": [
      {
       "t": "2026-12-06T08:18:48Z",
       "total": 55.5
+     },
+     {
+      "t": "2026-12-06T22:45:09Z",
+      "total": 54.5
      }
     ]
    },
@@ -814,14 +826,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Sun 12/6 1:46 PM PT",
-   "pulled_at_iso": "2026-12-06T21:46:09Z",
+   "pulled_at": "Sun 12/6 2:45 PM PT",
+   "pulled_at_iso": "2026-12-06T22:45:09Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/13 10:00 AM PT | Ford Field | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 47.5 → 55.5 | — | Sun 12/6 1:46 PM PT"
+   "card": "Sun 12/13 10:00 AM PT | Ford Field | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 47.5 → 54.5 | — | Sun 12/6 2:45 PM PT"
   },
   {
    "espn_event_id": "401873111",
@@ -839,14 +851,18 @@
     "open": 46.5,
     "open_source": "ESPN",
     "first_seen": 44.5,
-    "prev": null,
-    "now": 44.5,
-    "spread": "CHI -15.5",
+    "prev": 44.5,
+    "now": 42.5,
+    "spread": "CHI -16.5",
     "book": "DraftKings",
     "history": [
      {
       "t": "2026-12-06T08:18:48Z",
       "total": 44.5
+     },
+     {
+      "t": "2026-12-06T22:45:09Z",
+      "total": 42.5
      }
     ]
    },
@@ -928,13 +944,13 @@
    "pulled_at_iso": "2026-12-06T20:48:20Z",
    "error": null,
    "weather_game": true,
-   "edge_rerun_needed": false,
+   "edge_rerun_needed": true,
    "odds_display": {
-    "now": "O/U 44.5",
-    "before": "O/U 46.5",
+    "now": "O/U 42.5",
+    "before": "O/U 44.5",
     "changed": true
    },
-   "card": "Sun 12/13 10:00 AM PT | Hard Rock Stadium | OPEN-AIR | 18 mph (peak 19) / gust 26 / ESE | 76°F / 75°F | 50% rain 0.04\" | WINDY GUSTY PRICED IN | LOW | 46.5 → 44.5 | Open-Meteo | Sun 12/6 12:48 PM PT"
+   "card": "Sun 12/13 10:00 AM PT | Hard Rock Stadium | OPEN-AIR | 18 mph (peak 19) / gust 26 / ESE | 76°F / 75°F | 50% rain 0.04\" | WINDY GUSTY PRICED IN | LOW | 46.5 → 42.5 | Open-Meteo | Sun 12/6 12:48 PM PT"
   },
   {
    "espn_event_id": "401873112",
@@ -1166,14 +1182,18 @@
     "open": 44.5,
     "open_source": "ESPN",
     "first_seen": 46.5,
-    "prev": null,
-    "now": 46.5,
-    "spread": "HOU -2.5",
+    "prev": 46.5,
+    "now": 43.5,
+    "spread": "HOU -3.5",
     "book": "DraftKings",
     "history": [
      {
       "t": "2026-12-06T08:18:48Z",
       "total": 46.5
+     },
+     {
+      "t": "2026-12-06T22:45:09Z",
+      "total": 43.5
      }
     ]
    },
@@ -1255,7 +1275,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/13 10:00 AM PT | Northwest Stadium | OPEN-AIR | 9 mph (peak 10) / gust 19 / SSW | 56°F / 48°F | 9% none | CALM | LOW | 44.5 → 46.5 | Open-Meteo | Sun 12/6 12:48 PM PT"
+   "card": "Sun 12/13 10:00 AM PT | Northwest Stadium | OPEN-AIR | 9 mph (peak 10) / gust 19 / SSW | 56°F / 48°F | 9% none | CALM | LOW | 44.5 → 43.5 | Open-Meteo | Sun 12/6 12:48 PM PT"
   },
   {
    "espn_event_id": "401873115",
@@ -1380,14 +1400,18 @@
     "open": 48.5,
     "open_source": "ESPN",
     "first_seen": 43.5,
-    "prev": null,
-    "now": 43.5,
+    "prev": 43.5,
+    "now": 44.5,
     "spread": "BAL -1.5",
     "book": "DraftKings",
     "history": [
      {
       "t": "2026-12-06T08:18:48Z",
       "total": 43.5
+     },
+     {
+      "t": "2026-12-06T22:45:09Z",
+      "total": 44.5
      }
     ]
    },
@@ -1469,7 +1493,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/13 10:00 AM PT | M&T Bank Stadium | OPEN-AIR | 8 mph (peak 9) / gust 17 / S | 56°F / 48°F | 8% none | CALM | LOW | 48.5 → 43.5 | Open-Meteo | Sun 12/6 12:48 PM PT"
+   "card": "Sun 12/13 10:00 AM PT | M&T Bank Stadium | OPEN-AIR | 8 mph (peak 9) / gust 17 / S | 56°F / 48°F | 8% none | CALM | LOW | 48.5 → 44.5 | Open-Meteo | Sun 12/6 12:48 PM PT"
   },
   {
    "espn_event_id": "401873118",
@@ -1487,14 +1511,18 @@
     "open": 43.5,
     "open_source": "ESPN",
     "first_seen": 42.5,
-    "prev": null,
-    "now": 42.5,
-    "spread": "LV -3",
+    "prev": 42.5,
+    "now": 41.5,
+    "spread": "LV -3.5",
     "book": "DraftKings",
     "history": [
      {
       "t": "2026-12-06T08:18:48Z",
       "total": 42.5
+     },
+     {
+      "t": "2026-12-06T22:45:09Z",
+      "total": 41.5
      }
     ]
    },
@@ -1503,14 +1531,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Sun 12/6 1:46 PM PT",
-   "pulled_at_iso": "2026-12-06T21:46:09Z",
+   "pulled_at": "Sun 12/6 2:45 PM PT",
+   "pulled_at_iso": "2026-12-06T22:45:09Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/13 1:05 PM PT | Allegiant Stadium | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 43.5 → 42.5 | — | Sun 12/6 1:46 PM PT"
+   "card": "Sun 12/13 1:05 PM PT | Allegiant Stadium | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 43.5 → 41.5 | — | Sun 12/6 2:45 PM PT"
   },
   {
    "espn_event_id": "401873120",
@@ -1527,12 +1555,17 @@
    "total": {
     "open": 49.5,
     "open_source": "ESPN",
-    "first_seen": null,
+    "first_seen": 47.5,
     "prev": null,
-    "now": null,
+    "now": 47.5,
     "spread": "SF -3.5",
     "book": "DraftKings",
-    "history": []
+    "history": [
+     {
+      "t": "2026-12-06T22:45:09Z",
+      "total": 47.5
+     }
+    ]
    },
    "stadium_check": {
     "nws_city": "Santa Clara, CA",
@@ -1612,7 +1645,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/13 1:25 PM PT | Levi's Stadium | OPEN-AIR | 5 mph (peak 6) / gust 12 / N | 55°F / 47°F | 0% none | CALM | LOW | 49.5 → — | Open-Meteo | Sun 12/6 12:48 PM PT"
+   "card": "Sun 12/13 1:25 PM PT | Levi's Stadium | OPEN-AIR | 5 mph (peak 6) / gust 12 / N | 55°F / 47°F | 0% none | CALM | LOW | 49.5 → 47.5 | Open-Meteo | Sun 12/6 12:48 PM PT"
   },
   {
    "espn_event_id": "401873121",
@@ -1630,14 +1663,18 @@
     "open": 45.5,
     "open_source": "ESPN",
     "first_seen": 41.5,
-    "prev": null,
-    "now": 41.5,
+    "prev": 41.5,
+    "now": 43.5,
     "spread": "SEA -7",
     "book": "DraftKings",
     "history": [
      {
       "t": "2026-12-06T08:18:48Z",
       "total": 41.5
+     },
+     {
+      "t": "2026-12-06T22:45:09Z",
+      "total": 43.5
      }
     ]
    },
@@ -1719,7 +1756,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/13 1:25 PM PT | Lumen Field | OPEN-AIR | 3 mph (peak 3) / gust 5 / SSE | 42°F / 36°F | 53% none | CALM | LOW | 45.5 → 41.5 | Open-Meteo | Sun 12/6 12:48 PM PT"
+   "card": "Sun 12/13 1:25 PM PT | Lumen Field | OPEN-AIR | 3 mph (peak 3) / gust 5 / SSE | 42°F / 36°F | 53% none | CALM | LOW | 45.5 → 43.5 | Open-Meteo | Sun 12/6 12:48 PM PT"
   },
   {
    "espn_event_id": "401873122",
@@ -1737,14 +1774,18 @@
     "open": 49.5,
     "open_source": "ESPN",
     "first_seen": 46.5,
-    "prev": null,
-    "now": 46.5,
-    "spread": "BUF -3",
+    "prev": 46.5,
+    "now": 49.5,
+    "spread": "BUF -2.5",
     "book": "DraftKings",
     "history": [
      {
       "t": "2026-12-06T08:18:48Z",
       "total": 46.5
+     },
+     {
+      "t": "2026-12-06T22:45:09Z",
+      "total": 49.5
      }
     ]
    },
@@ -1826,7 +1867,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/13 5:20 PM PT | Lambeau Field | OPEN-AIR | 5 mph (peak 6) / gust 15 / W | 30°F / 21°F | 1% none | CALM | LOW | 49.5 → 46.5 | Open-Meteo | Sun 12/6 12:48 PM PT"
+   "card": "Sun 12/13 5:20 PM PT | Lambeau Field | OPEN-AIR | 5 mph (peak 6) / gust 15 / W | 30°F / 21°F | 1% none | CALM | LOW | 49.5 → 49.5 | Open-Meteo | Sun 12/6 12:48 PM PT"
   }
  ]
 }
