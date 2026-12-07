@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T20:53:49Z",
- "updated_pt": "Mon 12/7 12:53 PM PT",
+ "updated": "2026-12-07T21:57:38Z",
+ "updated_pt": "Mon 12/7 1:57 PM PT",
  "note": "Weather layer for the ZAYS MOTION PLAYS Sports tab. Built by weather/build_weather.py (GitHub Action). Fresh NWS + Open-Meteo pulls; never cached weather.",
  "columns": "Kickoff (PT) | Stadium | Roof | Wind (sustained / gust / direction) | Temp / Feels | Precip | Tags | Confidence | Total (open → now) | Source | Updated",
  "errors": [],
@@ -761,14 +761,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Mon 12/7 12:53 PM PT",
-   "pulled_at_iso": "2026-12-07T20:53:49Z",
+   "pulled_at": "Mon 12/7 1:57 PM PT",
+   "pulled_at_iso": "2026-12-07T21:57:38Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/13 10:00 AM PT | Ford Field | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 47.5 → 54.5 | — | Mon 12/7 12:53 PM PT"
+   "card": "Sun 12/13 10:00 AM PT | Ford Field | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 47.5 → 54.5 | — | Mon 12/7 1:57 PM PT"
   },
   {
    "espn_event_id": "401873111",
@@ -1862,14 +1862,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Mon 12/7 12:53 PM PT",
-   "pulled_at_iso": "2026-12-07T20:53:49Z",
+   "pulled_at": "Mon 12/7 1:57 PM PT",
+   "pulled_at_iso": "2026-12-07T21:57:38Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/13 1:05 PM PT | Allegiant Stadium | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 43.5 → 44.5 | — | Mon 12/7 12:53 PM PT"
+   "card": "Sun 12/13 1:05 PM PT | Allegiant Stadium | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 43.5 → 44.5 | — | Mon 12/7 1:57 PM PT"
   },
   {
    "espn_event_id": "401873120",
@@ -2398,8 +2398,8 @@
     "open": 44.5,
     "open_source": "ESPN",
     "first_seen": 40.5,
-    "prev": 41.5,
-    "now": 40.5,
+    "prev": 40.5,
+    "now": 41.5,
     "spread": "JAX -6.5",
     "book": "DraftKings",
     "history": [
@@ -2414,6 +2414,10 @@
      {
       "t": "2026-12-07T13:12:39Z",
       "total": 40.5
+     },
+     {
+      "t": "2026-12-07T21:57:38Z",
+      "total": 41.5
      }
     ]
    },
@@ -2493,13 +2497,9 @@
    "pulled_at_iso": "2026-12-07T20:53:49Z",
    "error": null,
    "weather_game": false,
-   "edge_rerun_needed": true,
-   "odds_display": {
-    "now": "O/U 40.5",
-    "before": "O/U 41.5",
-    "changed": true
-   },
-   "card": "Mon 12/14 5:15 PM PT | EverBank Stadium | OPEN-AIR | 5 mph (peak 8) / gust 11 / NNE | 64°F / 66°F | 47% rain 1.54\" | CALM | LOW | 44.5 → 40.5 | Open-Meteo | Mon 12/7 12:53 PM PT"
+   "edge_rerun_needed": false,
+   "odds_display": null,
+   "card": "Mon 12/14 5:15 PM PT | EverBank Stadium | OPEN-AIR | 5 mph (peak 8) / gust 11 / NNE | 64°F / 66°F | 47% rain 1.54\" | CALM | LOW | 44.5 → 41.5 | Open-Meteo | Mon 12/7 12:53 PM PT"
   }
  ]
 }
