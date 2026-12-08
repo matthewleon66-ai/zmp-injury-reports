@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T07:16:24Z",
- "updated_pt": "Mon 12/7 11:16 PM PT",
+ "updated": "2026-12-08T09:02:14Z",
+ "updated_pt": "Tue 12/8 1:02 AM PT",
  "note": "Weather layer for the ZAYS MOTION PLAYS Sports tab. Built by weather/build_weather.py (GitHub Action). Fresh NWS + Open-Meteo pulls; never cached weather.",
  "columns": "Kickoff (PT) | Stadium | Roof | Wind (sustained / gust / direction) | Temp / Feels | Precip | Tags | Confidence | Total (open → now) | Source | Updated",
  "errors": [],
@@ -584,14 +584,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Mon 12/7 11:16 PM PT",
-   "pulled_at_iso": "2026-12-08T07:16:24Z",
+   "pulled_at": "Tue 12/8 1:02 AM PT",
+   "pulled_at_iso": "2026-12-08T09:02:14Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/13 10:00 AM PT | Ford Field | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 47.5 → 54.5 | — | Mon 12/7 11:16 PM PT"
+   "card": "Sun 12/13 10:00 AM PT | Ford Field | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 47.5 → 54.5 | — | Tue 12/8 1:02 AM PT"
   },
   {
    "espn_event_id": "401873111",
@@ -1693,14 +1693,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Mon 12/7 11:16 PM PT",
-   "pulled_at_iso": "2026-12-08T07:16:24Z",
+   "pulled_at": "Tue 12/8 1:02 AM PT",
+   "pulled_at_iso": "2026-12-08T09:02:14Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/13 1:05 PM PT | Allegiant Stadium | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 43.5 → 43.5 | — | Mon 12/7 11:16 PM PT"
+   "card": "Sun 12/13 1:05 PM PT | Allegiant Stadium | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 43.5 → 43.5 | — | Tue 12/8 1:02 AM PT"
   },
   {
    "espn_event_id": "401873120",
@@ -2272,58 +2272,58 @@
    "weather": {
     "source": "Open-Meteo",
     "issued": null,
-    "wind_avg": 5,
-    "wind_peak": 8,
-    "gust": 11,
-    "dir": "NNE",
-    "dir_at_kick": "NNE",
-    "temp": 64,
-    "feels": 66,
-    "precip_chance": 47,
-    "precip_in": 1.54,
+    "wind_avg": 8,
+    "wind_peak": 9,
+    "gust": 24,
+    "dir": "S",
+    "dir_at_kick": "SSW",
+    "temp": 66,
+    "feels": 68,
+    "precip_chance": 40,
+    "precip_in": 0.06,
     "snow_in": 0,
     "precip_type": "rain",
-    "heavy_text": true,
+    "heavy_text": false,
     "hours": [
      {
       "t": "2026-12-15T01:00:00Z",
-      "wind": 8,
-      "gust": 11,
-      "dir": "NNE",
-      "temp": 65,
-      "feels": 66,
-      "pop": 47,
+      "wind": 6,
+      "gust": 17,
+      "dir": "SSW",
+      "temp": 66,
+      "feels": 68,
+      "pop": 40,
       "wx": "Rain"
      },
      {
       "t": "2026-12-15T02:00:00Z",
-      "wind": 6,
-      "gust": 10,
-      "dir": "N",
-      "temp": 64,
-      "feels": 66,
-      "pop": 47,
+      "wind": 7,
+      "gust": 21,
+      "dir": "S",
+      "temp": 66,
+      "feels": 68,
+      "pop": 40,
       "wx": "Rain"
      },
      {
       "t": "2026-12-15T03:00:00Z",
-      "wind": 4,
-      "gust": 10,
-      "dir": "NNW",
-      "temp": 64,
-      "feels": 67,
-      "pop": 47,
+      "wind": 8,
+      "gust": 24,
+      "dir": "S",
+      "temp": 66,
+      "feels": 68,
+      "pop": 40,
       "wx": "Rain"
      },
      {
       "t": "2026-12-15T04:00:00Z",
-      "wind": 3,
-      "gust": 11,
-      "dir": "NNE",
-      "temp": 64,
+      "wind": 9,
+      "gust": 24,
+      "dir": "S",
+      "temp": 66,
       "feels": 68,
-      "pop": 47,
-      "wx": "Heavy Rain"
+      "pop": 40,
+      "wx": "Rain"
      }
     ]
    },
@@ -2336,13 +2336,13 @@
    "sources": [
     "Open-Meteo"
    ],
-   "pulled_at": "Mon 12/7 12:53 PM PT",
-   "pulled_at_iso": "2026-12-07T20:53:49Z",
+   "pulled_at": "Tue 12/8 1:02 AM PT",
+   "pulled_at_iso": "2026-12-08T09:02:14Z",
    "error": null,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Mon 12/14 5:15 PM PT | EverBank Stadium | OPEN-AIR | 5 mph (peak 8) / gust 11 / NNE | 64°F / 66°F | 47% rain 1.54\" | CALM | LOW | 44.5 → 40.5 | Open-Meteo | Mon 12/7 12:53 PM PT"
+   "card": "Mon 12/14 5:15 PM PT | EverBank Stadium | OPEN-AIR | 8 mph (peak 9) / gust 24 / S | 66°F / 68°F | 40% rain 0.06\" | CALM | LOW | 44.5 → 40.5 | Open-Meteo | Tue 12/8 1:02 AM PT"
   }
  ]
 }
