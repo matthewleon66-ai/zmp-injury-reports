@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T23:55:37Z",
- "updated_pt": "Mon 12/7 3:55 PM PT",
+ "updated": "2026-12-08T01:07:49Z",
+ "updated_pt": "Mon 12/7 5:07 PM PT",
  "note": "Weather layer for the ZAYS MOTION PLAYS Sports tab. Built by weather/build_weather.py (GitHub Action). Fresh NWS + Open-Meteo pulls; never cached weather.",
  "columns": "Kickoff (PT) | Stadium | Roof | Wind (sustained / gust / direction) | Temp / Feels | Precip | Tags | Confidence | Total (open → now) | Source | Updated",
  "errors": [],
@@ -21,8 +21,8 @@
     "open": 48.5,
     "open_source": "ESPN",
     "first_seen": 51.5,
-    "prev": 52.5,
-    "now": 51.5,
+    "prev": 51.5,
+    "now": 50.5,
     "spread": "SEA -6",
     "book": "DraftKings",
     "history": [
@@ -37,6 +37,10 @@
      {
       "t": "2026-12-05T18:49:08Z",
       "total": 51.5
+     },
+     {
+      "t": "2026-12-08T01:07:49Z",
+      "total": 50.5
      }
     ]
    },
@@ -106,14 +110,14 @@
    "weather_backup": {
     "source": "Open-Meteo",
     "issued": null,
-    "wind_avg": 13,
-    "wind_peak": 18,
-    "gust": 37,
+    "wind_avg": 12,
+    "wind_peak": 13,
+    "gust": 34,
     "dir": "SSW",
-    "dir_at_kick": "S",
+    "dir_at_kick": "SSW",
     "temp": 49,
-    "feels": 40,
-    "precip_chance": 23,
+    "feels": 41,
+    "precip_chance": 25,
     "precip_in": 0,
     "snow_in": 0,
     "precip_type": "none",
@@ -122,53 +126,53 @@
      {
       "t": "2026-12-08T01:00:00Z",
       "wind": 13,
-      "gust": 30,
-      "dir": "S",
+      "gust": 32,
+      "dir": "SSW",
       "temp": 49,
       "feels": 42,
-      "pop": 19,
+      "pop": 18,
       "wx": ""
      },
      {
       "t": "2026-12-08T02:00:00Z",
-      "wind": 11,
-      "gust": 28,
+      "wind": 12,
+      "gust": 29,
       "dir": "S",
       "temp": 49,
-      "feels": 43,
-      "pop": 17,
+      "feels": 42,
+      "pop": 22,
       "wx": ""
      },
      {
       "t": "2026-12-08T03:00:00Z",
-      "wind": 11,
-      "gust": 31,
-      "dir": "SSW",
-      "temp": 49,
+      "wind": 12,
+      "gust": 32,
+      "dir": "S",
+      "temp": 48,
       "feels": 42,
-      "pop": 23,
+      "pop": 25,
       "wx": ""
      },
      {
       "t": "2026-12-08T04:00:00Z",
-      "wind": 18,
-      "gust": 37,
+      "wind": 13,
+      "gust": 34,
       "dir": "SSW",
-      "temp": 49,
-      "feels": 40,
-      "pop": 18,
+      "temp": 48,
+      "feels": 41,
+      "pop": 20,
       "wx": ""
      }
     ]
    },
    "observation": {
     "station": "KBFI",
-    "time": "2026-12-07T23:25:00+00:00",
+    "time": "2026-12-08T00:35:00+00:00",
     "text": "Cloudy",
-    "wind": 14,
+    "wind": 9,
     "gust": null,
     "dir": "S",
-    "temp": 50
+    "temp": 52
    },
    "tags": [
     "BREEZY"
@@ -178,13 +182,13 @@
     "NWS",
     "Open-Meteo"
    ],
-   "pulled_at": "Mon 12/7 3:55 PM PT",
-   "pulled_at_iso": "2026-12-07T23:55:37Z",
+   "pulled_at": "Mon 12/7 5:07 PM PT",
+   "pulled_at_iso": "2026-12-08T01:07:49Z",
    "error": null,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Mon 12/7 5:15 PM PT | Lumen Field | OPEN-AIR | 13 mph (peak 14) / gust 23 / S | 50°F / 45°F | 44% rain 0.01\" | BREEZY | FINAL | 48.5 → 51.5 | NWS + Open-Meteo | Mon 12/7 3:55 PM PT"
+   "card": "Mon 12/7 5:15 PM PT | Lumen Field | OPEN-AIR | 13 mph (peak 14) / gust 23 / S | 50°F / 45°F | 44% rain 0.01\" | BREEZY | FINAL | 48.5 → 50.5 | NWS + Open-Meteo | Mon 12/7 5:07 PM PT"
   },
   {
    "espn_event_id": "401873109",
@@ -769,14 +773,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Mon 12/7 3:55 PM PT",
-   "pulled_at_iso": "2026-12-07T23:55:37Z",
+   "pulled_at": "Mon 12/7 5:07 PM PT",
+   "pulled_at_iso": "2026-12-08T01:07:49Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/13 10:00 AM PT | Ford Field | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 47.5 → 54.5 | — | Mon 12/7 3:55 PM PT"
+   "card": "Sun 12/13 10:00 AM PT | Ford Field | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 47.5 → 54.5 | — | Mon 12/7 5:07 PM PT"
   },
   {
    "espn_event_id": "401873111",
@@ -1878,14 +1882,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Mon 12/7 3:55 PM PT",
-   "pulled_at_iso": "2026-12-07T23:55:37Z",
+   "pulled_at": "Mon 12/7 5:07 PM PT",
+   "pulled_at_iso": "2026-12-08T01:07:49Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/13 1:05 PM PT | Allegiant Stadium | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 43.5 → 43.5 | — | Mon 12/7 3:55 PM PT"
+   "card": "Sun 12/13 1:05 PM PT | Allegiant Stadium | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 43.5 → 43.5 | — | Mon 12/7 5:07 PM PT"
   },
   {
    "espn_event_id": "401873120",
