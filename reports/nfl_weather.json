@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T09:53:17Z",
- "updated_pt": "Wed 12/9 1:53 AM PT",
+ "updated": "2026-12-09T11:40:42Z",
+ "updated_pt": "Wed 12/9 3:40 AM PT",
  "note": "Weather layer for the ZAYS MOTION PLAYS Sports tab. Built by weather/build_weather.py (GitHub Action). Fresh NWS + Open-Meteo pulls; never cached weather.",
  "columns": "Kickoff (PT) | Stadium | Roof | Wind (sustained / gust / direction) | Temp / Feels | Precip | Tags | Confidence | Total (open → now) | Source | Updated",
  "errors": [],
@@ -204,7 +204,7 @@
     "first_seen": 48.5,
     "prev": 48.5,
     "now": 47.5,
-    "spread": "KC -2.5",
+    "spread": "KC -3",
     "book": "DraftKings",
     "history": [
      {
@@ -592,14 +592,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Wed 12/9 1:53 AM PT",
-   "pulled_at_iso": "2026-12-09T09:53:17Z",
+   "pulled_at": "Wed 12/9 3:40 AM PT",
+   "pulled_at_iso": "2026-12-09T11:40:42Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/13 10:00 AM PT | Ford Field | INDOOR – weather N/A | — | — | — | INDOOR | MEDIUM | 47.5 → 54.5 | — | Wed 12/9 1:53 AM PT"
+   "card": "Sun 12/13 10:00 AM PT | Ford Field | INDOOR – weather N/A | — | — | — | INDOOR | MEDIUM | 47.5 → 54.5 | — | Wed 12/9 3:40 AM PT"
   },
   {
    "espn_event_id": "401873111",
@@ -617,8 +617,8 @@
     "open": 46.5,
     "open_source": "ESPN",
     "first_seen": 44.5,
-    "prev": 42.5,
-    "now": 43.5,
+    "prev": 43.5,
+    "now": 42.5,
     "spread": "CHI -16.5",
     "book": "DraftKings",
     "history": [
@@ -633,6 +633,10 @@
      {
       "t": "2026-12-07T16:05:38Z",
       "total": 43.5
+     },
+     {
+      "t": "2026-12-09T11:40:42Z",
+      "total": 42.5
      }
     ]
    },
@@ -772,13 +776,13 @@
    "pulled_at_iso": "2026-12-09T05:28:56Z",
    "error": null,
    "weather_game": true,
-   "edge_rerun_needed": false,
+   "edge_rerun_needed": true,
    "odds_display": {
-    "now": "O/U 43.5",
-    "before": "O/U 42.5",
+    "now": "O/U 42.5",
+    "before": "O/U 43.5",
     "changed": true
    },
-   "card": "Sun 12/13 10:00 AM PT | Hard Rock Stadium | OPEN-AIR | 16 mph (peak 16) / gust 29 / E | 80°F / 79°F | 41% rain 0.09\" | WINDY GUSTY PRICED IN | MEDIUM | 46.5 → 43.5 | NWS + Open-Meteo | Tue 12/8 9:28 PM PT"
+   "card": "Sun 12/13 10:00 AM PT | Hard Rock Stadium | OPEN-AIR | 16 mph (peak 16) / gust 29 / E | 80°F / 79°F | 41% rain 0.09\" | WINDY GUSTY PRICED IN | MEDIUM | 46.5 → 42.5 | NWS + Open-Meteo | Tue 12/8 9:28 PM PT"
   },
   {
    "espn_event_id": "401873112",
@@ -1701,14 +1705,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Wed 12/9 1:53 AM PT",
-   "pulled_at_iso": "2026-12-09T09:53:17Z",
+   "pulled_at": "Wed 12/9 3:40 AM PT",
+   "pulled_at_iso": "2026-12-09T11:40:42Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/13 1:05 PM PT | Allegiant Stadium | INDOOR – weather N/A | — | — | — | INDOOR | MEDIUM | 43.5 → 43.5 | — | Wed 12/9 1:53 AM PT"
+   "card": "Sun 12/13 1:05 PM PT | Allegiant Stadium | INDOOR – weather N/A | — | — | — | INDOOR | MEDIUM | 43.5 → 43.5 | — | Wed 12/9 3:40 AM PT"
   },
   {
    "espn_event_id": "401873120",
