@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:47:09Z",
+ "updated": "2026-12-10T23:58:00Z",
  "reports": [
   {
    "espn_event_id": "401873109",
@@ -7,47 +7,44 @@
    "home": "NE",
    "kickoff": "2026-12-11T01:15:00Z",
    "week": 14,
-   "pulled_at": "Wed 12/9 6:45 PM PT",
+   "pulled_at": "Thu 12/10 3:58 PM PT",
    "sources_checked": [
-    "nfl.com/injuries Week 14 (Wed 12/9 ~4:48 PM PT) - official Wed practice + final game statuses for both teams",
-    "patriots.com 'Week 14 Injury Report: Patriots vs. Vikings' (Tue 12/8 6:41 PM) - Mon/Tue participation both teams",
-    "vikings.com 'Patriots Injury Report Week 14 2026' (Tue 12/8 5:45 PM CT) - Mon/Tue (estimated) + Van Ginkel season-ending surgery, Van Noy personal",
-    "patriots.com 'Injury Report Analysis: Davis III, Barmore expected to return' (Wed 12/9 3:46 PM) - Maye out, DeVito starts",
-    "boston.com 'Patriots get good news on latest injury report' (Wed 12/9 ~4 PM PT) - Vrabel: Maye 'quite a ways away'; all others FP",
-    "Yahoo/SB Nation 'Patriots vs. Vikings Wednesday injury report' (Wed 12/9 1:00 PM PT) - final statuses",
-    "minnesotasportsfan.com 'Vikings rule out three, list captain questionable' (Wed 12/9 3:02 PM PT) - MIN Mon-Wed all estimated (walk-throughs), depth replacements",
-    "espn.com/nfl/injuries (Wed 12/9 ~4:48 PM PT) - IR lists both teams",
-    "teamrankings.com spread movement (12/9 6:36 AM ET) - line history",
-    "covers.com early odds (upd. Mon 12/8 8:13 AM ET) - opener MIN -6.5",
-    "si.com betting preview (Mon 12/7) - DraftKings MIN -5.5 / 39.5, ML -250/+206",
-    "surprisesports.com scoreboard URL - ESPN event id 401873109 (not confirmed on espn.com itself)"
+    "patriots.com 'Week 14 Inactives: Vikings at Patriots' (Thu 12/10 ~3:45 PM PT) - NE inactives + embedded official Vikings inactives list",
+    "patriots.com 'Inactives Analysis: Barmore, Davis III return' (Thu 12/10 ~3:45 PM PT) - reasons, elevations, active starters",
+    "lines.bookmaker.eu (last update Thu 12/10 3:07 PM PT) - open/current spread, total, ML",
+    "sportsbettingdime.com 'Last-minute Vikings vs Patriots picks' (Thu 12/10 3:33 PM PT) - DraftKings opener, Novig current, weather",
+    "si.com 'odds shift toward New England' (Wed 12/9) - DraftKings line + bet splits",
+    "vsin.com Week 14 TNF preview (Circa, as of Tue 12/8)",
+    "nfl.com/injuries Week 14 (Wed 12/9 ~4:48 PM PT) - official Wed practice + final game statuses for both teams"
    ],
    "sources_unreachable": [
-    "site.api.espn.com (blocked by network policy) - ESPN event id not verified directly",
-    "patriots.com Wednesday version of the official report (only Tuesday version was served; Wed data taken from nfl.com)"
+    "vikings.com 'Vikings at Patriots Inactives Week 14 2026' (client error) - MIN inactives taken from the official Vikings list embedded on patriots.com",
+    "legionreport.com inactives page (robots-blocked)",
+    "nfl.com/injuries not re-pulled this run (statuses were final as of Wed)"
    ],
-   "line_before": "MIN -6.5 / O/U 39.5 (opener, Covers + teamrankings, ~Tue 12/1-12/2)",
-   "line_now": "MIN -4.5 / O/U 39.5 (teamrankings, Wed 12/9 6:36 AM ET); DraftKings had MIN -5.5, ML MIN -250 / NE +206 on Mon 12/7",
-   "line_moved_on_news": "Spread fell 2 points toward NE (-6.5 -> -5.5 by 12/6-12/7, -> -4.5 on 12/8-12/9); Covers credits early NE money, and Van Ginkel's season-ending surgery news (12/8) came around the last drop, but no source ties the move to injury news; total unchanged at 39.5.",
+   "line_before": "MIN -6 / O/U 39.5 (DraftKings opener, Sun 12/6, per sportsbettingdime); MIN -5.5 at Circa Tue 12/8",
+   "line_now": "MIN -4.5 / O/U 39.5, ML MIN -212 / NE +203 (Novig, Thu 12/10 ~3:30 PM PT); Bookmaker MIN -5 (-116) / O/U 40, ML -234/+199 (Thu 3:07 PM PT)",
+   "line_moved_on_news": "Spread drifted 1-1.5 pts toward NE over the week on public/possibly sharp NE money (SI, SBD); no move tied to inactives - Barmore/Davis returning and Cashman active were all expected, total flat at 39.5-40.",
    "top3": [
     {
      "player": "Drake Maye",
      "team": "NE",
-     "why": "Starting QB out (fibula) for a 3rd straight game; Tommy DeVito (chest, FP) starts. Already priced in since last week, but caps NE's offense and supports the low 39.5 total."
+     "why": "Confirmed inactive (fibula); Tommy DeVito makes 3rd straight start. Priced in all week; keeps the total in the 39.5 range against MIN's league-high blitz/pressure rate."
     },
     {
-     "player": "Andrew Van Ginkel",
+     "player": "Andrew Van Ginkel / Isaiah Rodgers",
      "team": "MIN",
-     "why": "Top MIN edge rusher out for the season (shoulder surgery); rookie Jake Golday takes more snaps. Less pressure on a backup QB in DeVito helps NE."
+     "why": "Both inactive as expected: top edge rusher (season-ending shoulder) and starting CB (thigh; James Pierre starts). Thinner MIN defense helps DeVito somewhat."
     },
     {
-     "player": "Isaiah Rodgers / Blake Cashman",
-     "team": "MIN",
-     "why": "Starting CB Rodgers out (thigh, 4th missed game; James Pierre starts) and LB/defensive captain Cashman questionable (back, missed last 2 games). MIN defense thinner in the back seven."
+     "player": "Christian Barmore / Carlton Davis III",
+     "team": "NE",
+     "why": "Both ACTIVE and back (knee): Davis starts at CB after missing 3 games, Barmore back in the DT rotation. Strengthens NE defense vs Jefferson/Addison, consistent with the late drift to NE +4.5."
     }
    ],
    "clusters": [
-    "MIN front seven: OLB Andrew Van Ginkel out (season) + LB Blake Cashman questionable (back); OLB Kyle Van Noy missed Tue (personal) but FP Wed. If Cashman sits, 2 starting LB/edge out."
+    "MIN edge/LB: Van Ginkel out (season) - but Blake Cashman ACTIVE, so only one front-seven starter out (cluster eased since Wed).",
+    "MIN secondary: CB Isaiah Rodgers + S Jakobe Thomas inactive (Thomas's role/reason not stated)."
    ],
    "replacements": [
     {
@@ -66,11 +63,6 @@
      "dropoff": "Moderate: Pierre played 44/62/58 snaps in the 3 games Rodgers already missed."
     },
     {
-     "out": "Blake Cashman (MIN LB) if he can't go",
-     "replacement": "Ivan Pace Jr. (Eric Wilson wore green-dot helmet)",
-     "dropoff": "Moderate: MIN already played 2 games without him."
-    },
-    {
      "out": "Myles Price (MIN WR/returner)",
      "replacement": "Tai Felton / Cody White on returns",
      "dropoff": "Small: special-teams impact only."
@@ -78,22 +70,18 @@
    ],
    "conflicts": [
     "Myles Price Tue: vikings.com showed 'DP', patriots.com and minnesotasportsfan showed DNP - official-report copies (DNP) used.",
-    "SI betting preview (Mon 12/7) listed Van Ginkel/Rodgers/Cashman and Davis III/Barmore as questionable - stale pre-report guesses; official Wed report (nfl.com) wins: VG/Rodgers Out, Cashman Q, Davis/Barmore no status.",
     "Kyle Van Noy: nfl.com shows FP Wed with no injury listed; vikings.com had him DNP Tue (personal - Haloti Ngata funeral). Both true; he is expected to play.",
-    "Boston.com says every listed Patriot was FP Wed; patriots.com article calls Maye the 'lone player' on the final report - nfl.com shows all 11 Patriots listed, only Maye with a status (Out)."
+    "Opening spread differs by source: DraftKings MIN -6 (SBD), Circa/SI -5.5, Bookmaker -5. Current: MIN -4.5 (Novig/DraftKings) vs -5 (Bookmaker). Newest pulls used.",
+    "Cashman: Wed report Questionable; official inactives (Vikings list) do not include him -> active. Inactives win."
    ],
    "unknowns": [
     {
-     "what": "Blake Cashman (Q, back) active or inactive",
-     "known_by": "Thu 12/10 3:45 PM PT (inactives)"
+     "what": "Why MIN QBs Carson Wentz and Max Brosmer and S Jakobe Thomas are inactive (not stated; vikings.com page unreachable)",
+     "known_by": "Postgame / Fri 12/11 media availability"
     },
     {
-     "what": "Practice-squad elevations (both teams)",
-     "known_by": "Thu 12/10 1:00 PM PT (3 PM CT deadline)"
-    },
-    {
-     "what": "Whether NE's Christian Barmore and Carlton Davis III are on a snap count in their return",
-     "known_by": "In-game"
+     "what": "Snap counts for Barmore, Davis III and Cashman in their returns",
+     "known_by": "In-game / postgame snap counts"
     }
    ],
    "players": [
@@ -106,9 +94,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "Fibula (broken). 3rd straight game out; Vrabel: 'quite a ways away', rehabbing separately. ESPN est. return Jan 3.",
-     "source": "NFL.com official injury report, Week 14 (pulled Wed 12/9 ~4:48 PM PT); patriots.com 'Week 14 Injury Report: Patriots vs. Vikings' (Tue 12/8 6:41 PM ET version, Mon/Tue columns); boston.com Wed 12/9",
-     "pulled_at": "Wed 12/9 6:45 PM PT"
+     "note": "Fibula. Officially inactive; DeVito starts (3rd straight).",
+     "source": "Official inactives via patriots.com 'Week 14 Inactives: Vikings at Patriots' + 'Inactives Analysis' (posted 12/10 ~3:45 PM PT)",
+     "pulled_at": "Thu 12/10 3:58 PM PT"
     },
     {
      "team": "NE",
@@ -117,11 +105,11 @@
      "practice": "Mon — · Tue FP · Wed FP",
      "estimated": false,
      "status": "none",
-     "play_pct": 97,
+     "play_pct": 100,
      "type": "injury",
-     "note": "Chest soreness from last game; starting at QB.",
-     "source": "NFL.com official injury report, Week 14 (pulled Wed 12/9 ~4:48 PM PT); patriots.com 'Week 14 Injury Report: Patriots vs. Vikings' (Tue 12/8 6:41 PM ET version, Mon/Tue columns)",
-     "pulled_at": "Wed 12/9 6:45 PM PT"
+     "note": "Active, starting QB.",
+     "source": "Official inactives via patriots.com 'Week 14 Inactives: Vikings at Patriots' + 'Inactives Analysis' (posted 12/10 ~3:45 PM PT)",
+     "pulled_at": "Thu 12/10 3:58 PM PT"
     },
     {
      "team": "NE",
@@ -130,11 +118,11 @@
      "practice": "Mon LP · Tue LP · Wed FP",
      "estimated": false,
      "status": "none",
-     "play_pct": 92,
+     "play_pct": 100,
      "type": "injury",
-     "note": "Knee; missed Week 13 vs BUF, Vrabel: 'will have a chance to play'.",
-     "source": "NFL.com official injury report, Week 14 (pulled Wed 12/9 ~4:48 PM PT); patriots.com 'Week 14 Injury Report: Patriots vs. Vikings' (Tue 12/8 6:41 PM ET version, Mon/Tue columns); patriots.com analysis Wed 12/9",
-     "pulled_at": "Wed 12/9 6:45 PM PT"
+     "note": "Knee; missed Week 13 vs BUF, Vrabel: 'will have a chance to play'. ACTIVE per inactives analysis.",
+     "source": "Official inactives via patriots.com 'Week 14 Inactives: Vikings at Patriots' + 'Inactives Analysis' (posted 12/10 ~3:45 PM PT)",
+     "pulled_at": "Thu 12/10 3:58 PM PT"
     },
     {
      "team": "NE",
@@ -143,11 +131,11 @@
      "practice": "Mon LP · Tue LP · Wed FP",
      "estimated": false,
      "status": "none",
-     "play_pct": 92,
+     "play_pct": 100,
      "type": "injury",
-     "note": "Knee; missed Week 13, expected to return.",
-     "source": "NFL.com official injury report, Week 14 (pulled Wed 12/9 ~4:48 PM PT); patriots.com 'Week 14 Injury Report: Patriots vs. Vikings' (Tue 12/8 6:41 PM ET version, Mon/Tue columns); patriots.com analysis Wed 12/9",
-     "pulled_at": "Wed 12/9 6:45 PM PT"
+     "note": "Knee; missed Week 13, expected to return. ACTIVE per inactives analysis.",
+     "source": "Official inactives via patriots.com 'Week 14 Inactives: Vikings at Patriots' + 'Inactives Analysis' (posted 12/10 ~3:45 PM PT)",
+     "pulled_at": "Thu 12/10 3:58 PM PT"
     },
     {
      "team": "NE",
@@ -156,11 +144,11 @@
      "practice": "Mon LP · Tue LP · Wed FP",
      "estimated": false,
      "status": "none",
-     "play_pct": 95,
+     "play_pct": 100,
      "type": "injury",
-     "note": "Ankle.",
-     "source": "NFL.com official injury report, Week 14 (pulled Wed 12/9 ~4:48 PM PT); patriots.com 'Week 14 Injury Report: Patriots vs. Vikings' (Tue 12/8 6:41 PM ET version, Mon/Tue columns)",
-     "pulled_at": "Wed 12/9 6:45 PM PT"
+     "note": "Ankle. Not on inactive list.",
+     "source": "Official inactives via patriots.com 'Week 14 Inactives: Vikings at Patriots' + 'Inactives Analysis' (posted 12/10 ~3:45 PM PT)",
+     "pulled_at": "Thu 12/10 3:58 PM PT"
     },
     {
      "team": "NE",
@@ -169,11 +157,11 @@
      "practice": "Mon LP · Tue LP · Wed FP",
      "estimated": false,
      "status": "none",
-     "play_pct": 95,
+     "play_pct": 100,
      "type": "injury",
-     "note": "Foot.",
-     "source": "NFL.com official injury report, Week 14 (pulled Wed 12/9 ~4:48 PM PT); patriots.com 'Week 14 Injury Report: Patriots vs. Vikings' (Tue 12/8 6:41 PM ET version, Mon/Tue columns)",
-     "pulled_at": "Wed 12/9 6:45 PM PT"
+     "note": "Foot. ACTIVE per inactives analysis.",
+     "source": "Official inactives via patriots.com 'Week 14 Inactives: Vikings at Patriots' + 'Inactives Analysis' (posted 12/10 ~3:45 PM PT)",
+     "pulled_at": "Thu 12/10 3:58 PM PT"
     },
     {
      "team": "NE",
@@ -182,11 +170,11 @@
      "practice": "Mon LP · Tue LP · Wed FP",
      "estimated": false,
      "status": "none",
-     "play_pct": 95,
+     "play_pct": 100,
      "type": "injury",
-     "note": "Knee/back.",
-     "source": "NFL.com official injury report, Week 14 (pulled Wed 12/9 ~4:48 PM PT); patriots.com 'Week 14 Injury Report: Patriots vs. Vikings' (Tue 12/8 6:41 PM ET version, Mon/Tue columns)",
-     "pulled_at": "Wed 12/9 6:45 PM PT"
+     "note": "Knee/back. Not on inactive list.",
+     "source": "Official inactives via patriots.com 'Week 14 Inactives: Vikings at Patriots' + 'Inactives Analysis' (posted 12/10 ~3:45 PM PT)",
+     "pulled_at": "Thu 12/10 3:58 PM PT"
     },
     {
      "team": "NE",
@@ -195,11 +183,11 @@
      "practice": "Mon LP · Tue LP · Wed FP",
      "estimated": false,
      "status": "none",
-     "play_pct": 95,
+     "play_pct": 100,
      "type": "injury",
-     "note": "Foot; starting RT, managing it.",
-     "source": "NFL.com official injury report, Week 14 (pulled Wed 12/9 ~4:48 PM PT); patriots.com 'Week 14 Injury Report: Patriots vs. Vikings' (Tue 12/8 6:41 PM ET version, Mon/Tue columns)",
-     "pulled_at": "Wed 12/9 6:45 PM PT"
+     "note": "Foot; starting RT, managing it. ACTIVE per inactives analysis.",
+     "source": "Official inactives via patriots.com 'Week 14 Inactives: Vikings at Patriots' + 'Inactives Analysis' (posted 12/10 ~3:45 PM PT)",
+     "pulled_at": "Thu 12/10 3:58 PM PT"
     },
     {
      "team": "NE",
@@ -208,11 +196,11 @@
      "practice": "Mon LP · Tue LP · Wed FP",
      "estimated": false,
      "status": "none",
-     "play_pct": 95,
+     "play_pct": 100,
      "type": "injury",
-     "note": "Ankle.",
-     "source": "NFL.com official injury report, Week 14 (pulled Wed 12/9 ~4:48 PM PT); patriots.com 'Week 14 Injury Report: Patriots vs. Vikings' (Tue 12/8 6:41 PM ET version, Mon/Tue columns)",
-     "pulled_at": "Wed 12/9 6:45 PM PT"
+     "note": "Ankle. Not on inactive list.",
+     "source": "Official inactives via patriots.com 'Week 14 Inactives: Vikings at Patriots' + 'Inactives Analysis' (posted 12/10 ~3:45 PM PT)",
+     "pulled_at": "Thu 12/10 3:58 PM PT"
     },
     {
      "team": "NE",
@@ -221,11 +209,11 @@
      "practice": "Mon LP · Tue FP · Wed FP",
      "estimated": false,
      "status": "none",
-     "play_pct": 97,
+     "play_pct": 100,
      "type": "injury",
-     "note": "Ankle (tweaked vs BUF).",
-     "source": "NFL.com official injury report, Week 14 (pulled Wed 12/9 ~4:48 PM PT); patriots.com 'Week 14 Injury Report: Patriots vs. Vikings' (Tue 12/8 6:41 PM ET version, Mon/Tue columns)",
-     "pulled_at": "Wed 12/9 6:45 PM PT"
+     "note": "Ankle (tweaked vs BUF). Not on inactive list.",
+     "source": "Official inactives via patriots.com 'Week 14 Inactives: Vikings at Patriots' + 'Inactives Analysis' (posted 12/10 ~3:45 PM PT)",
+     "pulled_at": "Thu 12/10 3:58 PM PT"
     },
     {
      "team": "NE",
@@ -234,11 +222,11 @@
      "practice": "Mon LP · Tue FP · Wed FP",
      "estimated": false,
      "status": "none",
-     "play_pct": 98,
+     "play_pct": 100,
      "type": "rest",
-     "note": "Not injury related (rest) Mon.",
-     "source": "NFL.com official injury report, Week 14 (pulled Wed 12/9 ~4:48 PM PT); patriots.com 'Week 14 Injury Report: Patriots vs. Vikings' (Tue 12/8 6:41 PM ET version, Mon/Tue columns)",
-     "pulled_at": "Wed 12/9 6:45 PM PT"
+     "note": "Not injury related (rest) Mon. Not on inactive list.",
+     "source": "Official inactives via patriots.com 'Week 14 Inactives: Vikings at Patriots' + 'Inactives Analysis' (posted 12/10 ~3:45 PM PT)",
+     "pulled_at": "Thu 12/10 3:58 PM PT"
     },
     {
      "team": "NE",
@@ -301,9 +289,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "Shoulder; season-ending surgery per Kevin O'Connell, headed to IR.",
-     "source": "NFL.com official injury report, Week 14 (pulled Wed 12/9 ~4:48 PM PT); minnesotasportsfan.com final Vikings report (Wed 12/9 3:02 PM PT); vikings.com 'Patriots Injury Report Week 14' (Tue 12/8 5:45 PM CT)",
-     "pulled_at": "Wed 12/9 6:45 PM PT"
+     "note": "Shoulder; season-ending surgery per Kevin O'Connell, headed to IR. Officially inactive.",
+     "source": "Official inactives - Vikings list as embedded on patriots.com 'Week 14 Inactives: Vikings at Patriots' (posted 12/10 ~3:45 PM PT); vikings.com page unreachable",
+     "pulled_at": "Thu 12/10 3:58 PM PT"
     },
     {
      "team": "MIN",
@@ -314,9 +302,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "Thigh; 4th game missed. James Pierre starts.",
-     "source": "NFL.com official injury report, Week 14 (pulled Wed 12/9 ~4:48 PM PT); minnesotasportsfan.com final Vikings report (Wed 12/9 3:02 PM PT); vikings.com 'Patriots Injury Report Week 14' (Tue 12/8 5:45 PM CT)",
-     "pulled_at": "Wed 12/9 6:45 PM PT"
+     "note": "Thigh; 4th game missed. James Pierre starts. Officially inactive.",
+     "source": "Official inactives - Vikings list as embedded on patriots.com 'Week 14 Inactives: Vikings at Patriots' (posted 12/10 ~3:45 PM PT); vikings.com page unreachable",
+     "pulled_at": "Thu 12/10 3:58 PM PT"
     },
     {
      "team": "MIN",
@@ -327,9 +315,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "Groin; kick/punt returner.",
-     "source": "NFL.com official injury report, Week 14 (pulled Wed 12/9 ~4:48 PM PT); minnesotasportsfan.com final Vikings report (Wed 12/9 3:02 PM PT); vikings.com 'Patriots Injury Report Week 14' (Tue 12/8 5:45 PM CT)",
-     "pulled_at": "Wed 12/9 6:45 PM PT"
+     "note": "Groin; kick/punt returner. Officially inactive.",
+     "source": "Official inactives - Vikings list as embedded on patriots.com 'Week 14 Inactives: Vikings at Patriots' (posted 12/10 ~3:45 PM PT); vikings.com page unreachable",
+     "pulled_at": "Thu 12/10 3:58 PM PT"
     },
     {
      "team": "MIN",
@@ -337,12 +325,12 @@
      "pos": "LB",
      "practice": "Mon LP · Tue LP · Wed FP",
      "estimated": true,
-     "status": "Questionable",
-     "play_pct": 60,
+     "status": "none",
+     "play_pct": 100,
      "type": "injury",
-     "note": "Back; missed last 2 games. All MIN practices were walk-throughs, so FP is an estimate - weak signal.",
-     "source": "NFL.com official injury report, Week 14 (pulled Wed 12/9 ~4:48 PM PT); minnesotasportsfan.com final Vikings report (Wed 12/9 3:02 PM PT); vikings.com 'Patriots Injury Report Week 14' (Tue 12/8 5:45 PM CT)",
-     "pulled_at": "Wed 12/9 6:45 PM PT"
+     "note": "Back; was Questionable, NOT on official inactive list -> active. Returns after missing 2 games.",
+     "source": "Official inactives - Vikings list as embedded on patriots.com 'Week 14 Inactives: Vikings at Patriots' (posted 12/10 ~3:45 PM PT); vikings.com page unreachable",
+     "pulled_at": "Thu 12/10 3:58 PM PT"
     },
     {
      "team": "MIN",
@@ -351,11 +339,11 @@
      "practice": "Mon — · Tue DNP · Wed FP",
      "estimated": true,
      "status": "none",
-     "play_pct": 95,
+     "play_pct": 100,
      "type": "personal",
-     "note": "Excused Tue for Haloti Ngata's funeral; no injury.",
-     "source": "NFL.com official injury report, Week 14 (pulled Wed 12/9 ~4:48 PM PT); minnesotasportsfan.com final Vikings report (Wed 12/9 3:02 PM PT); vikings.com 'Patriots Injury Report Week 14' (Tue 12/8 5:45 PM CT)",
-     "pulled_at": "Wed 12/9 6:45 PM PT"
+     "note": "Excused Tue for Haloti Ngata's funeral; no injury. Not on inactive list.",
+     "source": "Official inactives - Vikings list as embedded on patriots.com 'Week 14 Inactives: Vikings at Patriots' (posted 12/10 ~3:45 PM PT); vikings.com page unreachable",
+     "pulled_at": "Thu 12/10 3:58 PM PT"
     },
     {
      "team": "MIN",
@@ -364,11 +352,11 @@
      "practice": "Mon LP · Tue FP · Wed FP",
      "estimated": true,
      "status": "none",
-     "play_pct": 97,
+     "play_pct": 100,
      "type": "injury",
-     "note": "Thumb.",
-     "source": "NFL.com official injury report, Week 14 (pulled Wed 12/9 ~4:48 PM PT); minnesotasportsfan.com final Vikings report (Wed 12/9 3:02 PM PT); vikings.com 'Patriots Injury Report Week 14' (Tue 12/8 5:45 PM CT)",
-     "pulled_at": "Wed 12/9 6:45 PM PT"
+     "note": "Thumb. Not on inactive list.",
+     "source": "Official inactives - Vikings list as embedded on patriots.com 'Week 14 Inactives: Vikings at Patriots' (posted 12/10 ~3:45 PM PT); vikings.com page unreachable",
+     "pulled_at": "Thu 12/10 3:58 PM PT"
     },
     {
      "team": "MIN",
@@ -377,11 +365,11 @@
      "practice": "Mon LP · Tue FP · Wed FP",
      "estimated": true,
      "status": "none",
-     "play_pct": 97,
+     "play_pct": 100,
      "type": "injury",
-     "note": "Shoulder.",
-     "source": "NFL.com official injury report, Week 14 (pulled Wed 12/9 ~4:48 PM PT); minnesotasportsfan.com final Vikings report (Wed 12/9 3:02 PM PT); vikings.com 'Patriots Injury Report Week 14' (Tue 12/8 5:45 PM CT)",
-     "pulled_at": "Wed 12/9 6:45 PM PT"
+     "note": "Shoulder. Not on inactive list.",
+     "source": "Official inactives - Vikings list as embedded on patriots.com 'Week 14 Inactives: Vikings at Patriots' (posted 12/10 ~3:45 PM PT); vikings.com page unreachable",
+     "pulled_at": "Thu 12/10 3:58 PM PT"
     },
     {
      "team": "MIN",
@@ -390,11 +378,11 @@
      "practice": "Mon LP · Tue FP · Wed FP",
      "estimated": true,
      "status": "none",
-     "play_pct": 97,
+     "play_pct": 100,
      "type": "injury",
-     "note": "Shoulder.",
-     "source": "NFL.com official injury report, Week 14 (pulled Wed 12/9 ~4:48 PM PT); minnesotasportsfan.com final Vikings report (Wed 12/9 3:02 PM PT); vikings.com 'Patriots Injury Report Week 14' (Tue 12/8 5:45 PM CT)",
-     "pulled_at": "Wed 12/9 6:45 PM PT"
+     "note": "Shoulder. Not on inactive list.",
+     "source": "Official inactives - Vikings list as embedded on patriots.com 'Week 14 Inactives: Vikings at Patriots' (posted 12/10 ~3:45 PM PT); vikings.com page unreachable",
+     "pulled_at": "Thu 12/10 3:58 PM PT"
     },
     {
      "team": "MIN",
@@ -403,11 +391,11 @@
      "practice": "Mon LP · Tue FP · Wed FP",
      "estimated": true,
      "status": "none",
-     "play_pct": 97,
+     "play_pct": 100,
      "type": "injury",
-     "note": "Knee.",
-     "source": "NFL.com official injury report, Week 14 (pulled Wed 12/9 ~4:48 PM PT); minnesotasportsfan.com final Vikings report (Wed 12/9 3:02 PM PT); vikings.com 'Patriots Injury Report Week 14' (Tue 12/8 5:45 PM CT)",
-     "pulled_at": "Wed 12/9 6:45 PM PT"
+     "note": "Knee. Not on inactive list.",
+     "source": "Official inactives - Vikings list as embedded on patriots.com 'Week 14 Inactives: Vikings at Patriots' (posted 12/10 ~3:45 PM PT); vikings.com page unreachable",
+     "pulled_at": "Thu 12/10 3:58 PM PT"
     },
     {
      "team": "MIN",
@@ -434,8 +422,113 @@
      "note": "Biceps; IR since 9/29.",
      "source": "espn.com/nfl/injuries",
      "pulled_at": "Wed 12/9 6:45 PM PT"
+    },
+    {
+     "team": "NE",
+     "player": "Kyle Williams",
+     "pos": "WR",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "Healthy inactive.",
+     "source": "Official inactives via patriots.com 'Week 14 Inactives: Vikings at Patriots' + 'Inactives Analysis' (posted 12/10 ~3:45 PM PT)",
+     "pulled_at": "Thu 12/10 3:58 PM PT"
+    },
+    {
+     "team": "NE",
+     "player": "Eric Gregory",
+     "pos": "DT",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "",
+     "note": "Elevated from practice squad (insurance for Barmore), then inactive.",
+     "source": "Official inactives via patriots.com 'Week 14 Inactives: Vikings at Patriots' + 'Inactives Analysis' (posted 12/10 ~3:45 PM PT)",
+     "pulled_at": "Thu 12/10 3:58 PM PT"
+    },
+    {
+     "team": "NE",
+     "player": "Channing Canada",
+     "pos": "CB",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "",
+     "note": "Inactive; no reason given (no injury status this week).",
+     "source": "Official inactives via patriots.com 'Week 14 Inactives: Vikings at Patriots' + 'Inactives Analysis' (posted 12/10 ~3:45 PM PT)",
+     "pulled_at": "Thu 12/10 3:58 PM PT"
+    },
+    {
+     "team": "NE",
+     "player": "Marcus Bryant",
+     "pos": "T",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "",
+     "note": "Inactive; no reason given (no injury status this week).",
+     "source": "Official inactives via patriots.com 'Week 14 Inactives: Vikings at Patriots' + 'Inactives Analysis' (posted 12/10 ~3:45 PM PT)",
+     "pulled_at": "Thu 12/10 3:58 PM PT"
+    },
+    {
+     "team": "NE",
+     "player": "Dametrious Crownover",
+     "pos": "T",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "",
+     "note": "Inactive; no reason given (no injury status this week).",
+     "source": "Official inactives via patriots.com 'Week 14 Inactives: Vikings at Patriots' + 'Inactives Analysis' (posted 12/10 ~3:45 PM PT)",
+     "pulled_at": "Thu 12/10 3:58 PM PT"
+    },
+    {
+     "team": "MIN",
+     "player": "Jakobe Thomas",
+     "pos": "S",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "",
+     "note": "Inactive; reason not given, was not on the week's injury report.",
+     "source": "Official inactives - Vikings list as embedded on patriots.com 'Week 14 Inactives: Vikings at Patriots' (posted 12/10 ~3:45 PM PT); vikings.com page unreachable",
+     "pulled_at": "Thu 12/10 3:58 PM PT"
+    },
+    {
+     "team": "MIN",
+     "player": "Carson Wentz",
+     "pos": "QB",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "",
+     "note": "Inactive; reason not given, was not on the week's injury report.",
+     "source": "Official inactives - Vikings list as embedded on patriots.com 'Week 14 Inactives: Vikings at Patriots' (posted 12/10 ~3:45 PM PT); vikings.com page unreachable",
+     "pulled_at": "Thu 12/10 3:58 PM PT"
+    },
+    {
+     "team": "MIN",
+     "player": "Max Brosmer",
+     "pos": "QB",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "",
+     "note": "Inactive; reason not given, was not on the week's injury report.",
+     "source": "Official inactives - Vikings list as embedded on patriots.com 'Week 14 Inactives: Vikings at Patriots' (posted 12/10 ~3:45 PM PT); vikings.com page unreachable",
+     "pulled_at": "Thu 12/10 3:58 PM PT"
     }
-   ]
+   ],
+   "pulled_iso": "2026-12-10T23:58:00Z"
   },
   {
    "espn_event_id": "",
