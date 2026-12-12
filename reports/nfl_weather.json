@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T16:00:24Z",
- "updated_pt": "Sat 12/12 8:00 AM PT",
+ "updated": "2026-12-12T17:04:26Z",
+ "updated_pt": "Sat 12/12 9:04 AM PT",
  "note": "Weather layer for the ZAYS MOTION PLAYS Sports tab. Built by weather/build_weather.py (GitHub Action). Fresh NWS + Open-Meteo pulls; never cached weather.",
  "columns": "Kickoff (PT) | Stadium | Roof | Wind (sustained / gust / direction) | Temp / Feels | Precip | Tags | Confidence | Total (open → now) | Source | Updated",
  "errors": [],
@@ -447,14 +447,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Sat 12/12 8:00 AM PT",
-   "pulled_at_iso": "2026-12-12T16:00:24Z",
+   "pulled_at": "Sat 12/12 9:04 AM PT",
+   "pulled_at_iso": "2026-12-12T17:04:26Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/13 10:00 AM PT | Ford Field | INDOOR – weather N/A | — | — | — | INDOOR | HIGH | 47.5 → 53.5 | — | Sat 12/12 8:00 AM PT"
+   "card": "Sun 12/13 10:00 AM PT | Ford Field | INDOOR – weather N/A | — | — | — | INDOOR | HIGH | 47.5 → 53.5 | — | Sat 12/12 9:04 AM PT"
   },
   {
    "espn_event_id": "401873111",
@@ -472,8 +472,8 @@
     "open": 46.5,
     "open_source": "ESPN",
     "first_seen": 44.5,
-    "prev": 40.5,
-    "now": 41.5,
+    "prev": 41.5,
+    "now": 40.5,
     "spread": "CHI -15.5",
     "book": "Draft Kings",
     "history": [
@@ -504,6 +504,10 @@
      {
       "t": "2026-12-12T15:00:40Z",
       "total": 41.5
+     },
+     {
+      "t": "2026-12-12T17:04:26Z",
+      "total": 40.5
      }
     ]
    },
@@ -643,13 +647,13 @@
    "pulled_at_iso": "2026-12-12T12:04:37Z",
    "error": null,
    "weather_game": true,
-   "edge_rerun_needed": false,
+   "edge_rerun_needed": true,
    "odds_display": {
-    "now": "O/U 41.5",
-    "before": "O/U 40.5",
+    "now": "O/U 40.5",
+    "before": "O/U 41.5",
     "changed": true
    },
-   "card": "Sun 12/13 10:00 AM PT | Hard Rock Stadium | OPEN-AIR | 18 mph (peak 20) / gust 31 / E | 80°F / 83°F | 35% rain 0.02\" | WINDY GUSTY PRICED IN | HIGH | 46.5 → 41.5 | NWS + Open-Meteo | Sat 12/12 4:04 AM PT"
+   "card": "Sun 12/13 10:00 AM PT | Hard Rock Stadium | OPEN-AIR | 18 mph (peak 20) / gust 31 / E | 80°F / 83°F | 35% rain 0.02\" | WINDY GUSTY PRICED IN | HIGH | 46.5 → 40.5 | NWS + Open-Meteo | Sat 12/12 4:04 AM PT"
   },
   {
    "espn_event_id": "401873112",
@@ -1580,14 +1584,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Sat 12/12 8:00 AM PT",
-   "pulled_at_iso": "2026-12-12T16:00:24Z",
+   "pulled_at": "Sat 12/12 9:04 AM PT",
+   "pulled_at_iso": "2026-12-12T17:04:26Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/13 1:05 PM PT | Allegiant Stadium | INDOOR – weather N/A | — | — | — | INDOOR | HIGH | 43.5 → 43.5 | — | Sat 12/12 8:00 AM PT"
+   "card": "Sun 12/13 1:05 PM PT | Allegiant Stadium | INDOOR – weather N/A | — | — | — | INDOOR | HIGH | 43.5 → 43.5 | — | Sat 12/12 9:04 AM PT"
   },
   {
    "espn_event_id": "401873120",
@@ -1774,8 +1778,8 @@
     "open": 45.5,
     "open_source": "ESPN",
     "first_seen": 41.5,
-    "prev": 39.5,
-    "now": 40.5,
+    "prev": 40.5,
+    "now": 39.5,
     "spread": "SEA -9.5",
     "book": "Draft Kings",
     "history": [
@@ -1806,6 +1810,10 @@
      {
       "t": "2026-12-12T16:00:24Z",
       "total": 40.5
+     },
+     {
+      "t": "2026-12-12T17:04:26Z",
+      "total": 39.5
      }
     ]
    },
@@ -1945,7 +1953,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/13 1:25 PM PT | Lumen Field | OPEN-AIR | 4 mph (peak 5) / gust 8 / S | 47°F / 45°F | 66% rain 0.05\" | CALM | HIGH | 45.5 → 40.5 | NWS + Open-Meteo | Sat 12/12 4:04 AM PT"
+   "card": "Sun 12/13 1:25 PM PT | Lumen Field | OPEN-AIR | 4 mph (peak 5) / gust 8 / S | 47°F / 45°F | 66% rain 0.05\" | CALM | HIGH | 45.5 → 39.5 | NWS + Open-Meteo | Sat 12/12 4:04 AM PT"
   },
   {
    "espn_event_id": "401873122",
@@ -2136,8 +2144,8 @@
     "open": 44.5,
     "open_source": "ESPN",
     "first_seen": 40.5,
-    "prev": 39.5,
-    "now": 38.5,
+    "prev": 38.5,
+    "now": 37.5,
     "spread": "JAX -6.5",
     "book": "Draft Kings",
     "history": [
@@ -2168,6 +2176,10 @@
      {
       "t": "2026-12-09T17:26:43Z",
       "total": 38.5
+     },
+     {
+      "t": "2026-12-12T17:04:26Z",
+      "total": 37.5
      }
     ]
    },
@@ -2307,13 +2319,13 @@
    "pulled_at_iso": "2026-12-12T12:04:37Z",
    "error": null,
    "weather_game": true,
-   "edge_rerun_needed": false,
+   "edge_rerun_needed": true,
    "odds_display": {
-    "now": "O/U 38.5",
-    "before": "O/U 39.5",
+    "now": "O/U 37.5",
+    "before": "O/U 38.5",
     "changed": true
    },
-   "card": "Mon 12/14 5:15 PM PT | EverBank Stadium | OPEN-AIR | 9 mph (peak 10) / gust 16 / S | 66°F / 65°F | 93% rain 0.59\" | CALM WET PRICED IN | MEDIUM | 44.5 → 38.5 | NWS + Open-Meteo | Sat 12/12 4:04 AM PT"
+   "card": "Mon 12/14 5:15 PM PT | EverBank Stadium | OPEN-AIR | 9 mph (peak 10) / gust 16 / S | 66°F / 65°F | 93% rain 0.59\" | CALM WET PRICED IN | MEDIUM | 44.5 → 37.5 | NWS + Open-Meteo | Sat 12/12 4:04 AM PT"
   },
   {
    "espn_event_id": "401873124",
@@ -2347,14 +2359,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Sat 12/12 8:00 AM PT",
-   "pulled_at_iso": "2026-12-12T16:00:24Z",
+   "pulled_at": "Sat 12/12 9:04 AM PT",
+   "pulled_at_iso": "2026-12-12T17:04:26Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Thu 12/17 5:15 PM PT | SoFi Stadium | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 47.5 → 46.5 | — | Sat 12/12 8:00 AM PT"
+   "card": "Thu 12/17 5:15 PM PT | SoFi Stadium | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 47.5 → 46.5 | — | Sat 12/12 9:04 AM PT"
   },
   {
    "espn_event_id": "401873125",
@@ -2374,7 +2386,7 @@
     "first_seen": 40.5,
     "prev": null,
     "now": 40.5,
-    "spread": "SEA -7.5",
+    "spread": "SEA -7",
     "book": "Draft Kings",
     "history": [
      {
@@ -2459,12 +2471,8 @@
    "pulled_at_iso": "2026-12-12T16:00:24Z",
    "error": null,
    "weather_game": false,
-   "edge_rerun_needed": true,
-   "odds_display": {
-    "now": "O/U 40.5",
-    "before": "O/U 43.5",
-    "changed": true
-   },
+   "edge_rerun_needed": false,
+   "odds_display": null,
    "card": "Sat 12/19 2:00 PM PT | Lincoln Financial Field | OPEN-AIR | 5 mph (peak 5) / gust 11 / S | 42°F / 34°F | 4% none | CALM | LOW | 43.5 → 40.5 | Open-Meteo | Sat 12/12 8:00 AM PT"
   },
   {
@@ -2571,12 +2579,8 @@
    "pulled_at_iso": "2026-12-12T16:00:24Z",
    "error": null,
    "weather_game": false,
-   "edge_rerun_needed": true,
-   "odds_display": {
-    "now": "O/U 52.5",
-    "before": "O/U 51.5",
-    "changed": true
-   },
+   "edge_rerun_needed": false,
+   "odds_display": null,
    "card": "Sat 12/19 5:20 PM PT | Highmark Stadium | OPEN-AIR | 9 mph (peak 10) / gust 28 / SSE | 34°F / 26°F | 11% snow 0.08\" (snow 0.17\") | CALM GUSTY | LOW | 51.5 → 52.5 | Open-Meteo | Sat 12/12 8:00 AM PT"
   }
  ]
