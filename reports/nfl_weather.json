@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T05:58:41Z",
- "updated_pt": "Sat 12/12 9:58 PM PT",
+ "updated": "2026-12-13T07:55:16Z",
+ "updated_pt": "Sat 12/12 11:55 PM PT",
  "note": "Weather layer for the ZAYS MOTION PLAYS Sports tab. Built by weather/build_weather.py (GitHub Action). Fresh NWS + Open-Meteo pulls; never cached weather.",
  "columns": "Kickoff (PT) | Stadium | Roof | Wind (sustained / gust / direction) | Temp / Feels | Precip | Tags | Confidence | Total (open → now) | Source | Updated",
  "errors": [],
@@ -451,14 +451,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Sat 12/12 9:58 PM PT",
-   "pulled_at_iso": "2026-12-13T05:58:41Z",
+   "pulled_at": "Sat 12/12 11:55 PM PT",
+   "pulled_at_iso": "2026-12-13T07:55:16Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/13 10:00 AM PT | Ford Field | INDOOR – weather N/A | — | — | — | INDOOR | HIGH | 47.5 → 53.5 | — | Sat 12/12 9:58 PM PT"
+   "card": "Sun 12/13 10:00 AM PT | Ford Field | INDOOR – weather N/A | — | — | — | INDOOR | HIGH | 47.5 → 53.5 | — | Sat 12/12 11:55 PM PT"
   },
   {
    "espn_event_id": "401873111",
@@ -679,8 +679,8 @@
     "open": 40.5,
     "open_source": "ESPN",
     "first_seen": 42.5,
-    "prev": 43.5,
-    "now": 42.5,
+    "prev": 42.5,
+    "now": 43.5,
     "spread": "DEN -3",
     "book": "DraftKings",
     "history": [
@@ -711,6 +711,10 @@
      {
       "t": "2026-12-13T01:38:53Z",
       "total": 42.5
+     },
+     {
+      "t": "2026-12-13T07:55:16Z",
+      "total": 43.5
      }
     ]
    },
@@ -850,7 +854,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/13 10:00 AM PT | MetLife Stadium | OPEN-AIR | 8 mph (peak 9) / gust 16 / S | 54°F / 54°F | 2% none | CALM | HIGH | 40.5 → 42.5 | NWS + Open-Meteo | Sat 12/12 9:58 PM PT"
+   "card": "Sun 12/13 10:00 AM PT | MetLife Stadium | OPEN-AIR | 8 mph (peak 9) / gust 16 / S | 54°F / 54°F | 2% none | CALM | HIGH | 40.5 → 43.5 | NWS + Open-Meteo | Sat 12/12 9:58 PM PT"
   },
   {
    "espn_event_id": "401873114",
@@ -870,7 +874,7 @@
     "first_seen": 42.5,
     "prev": 41.5,
     "now": 42.5,
-    "spread": "PHI -3",
+    "spread": "PHI -2.5",
     "book": "DraftKings",
     "history": [
      {
@@ -1608,14 +1612,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Sat 12/12 9:58 PM PT",
-   "pulled_at_iso": "2026-12-13T05:58:41Z",
+   "pulled_at": "Sat 12/12 11:55 PM PT",
+   "pulled_at_iso": "2026-12-13T07:55:16Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/13 1:05 PM PT | Allegiant Stadium | INDOOR – weather N/A | — | — | — | INDOOR | HIGH | 43.5 → 43.5 | — | Sat 12/12 9:58 PM PT"
+   "card": "Sun 12/13 1:05 PM PT | Allegiant Stadium | INDOOR – weather N/A | — | — | — | INDOOR | HIGH | 43.5 → 43.5 | — | Sat 12/12 11:55 PM PT"
   },
   {
    "espn_event_id": "401873120",
@@ -2343,7 +2347,7 @@
    "pulled_at_iso": "2026-12-13T05:58:41Z",
    "error": null,
    "weather_game": true,
-   "edge_rerun_needed": true,
+   "edge_rerun_needed": false,
    "odds_display": {
     "now": "O/U 37.5",
     "before": "O/U 38.5",
@@ -2383,14 +2387,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Sat 12/12 9:58 PM PT",
-   "pulled_at_iso": "2026-12-13T05:58:41Z",
+   "pulled_at": "Sat 12/12 11:55 PM PT",
+   "pulled_at_iso": "2026-12-13T07:55:16Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Thu 12/17 5:15 PM PT | SoFi Stadium | INDOOR – weather N/A | — | — | — | INDOOR | MEDIUM | 47.5 → 46.5 | — | Sat 12/12 9:58 PM PT"
+   "card": "Thu 12/17 5:15 PM PT | SoFi Stadium | INDOOR – weather N/A | — | — | — | INDOOR | MEDIUM | 47.5 → 46.5 | — | Sat 12/12 11:55 PM PT"
   },
   {
    "espn_event_id": "401873125",
@@ -2603,12 +2607,8 @@
    "pulled_at_iso": "2026-12-13T05:58:41Z",
    "error": null,
    "weather_game": false,
-   "edge_rerun_needed": true,
-   "odds_display": {
-    "now": "O/U 52.5",
-    "before": "O/U 51.5",
-    "changed": true
-   },
+   "edge_rerun_needed": false,
+   "odds_display": null,
    "card": "Sat 12/19 5:20 PM PT | Highmark Stadium | OPEN-AIR | 2 mph (peak 3) / gust 3 / SSW | 27°F / 20°F | 11% none | CALM COLD | LOW | 51.5 → 52.5 | Open-Meteo | Sat 12/12 9:58 PM PT"
   }
  ]
