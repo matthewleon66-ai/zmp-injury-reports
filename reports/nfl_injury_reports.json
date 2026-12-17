@@ -1,602 +1,2600 @@
 {
- "updated": "2026-12-15T00:05:00Z",
+ "updated": "2026-12-16T19:05:00-08:00",
  "reports": [
   {
-   "espn_event_id": "",
-   "away": "PIT",
-   "home": "JAX",
-   "kickoff": "2026-12-15T01:15:00Z",
-   "week": 14,
-   "pulled_at": "Mon 12/14 4:05 PM PT",
+   "espn_event_id": "401873124",
+   "away": "SF",
+   "home": "LAC",
+   "kickoff": "2026-12-18T01:15:00Z",
+   "week": 15,
+   "pulled_at": "Wed 12/16 7:05 PM PT",
+   "pulled_iso": "2026-12-16T19:05:00-08:00",
    "sources_checked": [
-    "RotoWire PIT@JAX odds/game page (read Mon 12/14 ~4:00 PM PT) - JAX inactives block; Tuten 'listed as active' (Dec 14, citing Jaguars X); PIT inactives 'None reported yet'",
-    "Yahoo/PFT 'Steelers elevate LB Jacoby Windmon for Monday night vs. Jaguars' (Mon 12/14 2:13 PM PT)",
-    "Steelers Depot 'Week Fourteen Projected Inactive List' (Mon 12/14 1:31 PM PT) - PROJECTION: Allar, Sawyer, Echols, Heidenreich, Wetjen, Otomewo; Dowdle 'should play'",
-    "Steelers Now gameday page (Mon 12/14 12:21 PM PT) - Sawyer/Echols/Kent won't dress, Dowdle Q; PIT +5.5, 37.5, +225/-275",
-    "Black and Teal gameday (Mon 12/14 7:15 AM PT) - JAX inactives not yet posted at time of writing",
-    "USA Today via Yahoo 'Bhayshul Tuten likely to play Monday' (Sun 12/13 10:45 AM PT); Particle/SI citing Mike Garafolo Sun: Tuten likely to play",
-    "SportsBettingDime 'FINAL Steelers vs Jaguars injury reports' (Mon 12/14 11:26 AM PT)",
-    "theScore 'NFL Week 14 inactives' roundup (no PIT/JAX list)",
-    "Stat Sniper PIT@JAX odds table (12 books, no timestamp, read Mon ~3:55 PM PT)",
-    "CBS Sports gametracker (copy Mon 12/14 9:11 AM PT) - JAC -6, O/U 37.5, PIT +231 / JAC -286",
-    "Covers picks page (updated Sun 12/13 6:35 PM PT) - JAX -6.5 / 38.5 / -295/+240",
-    "OddsIndex preview (Mon 12/14 1:05 AM PT) - JAX -6.5, PIT +6.5 (-112), U37.5 (-114)",
-    "Searches Mon 12/14 3:55-4:05 PM PT for official PIT/JAX inactives (JaguarsPR/Steelers X, team sites, insiders)"
+    "NFL.com Week 15 injury report article",
+    "SportsGamblingPodcast Week 15 injury report (12/16)",
+    "SI 49ers-Chargers betting preview (12/14)",
+    "Lines: SI/DraftKings opening (12/14) vs VegasInsider current table (upd 12/16)"
    ],
    "sources_unreachable": [
-    "Official PIT inactives not found anywhere by 4:05 PM PT (RotoWire 'None reported yet'; no steelers.com/X post surfaced)",
-    "JAX inactives seen only via RotoWire (aggregator); JaguarsPR X post for Week 14 not directly reachable",
-    "legionreport.com inactives page - blocked (robots)",
-    "actionnetwork.com MNF page - fetch failed",
-    "No ESPN event id found"
+    "Practice participation (Mon/Tue/Wed DNP/LP/FP) for SF and LAC not found in sources pulled — play % only where an expert lean exists",
+    "nfl.com/injuries official team-by-team page (not pulled directly this run)",
+    "espn.com/nfl/injuries (not pulled this run)",
+    "RotoWire NFL injury report (not pulled this run)"
    ],
-   "line_before": "JAX -6.5 (-112 to -115) / O/U 37.5 (Covers 38.5), ML JAX -295 to -310 / PIT +240 to +250 (Sun 12/13 AM)",
-   "line_now": "JAX -5.5 at most books (DK, FD, MGM, Caesars, Circa, Fanatics, Bovada), -6 at bet365/BetRivers/BetOnline / O/U 37.5 everywhere; ML JAX -250 to -286 / PIT +210 to +230 (Stat Sniper, read Mon ~3:55 PM PT; Steelers Now 12:21 PM PT: PIT +5.5, 37.5, +225/-275)",
-   "line_moved_on_news": "Spread came down ~1 point (JAX -6.5 -> -5.5/-6) between Sunday and Monday afternoon with the total flat at 37.5; no source ties it to a specific injury - it fits Tuten reports being priced in less than PIT money/Dowdle 'should play' talk, but that's unconfirmed.",
+   "line_before": "SF -12.5 / O/U 47.5 (DK open, Mon 12/14)",
+   "line_now": "SF -10.5 / O/U 50.5 (VegasInsider, 12/16)",
+   "line_moved_on_news": "Moved ~2 pts toward LAC and total up 3; no single injury report tied to it in sources pulled — possibly Chargers QB news (NFL.com headline asks if Herbert is 'back in time'), unconfirmed.",
    "top3": [
     {
-     "player": "Rico Dowdle",
-     "team": "PIT",
-     "why": "QUESTIONABLE (illness) - PIT inactives not yet seen at 4:05 PM PT. Projected active by Steelers Depot. Jaylen Warren leads if he sits; small RB drop-off."
+     "player": "Justin Herbert",
+     "team": "LAC",
+     "why": "NFL.com headline implies he is returning from injury; not on Wednesday's game-status list pulled → expected to play, but unconfirmed. Biggest swing for spread and total."
+    },
+    {
+     "player": "Derwin James Jr.",
+     "team": "LAC",
+     "why": "Questionable (hamstring); LAC's best defensive player vs. a 12-1 offense."
+    },
+    {
+     "player": "Deommodore Lenoir",
+     "team": "SF",
+     "why": "Out (knee); starting CB missing helps LAC pass game/total."
+    }
+   ],
+   "clusters": [
+    "LAC LB: Daiyan Henley Out + Derwin James (S/LB hybrid) Questionable"
+   ],
+   "replacements": [
+    {
+     "out": "Deommodore Lenoir (SF CB)",
+     "replacement": "next CB on SF depth chart (not confirmed in sources)",
+     "dropoff": "moderate"
+    },
+    {
+     "out": "Kimani Vidal (LAC RB)",
+     "replacement": "LAC backup RBs (not confirmed)",
+     "dropoff": "small-moderate"
+    }
+   ],
+   "conflicts": [
+    "NFL.com lists WR Mike Evans (Achilles) under the 49ers; other pages put Evans on Tampa Bay — kept as NFL.com shows it, attribution unverified.",
+    "SI preview (12/14) said 49ers 'no major injuries' and listed Henley/Vidal/Harris/Harkey questionable; NFL.com's later Wednesday statuses (Henley, Vidal Out) win."
+   ],
+   "unknowns": [
+    {
+     "what": "Herbert's status/role confirmed",
+     "known_by": "Thu 12/17 ~3:45 PM PT (inactives)"
+    },
+    {
+     "what": "Status of Questionables (James, Samuel, Evans, Puni, Greenlaw, Harris, Burke)",
+     "known_by": "Thu 12/17 ~3:45 PM PT (inactives)"
+    }
+   ],
+   "players": [
+    {
+     "team": "SF",
+     "player": "Deommodore Lenoir",
+     "pos": "CB",
+     "practice": "Wed status report",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "injury",
+     "note": "knee",
+     "source": "NFL.com Week 15 injury report article",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "SF",
+     "player": "Mike Evans",
+     "pos": "WR",
+     "practice": "Wed status report",
+     "estimated": false,
+     "status": "Questionable",
+     "play_pct": 70,
+     "type": "injury",
+     "note": "Achilles; SGP expects him to play. Team attribution per NFL.com, unverified.",
+     "source": "NFL.com Week 15 injury report article",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "SF",
+     "player": "Deebo Samuel Sr.",
+     "pos": "WR",
+     "practice": "Wed status report",
+     "estimated": false,
+     "status": "Questionable",
+     "play_pct": 70,
+     "type": "injury",
+     "note": "shoulder; SGP expects him to play",
+     "source": "NFL.com Week 15 injury report article",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "SF",
+     "player": "Dominick Puni",
+     "pos": "OG",
+     "practice": "Wed status report",
+     "estimated": false,
+     "status": "Questionable",
+     "play_pct": null,
+     "type": "injury",
+     "note": "knee; no practice detail found",
+     "source": "NFL.com Week 15 injury report article",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "SF",
+     "player": "Dre Greenlaw",
+     "pos": "LB",
+     "practice": "Wed status report",
+     "estimated": false,
+     "status": "Questionable",
+     "play_pct": null,
+     "type": "injury",
+     "note": "neck; no practice detail found",
+     "source": "NFL.com Week 15 injury report article",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "LAC",
+     "player": "Kimani Vidal",
+     "pos": "RB",
+     "practice": "Wed status report",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "injury",
+     "note": "knee",
+     "source": "NFL.com Week 15 injury report article",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "LAC",
+     "player": "Daiyan Henley",
+     "pos": "LB",
+     "practice": "Wed status report",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "injury",
+     "note": "knee",
+     "source": "NFL.com Week 15 injury report article",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "LAC",
+     "player": "Tre' Harris",
+     "pos": "WR",
+     "practice": "Wed status report",
+     "estimated": false,
+     "status": "Questionable",
+     "play_pct": null,
+     "type": "injury",
+     "note": "back",
+     "source": "NFL.com Week 15 injury report article",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "LAC",
+     "player": "Travis Burke",
+     "pos": "OT",
+     "practice": "Wed status report",
+     "estimated": false,
+     "status": "Questionable",
+     "play_pct": null,
+     "type": "injury",
+     "note": "shoulder",
+     "source": "NFL.com Week 15 injury report article",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "LAC",
+     "player": "Derwin James Jr.",
+     "pos": "S",
+     "practice": "Wed status report",
+     "estimated": false,
+     "status": "Questionable",
+     "play_pct": null,
+     "type": "injury",
+     "note": "hamstring",
+     "source": "NFL.com Week 15 injury report article",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    }
+   ]
+  },
+  {
+   "espn_event_id": "401873125",
+   "away": "SEA",
+   "home": "PHI",
+   "kickoff": "2026-12-19T22:00:00Z",
+   "week": 15,
+   "pulled_at": "Wed 12/16 7:05 PM PT",
+   "pulled_iso": "2026-12-16T19:05:00-08:00",
+   "sources_checked": [
+    "sicscore.com Week 15 injury report (upd 12/16)",
+    "SportsGamblingPodcast Week 15 injury report (12/16)",
+    "Yahoo Sports NFL live blog (12/14-12/15)",
+    "Lines: SI/DraftKings opening (12/14) vs VegasInsider current table (upd 12/16)"
+   ],
+   "sources_unreachable": [
+    "nfl.com/injuries official team-by-team page (not pulled directly this run)",
+    "espn.com/nfl/injuries (not pulled this run)",
+    "RotoWire NFL injury report (not pulled this run)"
+   ],
+   "line_before": "SEA -9.5 / O/U 39.5 (DK open, 12/14)",
+   "line_now": "SEA -11.5 / O/U 39.5 (VegasInsider, 12/16)",
+   "line_moved_on_news": "Moved 2 toward SEA; consistent with Hurts (blood clots, season over) and Greenard to IR, news from 12/14-12/15.",
+   "top3": [
+    {
+     "player": "Jalen Hurts",
+     "team": "PHI",
+     "why": "Out for season (blood clots); Joe Milton starts — main reason PHI is a big home dog."
+    },
+    {
+     "player": "Quenton Nelson",
+     "team": "SEA",
+     "why": "DNP Wed (knee); loss would weaken SEA run game."
+    },
+    {
+     "player": "Jonathan Greenard",
+     "team": "PHI",
+     "why": "IR, season-ending ankle surgery — PHI pass rush down another edge."
+    }
+   ],
+   "clusters": [
+    "PHI EDGE: Jonathan Greenard (IR) + Jalyx Hunt (IR)"
+   ],
+   "replacements": [
+    {
+     "out": "Jalen Hurts (PHI QB)",
+     "replacement": "Joe Milton",
+     "dropoff": "large"
+    },
+    {
+     "out": "Jonathan Greenard (PHI EDGE)",
+     "replacement": "PHI rotation edges",
+     "dropoff": "moderate"
+    }
+   ],
+   "conflicts": [
+    "Seahawks' Tuesday report was estimated; Wednesday actual practice used."
+   ],
+   "unknowns": [
+    {
+     "what": "Quenton Nelson / Demarcus Lawrence availability",
+     "known_by": "Thu 12/17 ~1 PM PT (Sat game: final statuses Thu)"
+    },
+    {
+     "what": "Goedert game status",
+     "known_by": "Thu 12/17 ~1 PM PT"
+    }
+   ],
+   "players": [
+    {
+     "team": "PHI",
+     "player": "Jalen Hurts",
+     "pos": "QB",
+     "practice": "n/a",
+     "estimated": false,
+     "status": "IR",
+     "play_pct": 0,
+     "type": "injury",
+     "note": "blood clots; out rest of 2026 season. Joe Milton remains starter (Yahoo 12/15).",
+     "source": "Yahoo Sports NFL live blog (12/14-12/15)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "PHI",
+     "player": "Jonathan Greenard",
+     "pos": "EDGE",
+     "practice": "n/a",
+     "estimated": false,
+     "status": "IR",
+     "play_pct": 0,
+     "type": "injury",
+     "note": "ankle surgery, placed on IR Tue 12/15",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "PHI",
+     "player": "Jalyx Hunt",
+     "pos": "EDGE",
+     "practice": "n/a",
+     "estimated": false,
+     "status": "IR",
+     "play_pct": 0,
+     "type": "injury",
+     "note": "hand; misses remaining 4 games",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "PHI",
+     "player": "Dallas Goedert",
+     "pos": "TE",
+     "practice": "Tue LP · Wed LP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "shoulder; missed last 2 games; trending toward playing",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "SEA",
+     "player": "Quenton Nelson",
+     "pos": "OL",
+     "practice": "Tue DNP (est) · Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "knee; Saturday availability uncertain",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "SEA",
+     "player": "Demarcus Lawrence",
+     "pos": "DE",
+     "practice": "Tue DNP (est) · Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "shoulder",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "SEA",
+     "player": "Rashid Shaheed",
+     "pos": "WR",
+     "practice": "Tue DNP (est) · Wed FP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "ankle; on track to play",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "SEA",
+     "player": "Zach Charbonnet",
+     "pos": "RB",
+     "practice": "Wed LP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "rest",
+     "note": "non-injury rest",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "SEA",
+     "player": "Jaxon Smith-Njigba",
+     "pos": "WR",
+     "practice": "Tue DNP (est) · Wed FP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "rest",
+     "note": "non-injury rest",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "SEA",
+     "player": "Ernest Jones",
+     "pos": "LB",
+     "practice": "Tue LP (est) · Wed FP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "rest",
+     "note": "non-injury rest",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    }
+   ]
+  },
+  {
+   "espn_event_id": "401873126",
+   "away": "CHI",
+   "home": "BUF",
+   "kickoff": "2026-12-20T01:20:00Z",
+   "week": 15,
+   "pulled_at": "Wed 12/16 7:05 PM PT",
+   "pulled_iso": "2026-12-16T19:05:00-08:00",
+   "sources_checked": [
+    "sicscore.com Week 15 injury report (upd 12/16)",
+    "SportsGamblingPodcast Week 15 injury report (12/16)",
+    "Yahoo Sports NFL live blog (12/14-12/15)",
+    "Lines: SI/DraftKings opening (12/14) vs VegasInsider current table (upd 12/16)"
+   ],
+   "sources_unreachable": [
+    "nfl.com/injuries official team-by-team page (not pulled directly this run)",
+    "espn.com/nfl/injuries (not pulled this run)",
+    "RotoWire NFL injury report (not pulled this run)"
+   ],
+   "line_before": "BUF -2.5 / O/U 52.5 (DK open, 12/14)",
+   "line_now": "BUF -3 / O/U 56.5 (VegasInsider, 12/16)",
+   "line_moved_on_news": "Total up 4; not clearly injury-driven (Swift back at full practice is the only notable news).",
+   "top3": [
+    {
+     "player": "Colston Loveland",
+     "team": "CHI",
+     "why": "TE not practicing (MCL); likely misses 3rd straight game."
+    },
+    {
+     "player": "D'Andre Swift",
+     "team": "CHI",
+     "why": "Full practice Wed; returning RB boosts CHI run game."
+    },
+    {
+     "player": "Greg Rousseau",
+     "team": "BUF",
+     "why": "LP Wed (knee) after missing Week 14; BUF pass rush."
+    }
+   ],
+   "clusters": [],
+   "replacements": [
+    {
+     "out": "Colston Loveland (CHI TE)",
+     "replacement": "CHI backup TEs",
+     "dropoff": "moderate"
+    }
+   ],
+   "conflicts": [],
+   "unknowns": [
+    {
+     "what": "Rousseau and Loveland game status",
+     "known_by": "Thu 12/17 ~1 PM PT"
+    }
+   ],
+   "players": [
+    {
+     "team": "CHI",
+     "player": "Colston Loveland",
+     "pos": "TE",
+     "practice": "Not practicing this week (per Ben Johnson)",
+     "estimated": false,
+     "status": "none",
+     "play_pct": 10,
+     "type": "injury",
+     "note": "MCL sprain; likely out 3rd straight game",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "CHI",
+     "player": "D'Andre Swift",
+     "pos": "RB",
+     "practice": "Tue FP · Wed FP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": 90,
+     "type": "injury",
+     "note": "knee; missed Week 14, should be cleared",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "BUF",
+     "player": "Greg Rousseau",
+     "pos": "EDGE",
+     "practice": "Tue LP (est) · Wed LP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "knee; missed Week 14",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    }
+   ]
+  },
+  {
+   "espn_event_id": "401873129",
+   "away": "CIN",
+   "home": "CAR",
+   "kickoff": "2026-12-20T18:00:00Z",
+   "week": 15,
+   "pulled_at": "Wed 12/16 7:05 PM PT",
+   "pulled_iso": "2026-12-16T19:05:00-08:00",
+   "sources_checked": [
+    "Bengals.com Week 15 injury report (12/16)",
+    "sicscore.com Week 15 injury report (upd 12/16)",
+    "SportsGamblingPodcast Week 15 injury report (12/16)",
+    "Yahoo Sports NFL live blog (12/14-12/15)",
+    "Lines: SI/DraftKings opening (12/14) vs VegasInsider current table (upd 12/16)"
+   ],
+   "sources_unreachable": [
+    "nfl.com/injuries official team-by-team page (not pulled directly this run)",
+    "espn.com/nfl/injuries (not pulled this run)",
+    "RotoWire NFL injury report (not pulled this run)"
+   ],
+   "line_before": "CIN -3 / O/U 52.5 (DK open, 12/14)",
+   "line_now": "CIN -3.5 / O/U 55.5 (VegasInsider, 12/16)",
+   "line_moved_on_news": "Total up ~3; Lloyd (CAR LB) ruled out Mon 12/14 is the main defensive injury news.",
+   "top3": [
+    {
+     "player": "Devin Lloyd",
+     "team": "CAR",
+     "why": "LB out (Grade 2 adductor, ~2 wks); weakens CAR run D/coverage → supports over."
+    },
+    {
+     "player": "Damien Lewis",
+     "team": "CAR",
+     "why": "Starting G DNP Wed (ankle); OL concern."
+    },
+    {
+     "player": "Darren Waller",
+     "team": "CAR",
+     "why": "TE DNP Wed (knee), missed Week 14."
+    }
+   ],
+   "clusters": [],
+   "replacements": [
+    {
+     "out": "Devin Lloyd (CAR LB)",
+     "replacement": "CAR backup LB",
+     "dropoff": "moderate"
+    }
+   ],
+   "conflicts": [],
+   "unknowns": [
+    {
+     "what": "Friday final injury report / game statuses",
+     "known_by": "Fri 12/18 ~1:00 PM PT"
+    }
+   ],
+   "players": [
+    {
+     "team": "CAR",
+     "player": "Devin Lloyd",
+     "pos": "LB",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "injury",
+     "note": "Grade 2 adductor strain; coach said week to week, Rapoport ~2 weeks",
+     "source": "Bengals.com report + Yahoo (Rapoport) 12/15",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "CAR",
+     "player": "Darren Waller",
+     "pos": "TE",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "knee; missed Week 14",
+     "source": "Bengals.com report",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "CAR",
+     "player": "Damien Lewis",
+     "pos": "G",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "ankle",
+     "source": "Bengals.com report",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "CAR",
+     "player": "Pat Jones",
+     "pos": "OLB",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "ankle",
+     "source": "Bengals.com report",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "CAR",
+     "player": "Feleipe Franks",
+     "pos": "TE",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "wrist",
+     "source": "Bengals.com report",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "CAR",
+     "player": "Chubba Hubbard",
+     "pos": "RB",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "rest",
+     "note": "non-injury rest",
+     "source": "Bengals.com report",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "CAR",
+     "player": "Derrick Brown",
+     "pos": "DT",
+     "practice": "Wed LP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "calf",
+     "source": "Bengals.com report",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "CAR",
+     "player": "Ikem Ekwonu",
+     "pos": "OT",
+     "practice": "Wed LP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "knee; designated for return from reserve",
+     "source": "Bengals.com report",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "CAR",
+     "player": "Jaycee Horn",
+     "pos": "CB",
+     "practice": "Wed LP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "quad; designated for return from reserve",
+     "source": "Bengals.com report",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "CAR",
+     "player": "Bryce Young",
+     "pos": "QB",
+     "practice": "Wed FP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "foot",
+     "source": "Bengals.com report",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "CIN",
+     "player": "Jonathan Allen",
+     "pos": "DT",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "rest",
+     "note": "non-injury rest",
+     "source": "Bengals.com report",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "CIN",
+     "player": "B.J. Hill",
+     "pos": "DT",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "illness",
+     "note": "illness",
+     "source": "Bengals.com report",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "CIN",
+     "player": "Oren Burks",
+     "pos": "LB",
+     "practice": "Wed FP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "groin; designated to return from IR",
+     "source": "Bengals.com report",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    }
+   ]
+  },
+  {
+   "espn_event_id": "401873133",
+   "away": "MIA",
+   "home": "GB",
+   "kickoff": "2026-12-20T18:00:00Z",
+   "week": 15,
+   "pulled_at": "Wed 12/16 7:05 PM PT",
+   "pulled_iso": "2026-12-16T19:05:00-08:00",
+   "sources_checked": [
+    "sicscore.com Week 15 injury report (upd 12/16)",
+    "SportsGamblingPodcast Week 15 injury report (12/16)",
+    "Lines: SI/DraftKings opening (12/14) vs VegasInsider current table (upd 12/16)"
+   ],
+   "sources_unreachable": [
+    "nfl.com/injuries official team-by-team page (not pulled directly this run)",
+    "espn.com/nfl/injuries (not pulled this run)",
+    "RotoWire NFL injury report (not pulled this run)"
+   ],
+   "line_before": "GB -13.5 / O/U 45.5 (DK open, 12/14)",
+   "line_now": "GB -13.5 / O/U 42.5 (VegasInsider, 12/16)",
+   "line_moved_on_news": "Total down 3; Kraft to IR and Jacobs' new quad injury fit the move.",
+   "top3": [
+    {
+     "player": "Tucker Kraft",
+     "team": "GB",
+     "why": "TE to IR (torn MCL), out for season — top GB receiving weapon."
+    },
+    {
+     "player": "Josh Jacobs",
+     "team": "GB",
+     "why": "LP Wed with finger + new quad injury."
+    },
+    {
+     "player": "Ollie Gordon II",
+     "team": "MIA",
+     "why": "RB DNP Wed (ankle)."
+    }
+   ],
+   "clusters": [
+    "MIA RB room: Ollie Gordon II DNP + Caleb Douglas LP"
+   ],
+   "replacements": [
+    {
+     "out": "Tucker Kraft (GB TE)",
+     "replacement": "GB backup TEs",
+     "dropoff": "large"
+    }
+   ],
+   "conflicts": [],
+   "unknowns": [
+    {
+     "what": "Friday final injury report / game statuses",
+     "known_by": "Fri 12/18 ~1:00 PM PT"
+    }
+   ],
+   "players": [
+    {
+     "team": "GB",
+     "player": "Tucker Kraft",
+     "pos": "TE",
+     "practice": "n/a",
+     "estimated": false,
+     "status": "IR",
+     "play_pct": 0,
+     "type": "injury",
+     "note": "torn MCL left knee; placed on IR Wed, out rest of regular season",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "GB",
+     "player": "Josh Jacobs",
+     "pos": "RB",
+     "practice": "Wed LP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "finger + new quad",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "MIA",
+     "player": "Ollie Gordon II",
+     "pos": "RB",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "ankle; missed Week 14",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "MIA",
+     "player": "Caleb Douglas",
+     "pos": "RB",
+     "practice": "Wed LP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "quad; left Week 14",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "MIA",
+     "player": "Malik Willis",
+     "pos": "QB",
+     "practice": "Wed LP",
+     "estimated": false,
+     "status": "IR",
+     "play_pct": null,
+     "type": "injury",
+     "note": "groin; practicing while working back from IR",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    }
+   ]
+  },
+  {
+   "espn_event_id": "401873132",
+   "away": "JAX",
+   "home": "HOU",
+   "kickoff": "2026-12-20T18:00:00Z",
+   "week": 15,
+   "pulled_at": "Wed 12/16 7:05 PM PT",
+   "pulled_iso": "2026-12-16T19:05:00-08:00",
+   "sources_checked": [
+    "sicscore.com Week 15 injury report (upd 12/16)",
+    "SportsGamblingPodcast Week 15 injury report (12/16)",
+    "Yahoo Sports NFL live blog (12/14-12/15)",
+    "Lines: SI/DraftKings opening (12/14) vs VegasInsider current table (upd 12/16)"
+   ],
+   "sources_unreachable": [
+    "nfl.com/injuries official team-by-team page (not pulled directly this run)",
+    "espn.com/nfl/injuries (not pulled this run)",
+    "RotoWire NFL injury report (not pulled this run)"
+   ],
+   "line_before": "JAX -1.5 / O/U 47.5 (DK open, 12/14)",
+   "line_now": "HOU -3.5 / O/U 42.5 per VegasInsider table (12/16) — unconfirmed; SBR (12/14) had JAX -2.5 / 47.5",
+   "line_moved_on_news": "Apparent favorite flip and total down ~5 after Trevor Lawrence's concussion (12/14-15) — unconfirmed; one source only.",
+   "top3": [
+    {
+     "player": "Trevor Lawrence",
+     "team": "JAX",
+     "why": "QB in concussion protocol, DNP Wed; third career concussion. Drives the line."
     },
     {
      "player": "Bhayshul Tuten",
      "team": "JAX",
-     "why": "ACTIVE per RotoWire (team X post) and not on JAX inactive list - plays after missing Wk13. RB Chris Rodriguez inactive; Dobbins active as insurance."
+     "why": "RB LP Wed (ankle/foot)."
     },
     {
      "player": "Parker Washington",
      "team": "JAX",
-     "why": "INACTIVE (shoulder), 3rd straight miss - JAX's leading receiver. Priced in."
+     "why": "WR full practice; 'full go' per Coen."
     }
    ],
-   "clusters": [
-    "PIT secondary: CB Brandin Echols (Out), CB Donte Kent (Out, PUP window), S DeShon Elliott (IR). Rookie Daylen Everette starting.",
-    "PIT front: EDGE Jack Sawyer (Out), DT Derrick Harmon, DT Sebastian Joseph-Day (IR).",
-    "JAX safeties: S Kaevon Merriweather + S Jalen Huskey inactive (RotoWire), S Eric Murray IR; S Antonio Johnson (LP all week, no designation) not on inactive list.",
-    "JAX OL: LT Harrison + Little on IR (season); Van Lanen expected to start."
-   ],
+   "clusters": [],
    "replacements": [
     {
-     "out": "Parker Washington (JAX WR)",
-     "replacement": "Meyers / Travis Hunter / Brian Thomas Jr. (BTJ active); Strange back at TE",
-     "dropoff": "Moderate but priced in (3rd straight miss)."
-    },
-    {
-     "out": "Rico Dowdle (PIT RB) if inactive",
-     "replacement": "Jaylen Warren",
-     "dropoff": "Small."
-    },
-    {
-     "out": "Jack Sawyer (PIT EDGE)",
-     "replacement": "Watt/Highsmith/Herbig rotation; LB Jacoby Windmon elevated from PS",
-     "dropoff": "Small."
-    },
-    {
-     "out": "Echols / Kent (PIT CB)",
-     "replacement": "Daylen Everette starting; Asante Samuel Jr. depth",
-     "dropoff": "Small-to-moderate."
-    },
-    {
-     "out": "Harrison / Little (JAX LT, season)",
-     "replacement": "Cole Van Lanen",
-     "dropoff": "Priced in."
+     "out": "Trevor Lawrence (JAX QB) if out",
+     "replacement": "JAX backup QB (not named in sources pulled)",
+     "dropoff": "large"
     }
    ],
    "conflicts": [
-    "Tuten: SBD (Mon 11:26 AM PT) still Questionable; RotoWire Dec 14 item says Jaguars listed him active and he's absent from the JAX inactive list - newer item wins: playing.",
-    "JAX inactives list comes from RotoWire (aggregator) not a team post I could open; JAX list differs from Week 13's JaguarsPR list (Tuten/Milum/Strange now active, Rodriguez/Bryan Thomas/CJ Williams added), so it is a fresh Week 14 list - used.",
-    "Merriweather: full practice all week, no designation, yet on RotoWire JAX inactive list - healthy scratch (also inactive Wk13 per JaguarsPR). Inactive list wins.",
-    "Spread: Sun JAX -6.5 vs Mon books -5.5/-6; Stat Sniper (live table) used for line_now.",
-    "Donte Kent: PUP (team report) vs IR (older sources) - Out either way."
+    "SGP says Lawrence 'not looking good'; sicscore says he joined install meetings and Coen says he's 'getting better each day' — both agree he's DNP and must clear protocol.",
+    "VegasInsider current table shows HOU -3.5, its own text says JAX -2.5 — flagged, not resolved."
    ],
    "unknowns": [
     {
-     "what": "Official PIT inactives incl. Rico Dowdle (not posted/found by 4:05 PM PT)",
-     "known_by": "Mon 12/14 ~4:15 PM PT at latest; certainly by 5:15 PM PT kickoff"
+     "what": "Whether Lawrence clears concussion protocol",
+     "known_by": "Fri 12/18 ~1:00 PM PT"
     },
     {
-     "what": "Tuten workload split with Dobbins after ankle/foot injury",
-     "known_by": "In-game"
+     "what": "Confirmed current line",
+     "known_by": "Fri 12/18 ~1:00 PM PT"
     }
    ],
    "players": [
     {
      "team": "JAX",
-     "player": "Cole Van Lanen",
-     "pos": "OT",
-     "practice": "Thu LP · Fri LP · Sat FP",
+     "player": "Trevor Lawrence",
+     "pos": "QB",
+     "practice": "Wed DNP",
      "estimated": false,
      "status": "none",
-     "play_pct": 100,
+     "play_pct": 35,
      "type": "injury",
-     "note": "Knee (Wk13 vs CHI). Full Sat, NO game designation - expected to start at LT. Not on JAX inactive list (Mon 4:00 PM PT) - active.",
-     "source": "steelers.com 'Week 14 Injury Report (Jaguars)' (Sat 12/12 2:35 PM ET/11:35 AM PT) + steelers.com/team/injury-report (Sat final, both teams); Steelers Wire via Yahoo 'Steelers vs. Jaguars Week 14, final injury report: Game statuses revealed' (Sat 12/12 2:09 PM PT); RotoWire PIT@JAX game page news feed (Sat 12/12 notes)",
-     "pulled_at": "Mon 12/14 4:05 PM PT"
-    },
-    {
-     "team": "JAX",
-     "player": "Parker Washington",
-     "pos": "WR",
-     "practice": "Thu LP · Fri LP · Sat LP",
-     "estimated": false,
-     "status": "Out",
-     "play_pct": 0,
-     "type": "injury",
-     "note": "INACTIVE (shoulder) - 3rd straight miss. Team leader 748 rec yds, 6 TD.",
-     "source": "official inactives (via RotoWire PIT@JAX page, read Mon 12/14 ~4:00 PM PT)",
-     "pulled_at": "Mon 12/14 4:05 PM PT"
+     "note": "concussion (MNF 12/14); must clear protocol",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
     },
     {
      "team": "JAX",
      "player": "Bhayshul Tuten",
      "pos": "RB",
-     "practice": "Thu LP · Fri LP · Sat LP",
+     "practice": "Wed LP",
      "estimated": false,
      "status": "none",
-     "play_pct": 97,
+     "play_pct": null,
      "type": "injury",
-     "note": "ACTIVE - Jaguars listed him active (RotoWire Dec 14 citing team X post); not on JAX inactive list. Garafolo (Sun) said likely to play. Dobbins active as insurance; Rodriguez inactive.",
-     "source": "RotoWire PIT@JAX odds/game page (read Mon 12/14 ~4:00 PM PT) - JAX inactives block; Tuten 'listed as active' (Dec 14, citing Jaguars X)",
-     "pulled_at": "Mon 12/14 4:05 PM PT"
+     "note": "ankle/foot; 20 carries Mon",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
     },
     {
      "team": "JAX",
-     "player": "Jakobi Meyers",
+     "player": "Parker Washington",
      "pos": "WR",
-     "practice": "Thu LP · Fri LP · Sat FP",
+     "practice": "Wed FP",
      "estimated": false,
      "status": "none",
-     "play_pct": 100,
+     "play_pct": 90,
      "type": "injury",
-     "note": "Ankle. Full Sat, no designation. Not on JAX inactive list (Mon 4:00 PM PT) - active.",
-     "source": "steelers.com 'Week 14 Injury Report (Jaguars)' (Sat 12/12 2:35 PM ET/11:35 AM PT) + steelers.com/team/injury-report (Sat final, both teams); Steelers Wire via Yahoo 'Steelers vs. Jaguars Week 14, final injury report: Game statuses revealed' (Sat 12/12 2:09 PM PT)",
-     "pulled_at": "Mon 12/14 4:05 PM PT"
+     "note": "shoulder; missed 3 games, 'full go'",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    }
+   ]
+  },
+  {
+   "espn_event_id": "401873130",
+   "away": "CLE",
+   "home": "NYG",
+   "kickoff": "2026-12-20T18:00:00Z",
+   "week": 15,
+   "pulled_at": "Wed 12/16 7:05 PM PT",
+   "pulled_iso": "2026-12-16T19:05:00-08:00",
+   "sources_checked": [
+    "sicscore.com Week 15 injury report (upd 12/16)",
+    "SportsGamblingPodcast Week 15 injury report (12/16)",
+    "Lines: SI/DraftKings opening (12/14) vs VegasInsider current table (upd 12/16)"
+   ],
+   "sources_unreachable": [
+    "nfl.com/injuries official team-by-team page (not pulled directly this run)",
+    "espn.com/nfl/injuries (not pulled this run)",
+    "RotoWire NFL injury report (not pulled this run)"
+   ],
+   "line_before": "NYG -2.5 / O/U 38.5 (DK open, 12/14)",
+   "line_now": "NYG -3 / O/U 41.5 (VegasInsider, 12/16)",
+   "line_moved_on_news": "",
+   "top3": [
+    {
+     "player": "Quinshon Judkins",
+     "team": "CLE",
+     "why": "Lead RB DNP Wed, in concussion protocol."
     },
     {
-     "team": "JAX",
-     "player": "Quintin Morris",
-     "pos": "TE",
-     "practice": "Thu LP · Fri LP · Sat FP",
-     "estimated": false,
-     "status": "none",
-     "play_pct": 100,
-     "type": "injury",
-     "note": "Ankle. Full Sat, no designation. Not on JAX inactive list (Mon 4:00 PM PT) - active.",
-     "source": "steelers.com 'Week 14 Injury Report (Jaguars)' (Sat 12/12 2:35 PM ET/11:35 AM PT) + steelers.com/team/injury-report (Sat final, both teams); Steelers Wire via Yahoo 'Steelers vs. Jaguars Week 14, final injury report: Game statuses revealed' (Sat 12/12 2:09 PM PT)",
-     "pulled_at": "Mon 12/14 4:05 PM PT"
+     "player": "Denzel Boston",
+     "team": "CLE",
+     "why": "WR DNP, concussion."
     },
     {
-     "team": "JAX",
-     "player": "Antonio Johnson",
-     "pos": "S",
-     "practice": "Thu LP · Fri LP · Sat LP",
-     "estimated": false,
-     "status": "none",
-     "play_pct": 100,
-     "type": "injury",
-     "note": "Shoulder. Limited all week but NO game designation. Not on JAX inactive list (Mon 4:00 PM PT) - active.",
-     "source": "steelers.com 'Week 14 Injury Report (Jaguars)' (Sat 12/12 2:35 PM ET/11:35 AM PT) + steelers.com/team/injury-report (Sat final, both teams); Steelers Wire via Yahoo 'Steelers vs. Jaguars Week 14, final injury report: Game statuses revealed' (Sat 12/12 2:09 PM PT); RotoWire PIT@JAX game page news feed (Sat 12/12 notes)",
-     "pulled_at": "Mon 12/14 4:05 PM PT"
-    },
+     "player": "Darnell Mooney",
+     "team": "NYG",
+     "why": "WR DNP Wed (knee)."
+    }
+   ],
+   "clusters": [
+    "CLE skill: Judkins + Boston both in concussion protocol"
+   ],
+   "replacements": [
     {
-     "team": "JAX",
-     "player": "Dennis Gardeck",
-     "pos": "LB",
-     "practice": "Thu LP · Fri LP · Sat LP",
-     "estimated": false,
-     "status": "none",
-     "play_pct": 100,
-     "type": "injury",
-     "note": "Neck. Limited all week but NO game designation. Not on JAX inactive list (Mon 4:00 PM PT) - active.",
-     "source": "steelers.com 'Week 14 Injury Report (Jaguars)' (Sat 12/12 2:35 PM ET/11:35 AM PT) + steelers.com/team/injury-report (Sat final, both teams); Steelers Wire via Yahoo 'Steelers vs. Jaguars Week 14, final injury report: Game statuses revealed' (Sat 12/12 2:09 PM PT)",
-     "pulled_at": "Mon 12/14 4:05 PM PT"
-    },
+     "out": "Quinshon Judkins (CLE RB) if out",
+     "replacement": "CLE backup RB",
+     "dropoff": "moderate"
+    }
+   ],
+   "conflicts": [],
+   "unknowns": [
     {
-     "team": "JAX",
-     "player": "Caleb Ransaw",
-     "pos": "S",
-     "practice": "Thu LP · Fri FP · Sat off report",
-     "estimated": false,
-     "status": "none",
-     "play_pct": 97,
-     "type": "injury",
-     "note": "Concussion (Wk13). Off Saturday report = cleared, no designation.",
-     "source": "steelers.com 'Week 14 Injury Report (Jaguars)' (Sat 12/12 2:35 PM ET/11:35 AM PT) + steelers.com/team/injury-report (Sat final, both teams); Steelers Wire via Yahoo 'Steelers vs. Jaguars Week 14, final injury report: Game statuses revealed' (Sat 12/12 2:09 PM PT)",
-     "pulled_at": "Sat 12/12 6:50 PM PT"
-    },
+     "what": "Friday final injury report / game statuses",
+     "known_by": "Fri 12/18 ~1:00 PM PT"
+    }
+   ],
+   "players": [
     {
-     "team": "JAX",
-     "player": "Jalen McLeod",
-     "pos": "LB",
-     "practice": "Thu LP · Fri FP · Sat off report",
-     "estimated": false,
-     "status": "none",
-     "play_pct": 97,
-     "type": "injury",
-     "note": "Concussion (Wk13). Off Saturday report = cleared, no designation.",
-     "source": "steelers.com 'Week 14 Injury Report (Jaguars)' (Sat 12/12 2:35 PM ET/11:35 AM PT) + steelers.com/team/injury-report (Sat final, both teams); Steelers Wire via Yahoo 'Steelers vs. Jaguars Week 14, final injury report: Game statuses revealed' (Sat 12/12 2:09 PM PT)",
-     "pulled_at": "Sat 12/12 6:50 PM PT"
-    },
-    {
-     "team": "JAX",
-     "player": "Kaevon Merriweather",
-     "pos": "S",
-     "practice": "Thu FP · Fri FP · Sat FP",
-     "estimated": false,
-     "status": "Out",
-     "play_pct": 0,
-     "type": "rest",
-     "note": "INACTIVE despite full practice/no designation - healthy scratch (also inactive Wk13).",
-     "source": "official inactives (via RotoWire PIT@JAX page, read Mon 12/14 ~4:00 PM PT)",
-     "pulled_at": "Mon 12/14 4:05 PM PT"
-    },
-    {
-     "team": "JAX",
-     "player": "Brenton Strange",
-     "pos": "TE",
-     "practice": "Thu FP · Fri off report",
-     "estimated": false,
-     "status": "none",
-     "play_pct": 100,
-     "type": "injury",
-     "note": "Concussion; inactive Wk13. Cleared protocol, off report - available (Particle/RotoWire Sat). Not on JAX inactive list (Mon 4:00 PM PT) - active.",
-     "source": "steelers.com 'Week 14 Injury Report (Jaguars)' (Sat 12/12 2:35 PM ET/11:35 AM PT) + steelers.com/team/injury-report (Sat final, both teams); Particle.news summary (Sat 12/12)",
-     "pulled_at": "Mon 12/14 4:05 PM PT"
-    },
-    {
-     "team": "JAX",
-     "player": "Wyatt Milum",
-     "pos": "G",
-     "practice": "Thu FP · Fri off report",
-     "estimated": false,
-     "status": "none",
-     "play_pct": 100,
-     "type": "injury",
-     "note": "Concussion; cleared from protocol per Jaguars Wire, off Friday report. Not on JAX inactive list (Mon 4:00 PM PT) - active.",
-     "source": "Steelers Wire via Yahoo 'Steelers vs. Jaguars Week 14, Friday injury report' (Fri 12/11 1:58 PM PT) - both teams' official Thu/Fri participation; Jaguars Wire via memesita.com (Fri 12/11 ~6:14 PM PT) - Jaguars Friday report",
-     "pulled_at": "Mon 12/14 4:05 PM PT"
-    },
-    {
-     "team": "JAX",
-     "player": "Foyesade Oluokun",
-     "pos": "LB",
-     "practice": "Fri DNP · Sat FP",
-     "estimated": false,
-     "status": "none",
-     "play_pct": 98,
-     "type": "rest",
-     "note": "Veteran rest Fri; full Sat, no designation.",
-     "source": "steelers.com 'Week 14 Injury Report (Jaguars)' (Sat 12/12 2:35 PM ET/11:35 AM PT) + steelers.com/team/injury-report (Sat final, both teams); Steelers Wire via Yahoo 'Steelers vs. Jaguars Week 14, final injury report: Game statuses revealed' (Sat 12/12 2:09 PM PT)",
-     "pulled_at": "Sat 12/12 6:50 PM PT"
-    },
-    {
-     "team": "JAX",
-     "player": "Walker Little",
-     "pos": "OT",
-     "practice": "",
-     "estimated": false,
-     "status": "IR",
-     "play_pct": 0,
-     "type": "injury",
-     "note": "Knee, season-ending (IR 12/4).",
-     "source": "tsn.ca AP 11/30; espn.com/nfl/injuries (Wed 12/9 ~4:48 PM PT)",
-     "pulled_at": "Wed 12/9 6:45 PM PT"
-    },
-    {
-     "team": "JAX",
-     "player": "Anton Harrison",
-     "pos": "OT",
-     "practice": "",
-     "estimated": false,
-     "status": "IR",
-     "play_pct": 0,
-     "type": "injury",
-     "note": "Torn ACL right knee, season-ending.",
-     "source": "tsn.ca AP 11/30; espn.com/nfl/injuries (Wed 12/9 ~4:48 PM PT)",
-     "pulled_at": "Wed 12/9 6:45 PM PT"
-    },
-    {
-     "team": "JAX",
-     "player": "Jarrian Jones",
-     "pos": "CB",
-     "practice": "",
-     "estimated": false,
-     "status": "IR",
-     "play_pct": 0,
-     "type": "injury",
-     "note": "Knee, season-ending (IR 12/4).",
-     "source": "tsn.ca AP 11/30; espn.com/nfl/injuries (Wed 12/9 ~4:48 PM PT)",
-     "pulled_at": "Wed 12/9 6:45 PM PT"
-    },
-    {
-     "team": "JAX",
-     "player": "Eric Murray",
-     "pos": "S",
-     "practice": "",
-     "estimated": false,
-     "status": "IR",
-     "play_pct": 0,
-     "type": "injury",
-     "note": "Elbow, season-ending.",
-     "source": "tsn.ca AP 11/30; espn.com/nfl/injuries (Wed 12/9 ~4:48 PM PT)",
-     "pulled_at": "Wed 12/9 6:45 PM PT"
-    },
-    {
-     "team": "JAX",
-     "player": "DaVon Hamilton",
-     "pos": "DT",
-     "practice": "",
-     "estimated": false,
-     "status": "IR",
-     "play_pct": 0,
-     "type": "injury",
-     "note": "Season-ending IR.",
-     "source": "tsn.ca AP 11/30; espn.com/nfl/injuries (Wed 12/9 ~4:48 PM PT)",
-     "pulled_at": "Wed 12/9 6:45 PM PT"
-    },
-    {
-     "team": "PIT",
-     "player": "Rico Dowdle",
+     "team": "CLE",
+     "player": "Quinshon Judkins",
      "pos": "RB",
-     "practice": "Thu LP · Fri FP · Sat DNP",
+     "practice": "Wed DNP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 65,
-     "type": "illness",
-     "note": "Still QUESTIONABLE (illness) at 4:05 PM PT - PIT inactives not yet posted/found. Steelers Depot projected inactives (Mon 1:31 PM PT) leave him ACTIVE ('should play'). Warren leads if he sits.",
-     "source": "Steelers Depot projected inactives (Mon 12/14 1:31 PM PT); RotoWire PIT inactives 'None reported yet' (Mon ~4:00 PM PT)",
-     "pulled_at": "Mon 12/14 4:05 PM PT"
-    },
-    {
-     "team": "PIT",
-     "player": "Jack Sawyer",
-     "pos": "EDGE",
-     "practice": "Thu LP · Fri DNP · Sat DNP",
-     "estimated": false,
-     "status": "Out",
-     "play_pct": 0,
+     "status": "none",
+     "play_pct": 30,
      "type": "injury",
-     "note": "Knee; ruled OUT - 2nd straight miss.",
-     "source": "steelers.com 'Week 14 Injury Report (Jaguars)' (Sat 12/12 2:35 PM ET/11:35 AM PT) + steelers.com/team/injury-report (Sat final, both teams); Steelers Wire via Yahoo 'Steelers vs. Jaguars Week 14, final injury report: Game statuses revealed' (Sat 12/12 2:09 PM PT)",
-     "pulled_at": "Sat 12/12 6:50 PM PT"
+     "note": "concussion; missed Week 14",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
     },
     {
-     "team": "PIT",
-     "player": "Brandin Echols",
+     "team": "CLE",
+     "player": "Denzel Boston",
+     "pos": "WR",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "concussion (Week 14)",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "CLE",
+     "player": "Harold Fannin Jr.",
+     "pos": "TE",
+     "practice": "Wed LP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "groin; playing through",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "NYG",
+     "player": "Darnell Mooney",
+     "pos": "WR",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "knee",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "NYG",
+     "player": "Malachi Fields",
+     "pos": "WR",
+     "practice": "Wed FP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "quad",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "NYG",
+     "player": "Isaiah Likely",
+     "pos": "TE",
+     "practice": "Wed FP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "calf",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    }
+   ]
+  },
+  {
+   "espn_event_id": "401873131",
+   "away": "IND",
+   "home": "TEN",
+   "kickoff": "2026-12-20T18:00:00Z",
+   "week": 15,
+   "pulled_at": "Wed 12/16 7:05 PM PT",
+   "pulled_iso": "2026-12-16T19:05:00-08:00",
+   "sources_checked": [
+    "sicscore.com Week 15 injury report (upd 12/16)",
+    "SportsGamblingPodcast Week 15 injury report (12/16)",
+    "Yahoo Sports NFL live blog (12/14-12/15)",
+    "Lines: SI/DraftKings opening (12/14) vs VegasInsider current table (upd 12/16)"
+   ],
+   "sources_unreachable": [
+    "nfl.com/injuries official team-by-team page (not pulled directly this run)",
+    "espn.com/nfl/injuries (not pulled this run)",
+    "RotoWire NFL injury report (not pulled this run)"
+   ],
+   "line_before": "TEN -1.5 / O/U 46.5 (DK open, 12/14)",
+   "line_now": "TEN -1.5 / O/U 47.5 (VegasInsider, 12/16)",
+   "line_moved_on_news": "",
+   "top3": [
+    {
+     "player": "Sauce Gardner",
+     "team": "IND",
+     "why": "CB on IR (fractured vertebra), season over."
+    },
+    {
+     "player": "Tony Pollard",
+     "team": "TEN",
+     "why": "RB DNP Wed with new ankle injury."
+    },
+    {
+     "player": "Alec Pierce",
+     "team": "IND",
+     "why": "WR still on IR; window not opened."
+    }
+   ],
+   "clusters": [],
+   "replacements": [
+    {
+     "out": "Sauce Gardner (IND CB)",
+     "replacement": "IND backup CB",
+     "dropoff": "moderate-large"
+    }
+   ],
+   "conflicts": [],
+   "unknowns": [
+    {
+     "what": "Friday final injury report / game statuses",
+     "known_by": "Fri 12/18 ~1:00 PM PT"
+    }
+   ],
+   "players": [
+    {
+     "team": "IND",
+     "player": "Sauce Gardner",
      "pos": "CB",
-     "practice": "Thu DNP · Fri DNP · Sat DNP",
+     "practice": "n/a",
      "estimated": false,
-     "status": "Out",
+     "status": "IR",
      "play_pct": 0,
      "type": "injury",
-     "note": "Quad; ruled OUT - 2nd straight miss.",
-     "source": "steelers.com 'Week 14 Injury Report (Jaguars)' (Sat 12/12 2:35 PM ET/11:35 AM PT) + steelers.com/team/injury-report (Sat final, both teams); Steelers Wire via Yahoo 'Steelers vs. Jaguars Week 14, final injury report: Game statuses revealed' (Sat 12/12 2:09 PM PT)",
-     "pulled_at": "Sat 12/12 6:50 PM PT"
+     "note": "fractured vertebra (neck); placed on IR Wed, season-ending",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "IND",
+     "player": "Alec Pierce",
+     "pos": "WR",
+     "practice": "not practicing",
+     "estimated": false,
+     "status": "IR",
+     "play_pct": 0,
+     "type": "injury",
+     "note": "heel/Achilles; 21-day window not opened",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "IND",
+     "player": "Seth McGowan",
+     "pos": "RB",
+     "practice": "Wed DNP (not seen)",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "hamstring",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "TEN",
+     "player": "Tony Pollard",
+     "pos": "RB",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "ankle, new; SGP expects him to play",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    }
+   ]
+  },
+  {
+   "espn_event_id": "401873128",
+   "away": "BAL",
+   "home": "PIT",
+   "kickoff": "2026-12-20T18:00:00Z",
+   "week": 15,
+   "pulled_at": "Wed 12/16 7:05 PM PT",
+   "pulled_iso": "2026-12-16T19:05:00-08:00",
+   "sources_checked": [
+    "Steelers Wire/Yahoo Wednesday injury report (12/16)",
+    "sicscore.com Week 15 injury report (upd 12/16)",
+    "SportsGamblingPodcast Week 15 injury report (12/16)",
+    "Lines: SI/DraftKings opening (12/14) vs VegasInsider current table (upd 12/16)"
+   ],
+   "sources_unreachable": [
+    "nfl.com/injuries official team-by-team page (not pulled directly this run)",
+    "espn.com/nfl/injuries (not pulled this run)",
+    "RotoWire NFL injury report (not pulled this run)"
+   ],
+   "line_before": "PIT -3 / O/U 40.5 (DK open, 12/14)",
+   "line_now": "PIT -2.5 / O/U 38.5 (VegasInsider, 12/16)",
+   "line_moved_on_news": "",
+   "top3": [
+    {
+     "player": "Trey Hendrickson",
+     "team": "BAL",
+     "why": "Edge DNP Wed (elbow), missed Week 14."
+    },
+    {
+     "player": "Nate Wiggins / Keyon Martin",
+     "team": "BAL",
+     "why": "Two CBs in concussion protocol, DNP."
+    },
+    {
+     "player": "Zay Flowers",
+     "team": "BAL",
+     "why": "WR1 LP (foot); expected to play through."
+    }
+   ],
+   "clusters": [
+    "BAL CB: Nate Wiggins + Keyon Martin (both concussion, DNP)",
+    "PIT CB: Sean Murphy-Bunting DNP + Brandin Echols LP (quads)"
+   ],
+   "replacements": [],
+   "conflicts": [],
+   "unknowns": [
+    {
+     "what": "Friday final injury report / game statuses",
+     "known_by": "Fri 12/18 ~1:00 PM PT"
+    }
+   ],
+   "players": [
+    {
+     "team": "BAL",
+     "player": "Trey Hendrickson",
+     "pos": "OLB",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "elbow; missed Week 14",
+     "source": "Steelers Wire/Yahoo",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "BAL",
+     "player": "Nate Wiggins",
+     "pos": "CB",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "concussion",
+     "source": "Steelers Wire/Yahoo",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "BAL",
+     "player": "Keyon Martin",
+     "pos": "CB",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "concussion",
+     "source": "Steelers Wire/Yahoo",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "BAL",
+     "player": "Devontez Walker",
+     "pos": "WR",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "knee",
+     "source": "Steelers Wire/Yahoo",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "BAL",
+     "player": "Calais Campbell",
+     "pos": "DL",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "rest",
+     "note": "rest/ribs",
+     "source": "Steelers Wire/Yahoo",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "BAL",
+     "player": "Zay Flowers",
+     "pos": "WR",
+     "practice": "Wed LP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": 85,
+     "type": "injury",
+     "note": "foot",
+     "source": "Steelers Wire/Yahoo",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "BAL",
+     "player": "Chuma Edoga",
+     "pos": "G",
+     "practice": "Wed LP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "knee",
+     "source": "Steelers Wire/Yahoo",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "PIT",
+     "player": "Sean Murphy-Bunting",
+     "pos": "CB",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "quad",
+     "source": "Steelers Wire/Yahoo",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "PIT",
+     "player": "Jalen Ramsey",
+     "pos": "CB",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "rest",
+     "note": "non-injury rest",
+     "source": "Steelers Wire/Yahoo",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
     },
     {
      "team": "PIT",
      "player": "Darnell Washington",
      "pos": "TE",
-     "practice": "Thu DNP · Fri FP · Sat FP",
+     "practice": "Wed DNP",
      "estimated": false,
      "status": "none",
-     "play_pct": 97,
-     "type": "injury",
-     "note": "Knee. Full Fri+Sat, no designation.",
-     "source": "steelers.com 'Week 14 Injury Report (Jaguars)' (Sat 12/12 2:35 PM ET/11:35 AM PT) + steelers.com/team/injury-report (Sat final, both teams); Steelers Wire via Yahoo 'Steelers vs. Jaguars Week 14, final injury report: Game statuses revealed' (Sat 12/12 2:09 PM PT)",
-     "pulled_at": "Sat 12/12 6:50 PM PT"
-    },
-    {
-     "team": "PIT",
-     "player": "Robert Tonyan",
-     "pos": "TE",
-     "practice": "Thu DNP · Fri LP · Sat FP",
-     "estimated": false,
-     "status": "none",
-     "play_pct": 96,
-     "type": "illness",
-     "note": "Illness; full Sat, no designation - expected to play.",
-     "source": "steelers.com 'Week 14 Injury Report (Jaguars)' (Sat 12/12 2:35 PM ET/11:35 AM PT) + steelers.com/team/injury-report (Sat final, both teams); Steelers Wire via Yahoo 'Steelers vs. Jaguars Week 14, final injury report: Game statuses revealed' (Sat 12/12 2:09 PM PT); RotoWire PIT@JAX game page news feed (Sat 12/12 notes)",
-     "pulled_at": "Sat 12/12 6:50 PM PT"
-    },
-    {
-     "team": "PIT",
-     "player": "Jalen Ramsey",
-     "pos": "DB",
-     "practice": "Thu LP · Fri LP · Sat FP",
-     "estimated": false,
-     "status": "none",
-     "play_pct": 99,
+     "play_pct": null,
      "type": "rest",
-     "note": "Rest (NIR); full Sat, no designation.",
-     "source": "steelers.com 'Week 14 Injury Report (Jaguars)' (Sat 12/12 2:35 PM ET/11:35 AM PT) + steelers.com/team/injury-report (Sat final, both teams); Steelers Wire via Yahoo 'Steelers vs. Jaguars Week 14, final injury report: Game statuses revealed' (Sat 12/12 2:09 PM PT)",
-     "pulled_at": "Sat 12/12 6:50 PM PT"
+     "note": "non-injury rest",
+     "source": "Steelers Wire/Yahoo",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
     },
     {
      "team": "PIT",
      "player": "T.J. Watt",
-     "pos": "EDGE",
-     "practice": "Fri DNP · Sat FP",
-     "estimated": false,
-     "status": "none",
-     "play_pct": 99,
-     "type": "rest",
-     "note": "Rest (NIR); full Sat, no designation.",
-     "source": "steelers.com 'Week 14 Injury Report (Jaguars)' (Sat 12/12 2:35 PM ET/11:35 AM PT) + steelers.com/team/injury-report (Sat final, both teams); Steelers Wire via Yahoo 'Steelers vs. Jaguars Week 14, final injury report: Game statuses revealed' (Sat 12/12 2:09 PM PT)",
-     "pulled_at": "Sat 12/12 6:50 PM PT"
-    },
-    {
-     "team": "PIT",
-     "player": "Cameron Heyward",
-     "pos": "DL",
-     "practice": "Fri DNP · Sat FP",
-     "estimated": false,
-     "status": "none",
-     "play_pct": 99,
-     "type": "rest",
-     "note": "Rest (NIR); full Sat, no designation.",
-     "source": "steelers.com 'Week 14 Injury Report (Jaguars)' (Sat 12/12 2:35 PM ET/11:35 AM PT) + steelers.com/team/injury-report (Sat final, both teams); Steelers Wire via Yahoo 'Steelers vs. Jaguars Week 14, final injury report: Game statuses revealed' (Sat 12/12 2:09 PM PT)",
-     "pulled_at": "Sat 12/12 6:50 PM PT"
-    },
-    {
-     "team": "PIT",
-     "player": "Donte Kent",
-     "pos": "CB",
-     "practice": "Thu LP · Fri FP · Sat FP",
-     "estimated": false,
-     "status": "Out",
-     "play_pct": 0,
-     "type": "injury",
-     "note": "Knee; ruled OUT. Practicing in 21-day return window but not activated (team report lists Reserve/PUP; earlier sources said IR).",
-     "source": "steelers.com 'Week 14 Injury Report (Jaguars)' (Sat 12/12 2:35 PM ET/11:35 AM PT) + steelers.com/team/injury-report (Sat final, both teams); Steelers Wire via Yahoo 'Steelers vs. Jaguars Week 14, final injury report: Game statuses revealed' (Sat 12/12 2:09 PM PT); Still Curtain (Sat 12/12)",
-     "pulled_at": "Sat 12/12 6:50 PM PT"
-    },
-    {
-     "team": "PIT",
-     "player": "DeShon Elliott",
-     "pos": "S",
-     "practice": "",
-     "estimated": false,
-     "status": "IR",
-     "play_pct": 0,
-     "type": "injury",
-     "note": "Knee; placed on IR 12/3. Starting S.",
-     "source": "espn.com/nfl/injuries (Wed 12/9 ~4:48 PM PT)",
-     "pulled_at": "Wed 12/9 6:45 PM PT"
-    },
-    {
-     "team": "PIT",
-     "player": "Derrick Harmon",
-     "pos": "DT",
-     "practice": "",
-     "estimated": false,
-     "status": "IR",
-     "play_pct": 0,
-     "type": "injury",
-     "note": "Foot; back on IR 12/1 (2nd stint).",
-     "source": "tsn.ca (ESPN Brooke Pryor) 12/1; espn.com/nfl/injuries (Wed 12/9 ~4:48 PM PT)",
-     "pulled_at": "Wed 12/9 6:45 PM PT"
-    },
-    {
-     "team": "PIT",
-     "player": "Mason McCormick",
-     "pos": "G",
-     "practice": "",
-     "estimated": false,
-     "status": "IR",
-     "play_pct": 0,
-     "type": "injury",
-     "note": "Ankle; IR 11/18. Ahead of schedule in rehab (RotoWire 12/11) but not designated to return - out.",
-     "source": "espn.com/nfl/injuries (Wed 12/9); RotoWire PIT@JAX game page news feed (Fri 12/11 notes)",
-     "pulled_at": "Fri 12/11 6:45 PM PT"
-    },
-    {
-     "team": "PIT",
-     "player": "Sebastian Joseph-Day",
-     "pos": "DT",
-     "practice": "",
-     "estimated": false,
-     "status": "IR",
-     "play_pct": 0,
-     "type": "injury",
-     "note": "Triceps; IR since Week 6. Worked with rehab group Thu; no activation.",
-     "source": "Yahoo 12/9; Steelers Depot 'Steelers' Week 14 Thursday Injury Report' (Thu 12/10, posted ~2:20 PM PT) relaying team's official Thu report",
-     "pulled_at": "Thu 12/10 6:45 PM PT"
-    },
-    {
-     "team": "JAX",
-     "player": "Matt Dickerson",
-     "pos": "DT",
-     "practice": "",
-     "estimated": false,
-     "status": "IR",
-     "play_pct": 0,
-     "type": "injury",
-     "note": "Placed on IR 12/7 as corresponding move for J.K. Dobbins signing.",
-     "source": "jaguars.com 'Roster moves: Jaguars sign RB J.K. Dobbins' (Mon 12/7 6:30 PM ET)",
-     "pulled_at": "Sat 12/12 6:50 PM PT"
-    },
-    {
-     "team": "JAX",
-     "player": "Jalen Huskey",
-     "pos": "S",
-     "practice": "",
-     "estimated": false,
-     "status": "Out",
-     "play_pct": 0,
-     "type": "rest",
-     "note": "INACTIVE (no injury designation this week - healthy scratch).",
-     "source": "official inactives (via RotoWire PIT@JAX page, read Mon 12/14 ~4:00 PM PT)",
-     "pulled_at": "Mon 12/14 4:05 PM PT"
-    },
-    {
-     "team": "JAX",
-     "player": "Albert Regis",
-     "pos": "DT",
-     "practice": "",
-     "estimated": false,
-     "status": "Out",
-     "play_pct": 0,
-     "type": "rest",
-     "note": "INACTIVE (no injury designation this week - healthy scratch).",
-     "source": "official inactives (via RotoWire PIT@JAX page, read Mon 12/14 ~4:00 PM PT)",
-     "pulled_at": "Mon 12/14 4:05 PM PT"
-    },
-    {
-     "team": "JAX",
-     "player": "Chris Rodriguez",
-     "pos": "RB",
-     "practice": "",
-     "estimated": false,
-     "status": "Out",
-     "play_pct": 0,
-     "type": "rest",
-     "note": "INACTIVE (no injury designation this week - healthy scratch).",
-     "source": "official inactives (via RotoWire PIT@JAX page, read Mon 12/14 ~4:00 PM PT)",
-     "pulled_at": "Mon 12/14 4:05 PM PT"
-    },
-    {
-     "team": "JAX",
-     "player": "Bryan Thomas",
-     "pos": "DE",
-     "practice": "",
-     "estimated": false,
-     "status": "Out",
-     "play_pct": 0,
-     "type": "rest",
-     "note": "INACTIVE (no injury designation this week - healthy scratch).",
-     "source": "official inactives (via RotoWire PIT@JAX page, read Mon 12/14 ~4:00 PM PT)",
-     "pulled_at": "Mon 12/14 4:05 PM PT"
-    },
-    {
-     "team": "JAX",
-     "player": "CJ Williams",
-     "pos": "WR",
-     "practice": "",
-     "estimated": false,
-     "status": "Out",
-     "play_pct": 0,
-     "type": "rest",
-     "note": "INACTIVE (no injury designation this week - healthy scratch).",
-     "source": "official inactives (via RotoWire PIT@JAX page, read Mon 12/14 ~4:00 PM PT)",
-     "pulled_at": "Mon 12/14 4:05 PM PT"
-    },
-    {
-     "team": "PIT",
-     "player": "Jacoby Windmon",
      "pos": "LB",
-     "practice": "",
+     "practice": "Wed LP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "rest",
+     "note": "non-injury rest",
+     "source": "Steelers Wire/Yahoo",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "PIT",
+     "player": "Zach Frazier",
+     "pos": "C",
+     "practice": "Wed LP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "knee",
+     "source": "Steelers Wire/Yahoo",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "PIT",
+     "player": "Chris Boswell",
+     "pos": "K",
+     "practice": "Wed LP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "back",
+     "source": "Steelers Wire/Yahoo",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "PIT",
+     "player": "Brandin Echols",
+     "pos": "CB",
+     "practice": "Wed LP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "quad",
+     "source": "Steelers Wire/Yahoo",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "PIT",
+     "player": "Jack Sawyer",
+     "pos": "LB",
+     "practice": "Wed LP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "knee",
+     "source": "Steelers Wire/Yahoo",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "PIT",
+     "player": "Cole Holcomb",
+     "pos": "LB",
+     "practice": "Wed LP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "knee",
+     "source": "Steelers Wire/Yahoo",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    }
+   ]
+  },
+  {
+   "espn_event_id": "401873134",
+   "away": "NO",
+   "home": "TB",
+   "kickoff": "2026-12-20T18:00:00Z",
+   "week": 15,
+   "pulled_at": "Wed 12/16 7:05 PM PT",
+   "pulled_iso": "2026-12-16T19:05:00-08:00",
+   "sources_checked": [
+    "Buccaneers.com injury report (12/16)",
+    "sicscore.com Week 15 injury report (upd 12/16)",
+    "Yahoo Sports NFL live blog (12/14-12/15)",
+    "Lines: SI/DraftKings opening (12/14) vs VegasInsider current table (upd 12/16)"
+   ],
+   "sources_unreachable": [
+    "nfl.com/injuries official team-by-team page (not pulled directly this run)",
+    "espn.com/nfl/injuries (not pulled this run)",
+    "RotoWire NFL injury report (not pulled this run)"
+   ],
+   "line_before": "TB -6.5 / O/U 44.5 (DK open, 12/14)",
+   "line_now": "TB -6.5 / O/U 42.5 (VegasInsider, 12/16)",
+   "line_moved_on_news": "Total down 2 after Shough ruled out (Rattler starts).",
+   "top3": [
+    {
+     "player": "Tyler Shough",
+     "team": "NO",
+     "why": "QB out indefinitely (shoulder); Spencer Rattler starts."
+    },
+    {
+     "player": "Bucky Irving",
+     "team": "TB",
+     "why": "RB excused (personal) + ankle; posted about 'closing a chapter' — status fluid."
+    },
+    {
+     "player": "Antoine Winfield Jr.",
+     "team": "TB",
+     "why": "S DNP Wed (ankle)."
+    }
+   ],
+   "clusters": [
+    "TB defense: Anzalone, Winfield Jr., Nelson all DNP Wed",
+    "NO LB: Pete Werner + Isaiah Stalbird DNP"
+   ],
+   "replacements": [
+    {
+     "out": "Tyler Shough (NO QB)",
+     "replacement": "Spencer Rattler",
+     "dropoff": "moderate-large"
+    },
+    {
+     "out": "Bucky Irving (TB RB) if out",
+     "replacement": "TB backup RB",
+     "dropoff": "moderate"
+    }
+   ],
+   "conflicts": [],
+   "unknowns": [
+    {
+     "what": "Bucky Irving's return/availability",
+     "known_by": "Fri 12/18 ~1:00 PM PT"
+    },
+    {
+     "what": "Friday final injury report / game statuses",
+     "known_by": "Fri 12/18 ~1:00 PM PT"
+    }
+   ],
+   "players": [
+    {
+     "team": "NO",
+     "player": "Tyler Shough",
+     "pos": "QB",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "injury",
+     "note": "right shoulder; out indefinitely, Rattler starts",
+     "source": "Buccaneers.com injury report (12/16) + Yahoo 12/14",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "NO",
+     "player": "Alvin Kamara",
+     "pos": "RB",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "rest",
+     "note": "rest",
+     "source": "Buccaneers.com injury report (12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "NO",
+     "player": "Pete Werner",
+     "pos": "LB",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "hamstring",
+     "source": "Buccaneers.com injury report (12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "NO",
+     "player": "Barion Brown",
+     "pos": "WR",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "knee",
+     "source": "Buccaneers.com injury report (12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "NO",
+     "player": "Isaiah Stalbird",
+     "pos": "LB",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "illness",
+     "note": "illness",
+     "source": "Buccaneers.com injury report (12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "NO",
+     "player": "Kelvin Banks",
+     "pos": "T",
+     "practice": "Wed LP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "toe",
+     "source": "Buccaneers.com injury report (12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "NO",
+     "player": "Martin Emerson Jr.",
+     "pos": "CB",
+     "practice": "Wed LP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "shin",
+     "source": "Buccaneers.com injury report (12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "TB",
+     "player": "Bucky Irving",
+     "pos": "RB",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "personal",
+     "note": "ankle + excused for personal reasons; Bowles: status 'fluid'",
+     "source": "Buccaneers.com injury report (12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "TB",
+     "player": "Antoine Winfield Jr.",
+     "pos": "S",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "ankle",
+     "source": "Buccaneers.com injury report (12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "TB",
+     "player": "Alex Anzalone",
+     "pos": "LB",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "ankle",
+     "source": "Buccaneers.com injury report (12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "TB",
+     "player": "Anthony Nelson",
+     "pos": "OLB",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "knee",
+     "source": "Buccaneers.com injury report (12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "TB",
+     "player": "Justin Skule",
+     "pos": "T",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "calf",
+     "source": "Buccaneers.com injury report (12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "TB",
+     "player": "Tykee Smith",
+     "pos": "S",
+     "practice": "Wed LP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "ankle",
+     "source": "Buccaneers.com injury report (12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "TB",
+     "player": "Chris Godwin Jr.",
+     "pos": "WR",
+     "practice": "Wed FP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": 90,
+     "type": "injury",
+     "note": "shoulder; missed Week 14",
+     "source": "Buccaneers.com injury report (12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    }
+   ]
+  },
+  {
+   "espn_event_id": "401873127",
+   "away": "ATL",
+   "home": "WSH",
+   "kickoff": "2026-12-20T18:00:00Z",
+   "week": 15,
+   "pulled_at": "Wed 12/16 7:05 PM PT",
+   "pulled_iso": "2026-12-16T19:05:00-08:00",
+   "sources_checked": [
+    "SI Commanders On SI Wednesday injury report (12/16)",
+    "sicscore.com Week 15 injury report (upd 12/16)",
+    "SportsGamblingPodcast Week 15 injury report (12/16)",
+    "Yahoo Sports NFL live blog (12/14-12/15)",
+    "Lines: SI/DraftKings opening (12/14) vs VegasInsider current table (upd 12/16)"
+   ],
+   "sources_unreachable": [
+    "nfl.com/injuries official team-by-team page (not pulled directly this run)",
+    "espn.com/nfl/injuries (not pulled this run)",
+    "RotoWire NFL injury report (not pulled this run)"
+   ],
+   "line_before": "WSH -6 / O/U 40.5 (DK open, 12/14)",
+   "line_now": "WSH -5.5 / O/U 41.5 (VegasInsider, 12/16)",
+   "line_moved_on_news": "",
+   "top3": [
+    {
+     "player": "Sam Cosmi",
+     "team": "WSH",
+     "why": "Starting RG DNP (ankle/knee)."
+    },
+    {
+     "player": "Dyami Brown",
+     "team": "WSH",
+     "why": "WR out, possibly season (knee)."
+    },
+    {
+     "player": "Kyle Pitts",
+     "team": "ATL",
+     "why": "TE LP (foot)."
+    }
+   ],
+   "clusters": [
+    "WSH OL: Sam Cosmi DNP + Lucas Patrick LP",
+    "WSH DL/edge: Omenihu, Chaisson, Settle all DNP"
+   ],
+   "replacements": [
+    {
+     "out": "Dyami Brown (WSH WR)",
+     "replacement": "Antonio Williams (LP) / Brandon Aiyuk (practice squad) — Quinn picture clearer Friday",
+     "dropoff": "small-moderate"
+    }
+   ],
+   "conflicts": [],
+   "unknowns": [
+    {
+     "what": "Antonio Williams / Aiyuk roles; Robinson Jr. activation",
+     "known_by": "Fri 12/18 ~1:00 PM PT"
+    }
+   ],
+   "players": [
+    {
+     "team": "WSH",
+     "player": "Dyami Brown",
+     "pos": "WR",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "injury",
+     "note": "sprained knee; Quinn ruled out Monday, possibly season",
+     "source": "SI Commanders On SI Wednesday injury report (12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "WSH",
+     "player": "Sam Cosmi",
+     "pos": "RG",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "ankle/knee",
+     "source": "SI Commanders On SI Wednesday injury report (12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "WSH",
+     "player": "Charles Omenihu",
+     "pos": "DE",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": 10,
+     "type": "injury",
+     "note": "calf; Quinn: Sunday 'a long shot'",
+     "source": "SI Commanders On SI Wednesday injury report (12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "WSH",
+     "player": "K'Lavon Chaisson",
+     "pos": "OLB",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "knee",
+     "source": "SI Commanders On SI Wednesday injury report (12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "WSH",
+     "player": "Amik Robertson",
+     "pos": "CB",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "ankle",
+     "source": "SI Commanders On SI Wednesday injury report (12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "WSH",
+     "player": "Jordan Magee",
+     "pos": "LB",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "ankle",
+     "source": "SI Commanders On SI Wednesday injury report (12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "WSH",
+     "player": "Rachaad White",
+     "pos": "RB",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "illness",
+     "note": "illness",
+     "source": "SI Commanders On SI Wednesday injury report (12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "WSH",
+     "player": "Stefon Diggs",
+     "pos": "WR",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "rest",
+     "note": "rest",
+     "source": "SI Commanders On SI Wednesday injury report (12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "WSH",
+     "player": "Tim Settle Jr.",
+     "pos": "DT",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "personal",
+     "note": "personal",
+     "source": "SI Commanders On SI Wednesday injury report (12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "WSH",
+     "player": "Antonio Williams",
+     "pos": "WR",
+     "practice": "Wed LP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "knee; kept off IR; SGP doesn't expect him to play",
+     "source": "SI Commanders On SI Wednesday injury report (12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "WSH",
+     "player": "Lucas Patrick",
+     "pos": "C",
+     "practice": "Wed LP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "knee",
+     "source": "SI Commanders On SI Wednesday injury report (12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "WSH",
+     "player": "Jayden Daniels",
+     "pos": "QB",
+     "practice": "Wed FP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": 98,
+     "type": "injury",
+     "note": "left elbow; hand/ankle off report",
+     "source": "SI Commanders On SI Wednesday injury report (12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "ATL",
+     "player": "Brian Robinson Jr.",
+     "pos": "RB",
+     "practice": "Wed LP",
+     "estimated": false,
+     "status": "IR",
+     "play_pct": null,
+     "type": "injury",
+     "note": "hamstring; 21-day window opened, must be activated",
+     "source": "SI Commanders On SI Wednesday injury report (12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "ATL",
+     "player": "Kyle Pitts",
+     "pos": "TE",
+     "practice": "Wed LP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "foot",
+     "source": "SI Commanders On SI Wednesday injury report (12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "ATL",
+     "player": "Beaux Collins",
+     "pos": "WR",
+     "practice": "Wed LP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "concussion",
+     "source": "SI Commanders On SI Wednesday injury report (12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "ATL",
+     "player": "Billy Bowman Jr.",
+     "pos": "S",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "hamstring",
+     "source": "SI Commanders On SI Wednesday injury report (12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "ATL",
+     "player": "Josh Woods",
+     "pos": "LB",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "back",
+     "source": "SI Commanders On SI Wednesday injury report (12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "ATL",
+     "player": "Brandon Dorlus",
+     "pos": "DL",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "illness",
+     "note": "illness",
+     "source": "SI Commanders On SI Wednesday injury report (12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    }
+   ]
+  },
+  {
+   "espn_event_id": "401873135",
+   "away": "NYJ",
+   "home": "ARI",
+   "kickoff": "2026-12-20T21:05:00Z",
+   "week": 15,
+   "pulled_at": "Wed 12/16 7:05 PM PT",
+   "pulled_iso": "2026-12-16T19:05:00-08:00",
+   "sources_checked": [
+    "SportsGamblingPodcast Week 15 injury report (12/16)",
+    "Lines: SI/DraftKings opening (12/14) vs VegasInsider current table (upd 12/16)"
+   ],
+   "sources_unreachable": [
+    "No team-level Wednesday report found for NYJ or ARI",
+    "nfl.com/injuries official team-by-team page (not pulled directly this run)",
+    "espn.com/nfl/injuries (not pulled this run)",
+    "RotoWire NFL injury report (not pulled this run)"
+   ],
+   "line_before": "NYJ -3 / O/U 45.5 (DK open, 12/14)",
+   "line_now": "NYJ -4.5 / O/U 43.5 (VegasInsider, 12/16)",
+   "line_moved_on_news": "Moved 1.5 toward NYJ; NFL.com headline says Slovis starts again for ARI.",
+   "top3": [
+    {
+     "player": "Cardinals QB (Slovis starting)",
+     "team": "ARI",
+     "why": "Backup-level QB start again per NFL.com headline (not fully read)."
+    },
+    {
+     "player": "Jeremiyah Love",
+     "team": "ARI",
+     "why": "RB on track to return (ankle)."
+    }
+   ],
+   "clusters": [],
+   "replacements": [],
+   "conflicts": [],
+   "unknowns": [
+    {
+     "what": "Full NYJ and ARI Wednesday practice reports — not found in sources pulled",
+     "known_by": "Thu 12/17 ~1 PM PT"
+    },
+    {
+     "what": "Friday final injury report / game statuses",
+     "known_by": "Fri 12/18 ~1:00 PM PT"
+    }
+   ],
+   "players": [
+    {
+     "team": "ARI",
+     "player": "Jeremiyah Love",
+     "pos": "RB",
+     "practice": "not found",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "ankle; on track to return, team will be 'smart'",
+     "source": "SportsGamblingPodcast Week 15 injury report (12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    }
+   ]
+  },
+  {
+   "espn_event_id": "401873137",
+   "away": "DEN",
+   "home": "LV",
+   "kickoff": "2026-12-20T21:25:00Z",
+   "week": 15,
+   "pulled_at": "Wed 12/16 7:05 PM PT",
+   "pulled_iso": "2026-12-16T19:05:00-08:00",
+   "sources_checked": [
+    "sicscore.com Week 15 injury report (upd 12/16)",
+    "Lines: SI/DraftKings opening (12/14) vs VegasInsider current table (upd 12/16)"
+   ],
+   "sources_unreachable": [
+    "nfl.com/injuries official team-by-team page (not pulled directly this run)",
+    "espn.com/nfl/injuries (not pulled this run)",
+    "RotoWire NFL injury report (not pulled this run)"
+   ],
+   "line_before": "DEN -5.5 / O/U 44.5 (DK open, 12/14)",
+   "line_now": "DEN -6.5 / O/U 44.5 (VegasInsider, 12/16)",
+   "line_moved_on_news": "",
+   "top3": [
+    {
+     "player": "Brock Bowers",
+     "team": "LV",
+     "why": "TE LP (ankle) for weeks."
+    },
+    {
+     "player": "Jack Bech",
+     "team": "LV",
+     "why": "WR DNP, concussion/neck."
+    },
+    {
+     "player": "Jaylen Waddle",
+     "team": "DEN",
+     "why": "New ankle listing but full practice."
+    }
+   ],
+   "clusters": [],
+   "replacements": [],
+   "conflicts": [],
+   "unknowns": [
+    {
+     "what": "Friday final injury report / game statuses",
+     "known_by": "Fri 12/18 ~1:00 PM PT"
+    }
+   ],
+   "players": [
+    {
+     "team": "LV",
+     "player": "Jack Bech",
+     "pos": "WR",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "concussion + neck",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "LV",
+     "player": "Jalen Nailor",
+     "pos": "WR",
+     "practice": "Wed LP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "knee, new",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "LV",
+     "player": "Brock Bowers",
+     "pos": "TE",
+     "practice": "Wed LP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "ankle",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "DEN",
+     "player": "Jaylen Waddle",
+     "pos": "WR",
+     "practice": "Wed FP",
      "estimated": false,
      "status": "none",
      "play_pct": 95,
      "type": "injury",
-     "note": "Elevated from practice squad for MNF (depth/special teams), not an injury item.",
-     "source": "Yahoo/PFT (Mon 12/14 2:13 PM PT)",
-     "pulled_at": "Mon 12/14 4:05 PM PT"
+     "note": "ankle, new",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    }
+   ]
+  },
+  {
+   "espn_event_id": "401873136",
+   "away": "DAL",
+   "home": "LAR",
+   "kickoff": "2026-12-20T21:25:00Z",
+   "week": 15,
+   "pulled_at": "Wed 12/16 7:05 PM PT",
+   "pulled_iso": "2026-12-16T19:05:00-08:00",
+   "sources_checked": [
+    "sicscore.com Week 15 injury report (upd 12/16)",
+    "Yahoo Sports NFL live blog (12/14-12/15)",
+    "Lines: SI/DraftKings opening (12/14) vs VegasInsider current table (upd 12/16)"
+   ],
+   "sources_unreachable": [
+    "nfl.com/injuries official team-by-team page (not pulled directly this run)",
+    "espn.com/nfl/injuries (not pulled this run)",
+    "RotoWire NFL injury report (not pulled this run)"
+   ],
+   "line_before": "LAR -6 / O/U 51.5 (DK open, 12/14)",
+   "line_now": "LAR -3.5 / O/U 51.5 (VegasInsider, 12/16) — SBR had LAR -4.5",
+   "line_moved_on_news": "Moved ~2-2.5 toward DAL; fits Stafford's elbow (UCL sprain) and McClendon's season-ending injury.",
+   "top3": [
+    {
+     "player": "Matthew Stafford",
+     "team": "LAR",
+     "why": "Playing through right-elbow UCL sprain; full practice Wed."
+    },
+    {
+     "player": "Warren McClendon Jr.",
+     "team": "LAR",
+     "why": "Starting RT out for season (tricep)."
+    },
+    {
+     "player": "Kyren Williams",
+     "team": "LAR",
+     "why": "RB LP (turf toe)."
     }
    ],
-   "pulled_iso": "2026-12-15T00:05:00Z"
+   "clusters": [],
+   "replacements": [
+    {
+     "out": "Warren McClendon Jr. (LAR RT)",
+     "replacement": "LAR swing tackle",
+     "dropoff": "moderate"
+    }
+   ],
+   "conflicts": [],
+   "unknowns": [
+    {
+     "what": "Friday final injury report / game statuses",
+     "known_by": "Fri 12/18 ~1:00 PM PT"
+    }
+   ],
+   "players": [
+    {
+     "team": "LAR",
+     "player": "Warren McClendon Jr.",
+     "pos": "RT",
+     "practice": "n/a",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "injury",
+     "note": "ruptured tricep; out for season (Mon 12/14)",
+     "source": "Yahoo Sports NFL live blog (12/14-12/15)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "LAR",
+     "player": "Davante Adams",
+     "pos": "WR",
+     "practice": "n/a",
+     "estimated": false,
+     "status": "IR",
+     "play_pct": 0,
+     "type": "injury",
+     "note": "ruptured hamstring; practice window not opening this week",
+     "source": "Yahoo Sports NFL live blog (12/14-12/15)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "LAR",
+     "player": "Matthew Stafford",
+     "pos": "QB",
+     "practice": "Wed FP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": 95,
+     "type": "injury",
+     "note": "right elbow UCL sprain",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "LAR",
+     "player": "Kyren Williams",
+     "pos": "RB",
+     "practice": "Wed LP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "turf toe",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "LAR",
+     "player": "Konata Mumpfield",
+     "pos": "WR",
+     "practice": "Wed LP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "chest",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    }
+   ]
+  },
+  {
+   "espn_event_id": "401873138",
+   "away": "DET",
+   "home": "MIN",
+   "kickoff": "2026-12-21T01:20:00Z",
+   "week": 15,
+   "pulled_at": "Wed 12/16 7:05 PM PT",
+   "pulled_iso": "2026-12-16T19:05:00-08:00",
+   "sources_checked": [
+    "Detroit Lions Podcast beat bot (official report, 12/16)",
+    "sicscore.com Week 15 injury report (upd 12/16)",
+    "SportsGamblingPodcast Week 15 injury report (12/16)",
+    "Yahoo Sports NFL live blog (12/14-12/15)",
+    "Lines: SI/DraftKings opening (12/14) vs VegasInsider current table (upd 12/16)"
+   ],
+   "sources_unreachable": [
+    "nfl.com/injuries official team-by-team page (not pulled directly this run)",
+    "espn.com/nfl/injuries (not pulled this run)",
+    "RotoWire NFL injury report (not pulled this run)"
+   ],
+   "line_before": "MIN -3 / O/U 46.5 (DK open, 12/14)",
+   "line_now": "MIN -4.5 / O/U 45.5 (VegasInsider, 12/16)",
+   "line_moved_on_news": "",
+   "top3": [
+    {
+     "player": "Jahmyr Gibbs",
+     "team": "DET",
+     "why": "LP 2nd day (ankle); Campbell plans return."
+    },
+    {
+     "player": "T.J. Hockenson",
+     "team": "MIN",
+     "why": "TE DNP (chest/illness)."
+    },
+    {
+     "player": "Chuck Clark",
+     "team": "DET",
+     "why": "Safety suspended 1 game."
+    }
+   ],
+   "clusters": [
+    "DET OT: Blake Miller + Devin Cochran DNP (knees)"
+   ],
+   "replacements": [
+    {
+     "out": "Sione Vaki (DET RB) if out",
+     "replacement": "Gibbs returning",
+     "dropoff": "small"
+    }
+   ],
+   "conflicts": [
+    "Sione Vaki: official report says concussion; Yahoo (12/14) said rib/neck. Official report wins."
+   ],
+   "unknowns": [
+    {
+     "what": "Friday final injury report / game statuses",
+     "known_by": "Fri 12/18 ~1:00 PM PT"
+    }
+   ],
+   "players": [
+    {
+     "team": "DET",
+     "player": "Jahmyr Gibbs",
+     "pos": "RB",
+     "practice": "Tue LP · Wed LP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": 80,
+     "type": "injury",
+     "note": "right ankle; missed Week 14",
+     "source": "Detroit Lions Podcast beat bot (official report, 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "DET",
+     "player": "Sione Vaki",
+     "pos": "RB",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "concussion",
+     "source": "Detroit Lions Podcast beat bot (official report, 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "DET",
+     "player": "Blake Miller",
+     "pos": "T",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "knee",
+     "source": "Detroit Lions Podcast beat bot (official report, 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "DET",
+     "player": "Devin Cochran",
+     "pos": "OL",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "knee",
+     "source": "Detroit Lions Podcast beat bot (official report, 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "DET",
+     "player": "Tyler Lacy",
+     "pos": "DL",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "shoulder",
+     "source": "Detroit Lions Podcast beat bot (official report, 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "DET",
+     "player": "Ennis Rakestraw Jr.",
+     "pos": "CB",
+     "practice": "Wed LP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "shoulder",
+     "source": "Detroit Lions Podcast beat bot (official report, 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "DET",
+     "player": "Chuck Clark",
+     "pos": "S",
+     "practice": "n/a",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "suspension",
+     "note": "1-game suspension for fighting",
+     "source": "Yahoo Sports NFL live blog (12/14-12/15)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "MIN",
+     "player": "T.J. Hockenson",
+     "pos": "TE",
+     "practice": "Wed DNP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "chest/illness; O'Connell hopes he practices Thu",
+     "source": "Detroit Lions Podcast beat bot (official report, 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "MIN",
+     "player": "Justin Jefferson",
+     "pos": "WR",
+     "practice": "Wed LP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "rest",
+     "note": "non-injury rest",
+     "source": "Detroit Lions Podcast beat bot (official report, 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "MIN",
+     "player": "Myles Price",
+     "pos": "WR",
+     "practice": "Wed LP",
+     "estimated": false,
+     "status": "none",
+     "play_pct": null,
+     "type": "injury",
+     "note": "groin",
+     "source": "Detroit Lions Podcast beat bot (official report, 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    }
+   ]
+  },
+  {
+   "espn_event_id": "401873139",
+   "away": "NE",
+   "home": "KC",
+   "kickoff": "2026-12-22T01:15:00Z",
+   "week": 15,
+   "pulled_at": "Wed 12/16 7:05 PM PT",
+   "pulled_iso": "2026-12-16T19:05:00-08:00",
+   "sources_checked": [
+    "SportsGamblingPodcast Week 15 injury report (12/16)",
+    "sicscore.com Week 15 injury report (upd 12/16)",
+    "Yahoo Sports NFL live blog (12/14-12/15)",
+    "Lines: SI/DraftKings opening (12/14) vs VegasInsider current table (upd 12/16)"
+   ],
+   "sources_unreachable": [
+    "nfl.com/injuries official team-by-team page (not pulled directly this run)",
+    "espn.com/nfl/injuries (not pulled this run)",
+    "RotoWire NFL injury report (not pulled this run)"
+   ],
+   "line_before": "KC -10.5 / O/U 39.5 (DK open, 12/14)",
+   "line_now": "KC -10.5 / O/U 38.5 (VegasInsider, 12/16)",
+   "line_moved_on_news": "",
+   "top3": [
+    {
+     "player": "Patrick Mahomes",
+     "team": "KC",
+     "why": "Hamstring on report; SGP not worried."
+    },
+    {
+     "player": "A.J. Brown",
+     "team": "NE",
+     "why": "WR out for regular season."
+    },
+    {
+     "player": "Tommy DeVito",
+     "team": "NE",
+     "why": "QB ribs; practicing, expected to play."
+    }
+   ],
+   "clusters": [],
+   "replacements": [
+    {
+     "out": "A.J. Brown (NE WR)",
+     "replacement": "NE WR depth",
+     "dropoff": "moderate"
+    }
+   ],
+   "conflicts": [
+    "TreVeyon Henderson: sicscore says NE used final IR-return designation; SGP/Yahoo say he returned to practice — consistent, no real conflict."
+   ],
+   "unknowns": [
+    {
+     "what": "Monday game statuses",
+     "known_by": "Sat 12/19 ~1 PM PT"
+    },
+    {
+     "what": "Henderson activation",
+     "known_by": "Sat 12/19 / Mon 12/21"
+    }
+   ],
+   "players": [
+    {
+     "team": "NE",
+     "player": "A.J. Brown",
+     "pos": "WR",
+     "practice": "n/a",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "injury",
+     "note": "hamstring/knee; out rest of regular season",
+     "source": "sicscore.com Week 15 injury report (upd 12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "NE",
+     "player": "Tommy DeVito",
+     "pos": "QB",
+     "practice": "practicing",
+     "estimated": false,
+     "status": "none",
+     "play_pct": 85,
+     "type": "injury",
+     "note": "ribs; 'feels great'",
+     "source": "SportsGamblingPodcast Week 15 injury report (12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "NE",
+     "player": "TreVeyon Henderson",
+     "pos": "RB",
+     "practice": "returned Tue 12/15",
+     "estimated": false,
+     "status": "IR",
+     "play_pct": null,
+     "type": "illness",
+     "note": "neurological symptoms; 21-day window opened",
+     "source": "Yahoo Sports NFL live blog (12/14-12/15)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    },
+    {
+     "team": "KC",
+     "player": "Patrick Mahomes",
+     "pos": "QB",
+     "practice": "on report (detail not found)",
+     "estimated": false,
+     "status": "none",
+     "play_pct": 90,
+     "type": "injury",
+     "note": "left hamstring",
+     "source": "SportsGamblingPodcast Week 15 injury report (12/16)",
+     "pulled_at": "Wed 12/16 7:05 PM PT"
+    }
+   ]
   }
  ]
 }
