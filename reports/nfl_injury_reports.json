@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:10:00-08:00",
+ "updated": "2026-12-17T15:55:00-08:00",
  "reports": [
   {
    "espn_event_id": "401873124",
@@ -7,42 +7,54 @@
    "home": "LAC",
    "kickoff": "2026-12-18T01:15:00Z",
    "week": 15,
-   "pulled_at": "Wed 12/16 6:55 PM PT",
+   "pulled_at": "Thu 12/17 3:55 PM PT",
    "sources_checked": [
     "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15 (official final report w/ statuses, both teams, 12/16 1:30 PM)",
     "https://www.espn.co.uk/nfl/game/_/gameId/401873124/49ers-chargers",
     "https://www.vegasinsider.com/nfl/nfl-week-15-odds-2026/",
     "https://www.covers.com/nfl/week-15-odds-opening-lines-2026",
     "https://www.si.com/betting/49ers-vs-chargers-prediction-odds-spread-injuries-trends-for-nfl-week-15-2026",
-    "https://www.chargers.com/news/nfl-betting-odds-49ers-game-picks-week-15-2026"
+    "https://www.chargers.com/news/nfl-betting-odds-49ers-game-picks-week-15-2026",
+    "https://www.profootballrumors.com/2026/12/chargers-activate-s-derwin-james-from-ir",
+    "https://www.nbcsports.com/fantasy/football/player-news/2026-12-17/chargers-activate-derwin-james-hamstring-for-tnf",
+    "https://www.yardbarker.com/nfl/articles/49ers_vs_chargers_rapoport_shares_encouraging_mike_evans_deebo_samuel_update/s1_17111_44726900",
+    "https://sports.yahoo.com/nfl/articles/insider-good-news-mike-evans-182524360.html",
+    "https://clutchpoints.com/nfl/los-angeles-chargers/chargers-news-this-tre-harris-update-will-catch-justin-herberts-attention",
+    "https://www.sportsbettingdime.com/news/nfl/final-49ers-vs-chargers-injury-reports-updates-on-deebo-evans-greenlaw-tre-harris-derwin-james/",
+    "https://www.foxsports.com/nfl/week-15-san-francisco-49ers-vs-los-angeles-chargers-dec-17-2026-game-boxscore-11098?tab=odds",
+    "https://www.vavel.com/en-us/nfl/2026/12/17/1284109-chargers-vs-49ers-live-score-nfl.html (3:04 PM PT; inactives not yet announced)",
+    "https://www.fantasypros.com/nfl/players/inactives.php (copy from 12:36 PM PT, pre-release: only Lenoir, Henley, Vidal — the players already ruled Out)",
+    "https://sports.yahoo.com/nfl/articles/chargers-veteran-makes-long-awaited-221528299.html",
+    "https://www.si.com/betting/mike-evans-injury-update-betting-impact-for-49ers-vs-chargers-in-nfl-week-15-2026"
    ],
    "sources_unreachable": [
-    "49ers.com/team/injury-report/week/REG-15 (cached copy pre-Wednesday, Wed column blank)",
-    "nfl.com/injuries — not usable for this matchup this run (stale cache / fetch failed); team-site reports used instead"
+    "Official inactives (3:45 PM PT): no fetched copy posted after 3:45 PM; legionreport.com inactives page refused the fetch (robots). Inactive status NOT confirmed this run.",
+    "nfl.com/injuries — not fetched this run",
+    "actionnetwork.com game page — fetch failed"
    ],
-   "line_before": "SF -12.5 / O/U 47.5 (DK open, Mon 12/14); most books SF -11.5 / 49.5 Mon AM",
-   "line_now": "SF -10.5 / O/U 50.5 (VegasInsider consensus, Fox, 12/16); ML SF -699 / LAC +493",
-   "line_moved_on_news": "Line came 2 pts toward LAC and total up ~3 before the final report; no source ties it to injury news (VegasInsider/Borgata calls it a possible SF lookahead spot).",
+   "line_before": "SF -12.5 / O/U 47.5 (DK open, Mon 12/14); SF -10.5 / 50.5 consensus Wed 12/16",
+   "line_now": "SF -9.5 / O/U 51, ML SF -575 (BetMGM, per SportsBettingDime 11:30 AM PT Thu); Fox Sports page Thu AM: SF -10.5 / 50.5, ML -690/+492",
+   "line_moved_on_news": "Line drifted another ~1 pt toward LAC on Thursday (to -9.5 at BetMGM) around the Derwin James activation news; no source explicitly ties the move to it.",
    "top3": [
-    {
-     "player": "Deommodore Lenoir",
-     "team": "SF",
-     "why": "OUT (knee/MCL) — SF's top CB missing; Upton Stout and Siran Neal also limited all week, so the SF secondary is thin. Helps the LAC pass game and the Over."
-    },
     {
      "player": "Derwin James Jr.",
      "team": "LAC",
-     "why": "QUESTIONABLE, still on IR with the practice window open (hamstring, LP all week). He has to be activated by Thursday afternoon to play. LAC's best defender against the SF offense."
+     "why": "ACTIVATED off IR Thu (team announcement); NY Post says expected to play. First game since Week 3 — big lift for the LAC defense vs SF, likely part of the move to +9.5. Snap count unknown."
+    },
+    {
+     "player": "Deommodore Lenoir",
+     "team": "SF",
+     "why": "OUT (knee) — SF's top CB missing; Stout and Neal limited all week. Helps the LAC pass game and the Over."
     },
     {
      "player": "Mike Evans / Deebo Samuel Sr.",
      "team": "SF",
-     "why": "Both QUESTIONABLE (Evans Achilles, Samuel shoulder), limited all week. If either sits, SF's WR depth thins — matters for the 50.5 total."
+     "why": "Both Questionable; Rapoport (Thu AM) expects both to play. Evans has played through the Q tag the last 4 games. Not officially confirmed active."
     }
    ],
    "clusters": [
     "SF secondary: Lenoir OUT; Stout and Neal LP all week (no status)",
-    "SF WR room: Evans Q, Samuel Q",
+    "SF WR room: Evans Q, Samuel Q (both expected to play per Rapoport)",
     "LAC backfield/LB: RB Vidal OUT, LB Henley OUT"
    ],
    "replacements": [
@@ -53,27 +65,29 @@
     },
     {
      "out": "Kimani Vidal (LAC RB)",
-     "replacement": "LAC backup RBs (not named in sources)",
-     "dropoff": "small-moderate"
+     "replacement": "Omarion Hampton leads; RB Jaleel McLaughlin waived Thu (PFR)",
+     "dropoff": "small"
     },
     {
      "out": "Daiyan Henley (LAC LB)",
-     "replacement": "not confirmed in sources",
+     "replacement": "not confirmed; LB Lander Barton elevated from practice squad Thu (PFR)",
      "dropoff": "moderate"
     }
    ],
    "conflicts": [
     "ESPN's earlier copy had Kimani Vidal Doubtful; official Chargers report (Wed) says OUT — official wins.",
-    "Covers article text says line moved to SF -13.5/47.5, but its own table and every other source show SF -10.5 — treated -10.5 as current."
+    "Covers article text says line moved to SF -13.5/47.5, but its own table and every other source show SF -10.5 — treated -10.5 as current.",
+    "VAVEL (3:04 PM PT) still lists Derwin James on IR; team announcement via PFR/NBC (1:06 PM PT) says activated — team announcement wins.",
+    "Lines: BetMGM SF -9.5 / 51 vs Fox Sports SF -10.5 / 50.5 (both Thu) — books differ; BetMGM figure is newer."
    ],
    "unknowns": [
     {
-     "what": "Is Derwin James activated off IR?",
-     "known_by": "Thu 12/17 afternoon (roster deadline)"
+     "what": "Official inactives for both teams (Evans, Samuel, Greenlaw, Puni, Harris, Burke, James) — not retrieved this run",
+     "known_by": "Posted ~3:45 PM PT Thu; check team X accounts before 5:15 PM PT kickoff"
     },
     {
-     "what": "Official inactives",
-     "known_by": "Thu 12/17 3:45 PM PT"
+     "what": "Derwin James snap count / role in first game back",
+     "known_by": "During game, Thu night"
     }
    ],
    "players": [
@@ -107,14 +121,14 @@
      "team": "LAC",
      "player": "Derwin James Jr.",
      "pos": "S",
-     "practice": "Mon LP (est) · Tue LP · Wed LP (est)",
+     "practice": "Mon LP (est) · Tue LP · Wed LP (est) · Thu activated from IR",
      "estimated": true,
      "status": "Questionable",
-     "play_pct": 55,
+     "play_pct": 90,
      "type": "injury",
-     "note": "hamstring; on IR, designated to return — must be activated to play",
-     "source": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15",
-     "pulled_at": "Wed 12/16 6:55 PM PT"
+     "note": "hamstring; ACTIVATED from IR Thu 12/17 (team announcement); NY Post: expected to play. Official inactives not confirmed.",
+     "source": "https://www.profootballrumors.com/2026/12/chargers-activate-s-derwin-james-from-ir ; https://www.nbcsports.com/fantasy/football/player-news/2026-12-17/chargers-activate-derwin-james-hamstring-for-tnf",
+     "pulled_at": "Thu 12/17 3:55 PM PT"
     },
     {
      "team": "LAC",
@@ -123,11 +137,11 @@
      "practice": "Mon LP (est) · Tue LP · Wed DNP (est)",
      "estimated": true,
      "status": "Questionable",
-     "play_pct": 35,
+     "play_pct": 60,
      "type": "injury",
-     "note": "back; downgraded to DNP Wednesday — trending the wrong way",
-     "source": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15",
-     "pulled_at": "Wed 12/16 6:55 PM PT"
+     "note": "back; DNP Wed but ESPN's Jeremy Fowler: 'hopes and expects to play'; final decision at stadium. Official inactives not confirmed.",
+     "source": "https://clutchpoints.com/nfl/los-angeles-chargers/chargers-news-this-tre-harris-update-will-catch-justin-herberts-attention",
+     "pulled_at": "Thu 12/17 3:55 PM PT"
     },
     {
      "team": "LAC",
@@ -201,11 +215,11 @@
      "practice": "Mon DNP (est) · Tue LP · Wed LP",
      "estimated": false,
      "status": "Questionable",
-     "play_pct": 60,
+     "play_pct": 85,
      "type": "injury",
-     "note": "Achilles; DNP→LP→LP",
-     "source": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15",
-     "pulled_at": "Wed 12/16 6:55 PM PT"
+     "note": "Achilles; Rapoport (Thu AM): 'I would expect those guys to play.' Played through Q tag last 4 games. Official inactives not confirmed.",
+     "source": "https://www.yardbarker.com/nfl/articles/49ers_vs_chargers_rapoport_shares_encouraging_mike_evans_deebo_samuel_update/s1_17111_44726900",
+     "pulled_at": "Thu 12/17 3:55 PM PT"
     },
     {
      "team": "SF",
@@ -214,11 +228,11 @@
      "practice": "Mon LP (est) · Tue LP · Wed LP",
      "estimated": false,
      "status": "Questionable",
-     "play_pct": 65,
+     "play_pct": 85,
      "type": "injury",
-     "note": "shoulder",
-     "source": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15",
-     "pulled_at": "Wed 12/16 6:55 PM PT"
+     "note": "shoulder; Rapoport (Thu AM) expects him to play. Official inactives not confirmed.",
+     "source": "https://www.yardbarker.com/nfl/articles/49ers_vs_chargers_rapoport_shares_encouraging_mike_evans_deebo_samuel_update/s1_17111_44726900",
+     "pulled_at": "Thu 12/17 3:55 PM PT"
     },
     {
      "team": "SF",
@@ -324,7 +338,8 @@
      "source": "https://www.espn.co.uk/nfl/game/_/gameId/401873124/49ers-chargers",
      "pulled_at": "Wed 12/16 6:55 PM PT"
     }
-   ]
+   ],
+   "pulled_iso": "2026-12-17T15:55:00-08:00"
   },
   {
    "espn_event_id": "401873125",
