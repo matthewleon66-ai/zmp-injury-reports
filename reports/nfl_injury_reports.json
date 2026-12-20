@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T08:32:09-08:00",
+ "updated": "2026-12-20T08:55:00-08:00",
  "reports": [
   {
    "espn_event_id": "401873133",
@@ -7,9 +7,10 @@
    "home": "GB",
    "kickoff": "2026-12-20T18:00:00Z",
    "week": 15,
-   "pulled_at": "Sun 12/20 8:32 AM PT",
-   "pulled_iso": "2026-12-20T08:32:00-08:00",
+   "pulled_at": "Sun 12/20 8:55 AM PT",
+   "pulled_iso": "2026-12-20T08:55:00-08:00",
    "sources_checked": [
+    "https://www.packers.com/news/packers-dolphins-week-15-inactives-dec-20-2026 (official inactives both teams, posted ~8:30 AM PT; read ~8:48 AM PT)",
     "https://www.cbssports.com/fantasy/football/news/dolphins-ollie-gordon-not-expected-to-play-sunday/ (RotoWire citing Rapoport, Sun 12/20 7:32 AM ET)",
     "https://heavy.com/sports/nfl/miami-dolphins/dolphins-ollie-gordon-injury-update-bad-news-playing-today/ (Sun 7:24 AM ET; quotes Rapoport X post ~7 AM ET)",
     "https://sports.yahoo.com/nfl/articles/packers-vs-dolphins-whos-whos-131503271.html (Sun 1:15 PM UTC; GB Qs Moore/Hadden/Banks are backups, Moore is primary KR/PR)",
@@ -28,13 +29,10 @@
     "https://www.fantasypros.com/nfl/players/inactives.php (captured 14:47 UTC = 6:47 AM PT; pre-inactives, Outs only)"
    ],
    "sources_unreachable": [
-    "https://www.espn.com/nfl/game/_/gameId/401873133 (fetch permission not granted; no Sunday ESPN/DK line read)",
-    "No Sunday-morning line source with timestamp found for this game; VegasInsider page still stamped Sat 12/19 4:13 PM ET",
-    "No official Dolphins.com transaction post read; MIA moves confirmed via ESPN + Dolphins On SI + NFLTradeRumors",
-    "No fresh Saturday line-move write-up for this game; VegasInsider game text still cites Thu DK note"
+    "No Sunday-morning total/ML with timestamp found this run; spread GB -13.5 last confirmed"
    ],
    "line_before": "GB -13.5 (-114) / O/U 43.5 / ML GB -900, MIA +610 (VegasInsider consensus, Sat 12/19 4:13 PM ET; open GB -14 / 43.5)",
-   "line_now": "GB -13.5 (PredictEm Sun 12/20 11:19 AM ET and Yahoo live blog Sun AM both cite -13.5; no fresh total/ML found)",
+   "line_now": "GB -13.5 (PredictEm Sun 12/20 11:19 AM ET and Yahoo live blog Sun AM both cite -13.5; no fresh total/ML found) [8:55 AM PT inactives run: no newer line found]",
    "line_moved_on_news": "No spread move found Sunday morning: still GB -13.5 after Rapoport's Gordon 'not expected to play' report (~7 AM ET). Sunday total/ML not confirmed. Weather: 38F rain/snow at Lambeau per PredictEm, could pressure the total.",
    "top3": [
     {
@@ -45,7 +43,7 @@
     {
      "player": "Ollie Gordon II",
      "team": "MIA",
-     "why": "Rapoport (Sun ~7 AM ET): not expected to play (ankle). Kaytron Allen / Jaylen Wright lead, Carlos Washington Jr. reserve."
+     "why": "OUT (official inactive, ankle). Allen/Wright carry the load. Rapoport (Sun ~7 AM ET): not expected to play (ankle). Kaytron Allen / Jaylen Wright lead, Carlos Washington Jr. reserve."
     },
     {
      "player": "GB DL/secondary (Brooks IR, Cisse, Brinson, Oliver OUT)",
@@ -57,7 +55,9 @@
     "GB DL: DT Brooks IR (Sat), DT Brinson OUT (IR window), EDGE Oliver OUT (IR window); DT Mazi Smith elevated",
     "GB CB: Cisse OUT, Hadden Q (hamstring)",
     "MIA S: Trader DOUBTFUL, Anderson Q; S Major Burns elevated",
-    "MIA RB: Gordon not expected to play (Rapoport Sun); Allen / Wright lead, Carlos Washington Jr. signed"
+    "MIA RB: Gordon not expected to play (Rapoport Sun); Allen / Wright lead, Carlos Washington Jr. signed",
+    "GB OL: G Aaron Banks inactive (2nd straight), G/T Jennings + C/G Burton also inactive",
+    "MIA S: Trader inactive; Anderson active"
    ],
    "replacements": [
     {
@@ -96,11 +96,7 @@
    ],
    "unknowns": [
     {
-     "what": "Inactives (Gordon expected inactive; Trader doubtful; Anderson, Hadden, Banks, Skyy Moore Q) - not posted as of 8:31 AM PT. Checked again ~8:31 AM PT: official inactives not yet found online (FantasyPros list captured 6:47 AM PT shows only already-ruled-out players; MIA blank; legionreport CLE/NYG inactives page blocked by robots).",
-     "known_by": "Sun 12/20 8:30 AM PT"
-    },
-    {
-     "what": "Sunday-morning total/ML (only -13.5 spread re-confirmed)",
+     "what": "Sunday total/ML (only GB -13.5 confirmed)",
      "known_by": "kickoff 10:00 AM PT"
     }
    ],
@@ -166,9 +162,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "ankle (high ankle sprain); OUT; not placed on IR Sat; Valentine starts",
-     "source": "https://fox11online.com/sports/packers-and-nfl/packers-place-brooks-on-ir-willis-set-to-start-against-former-team",
-     "pulled_at": "Sat 12/19 6:45 PM PT"
+     "note": "INACTIVE (official list). ankle | prior: ankle (high ankle sprain); OUT; not placed on IR Sat; Valentine starts",
+     "source": "official inactives — https://www.packers.com/news/packers-dolphins-week-15-inactives-dec-20-2026",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "GB",
@@ -189,12 +185,12 @@
      "pos": "G",
      "practice": "Wed LP (est) · Thu LP · Fri LP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 65,
+     "status": "Out",
+     "play_pct": 0,
      "type": "injury",
-     "note": "elbow/shoulder; LP all week; no Sunday update found (still listed per PredictEm Sun 9:20 AM CT check)",
-     "source": "https://www.packers.com/news/packers-list-three-questionable-rule-out-four-vs-dolphins-week-15-injury-report",
-     "pulled_at": "Fri 12/18 7:30 PM PT"
+     "note": "INACTIVE (official list). elbow/shoulder; 2nd straight game missed | prior: elbow/shoulder; LP all week; no Sunday update found (still listed per PredictEm Sun 9:20 AM CT check)",
+     "source": "official inactives — https://www.packers.com/news/packers-dolphins-week-15-inactives-dec-20-2026",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "GB",
@@ -202,12 +198,12 @@
      "pos": "WR",
      "practice": "Wed LP (est) · Thu LP · Fri LP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 60,
+     "status": "none",
+     "play_pct": 95,
      "type": "injury",
-     "note": "rib; LP all week; no Sunday update found (still listed per PredictEm Sun 9:20 AM CT check)",
-     "source": "https://www.packers.com/news/packers-list-three-questionable-rule-out-four-vs-dolphins-week-15-injury-report",
-     "pulled_at": "Fri 12/18 7:30 PM PT"
+     "note": "ACTIVE (official inactives). Was Q (rib); team headline: active. | prior: rib; LP all week; no Sunday update found (still listed per PredictEm Sun 9:20 AM CT check)",
+     "source": "official inactives (not on list) — https://www.packers.com/news/packers-dolphins-week-15-inactives-dec-20-2026",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "GB",
@@ -241,12 +237,12 @@
      "pos": "CB",
      "practice": "Wed — · Thu — · Fri LP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 50,
+     "status": "none",
+     "play_pct": 95,
      "type": "injury",
-     "note": "hamstring; added Fri; no Sunday update found (still listed per PredictEm Sun 9:20 AM CT check)",
-     "source": "https://www.packers.com/news/packers-list-three-questionable-rule-out-four-vs-dolphins-week-15-injury-report",
-     "pulled_at": "Fri 12/18 7:30 PM PT"
+     "note": "ACTIVE (official inactives). Was Q (hamstring). | prior: hamstring; added Fri; no Sunday update found (still listed per PredictEm Sun 9:20 AM CT check)",
+     "source": "official inactives (not on list) — https://www.packers.com/news/packers-dolphins-week-15-inactives-dec-20-2026",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "MIA",
@@ -257,9 +253,9 @@
      "status": "none",
      "play_pct": 95,
      "type": "injury",
-     "note": "groin/core; ACTIVATED from IR Sat 12/19, will start vs former team; McCord backup",
-     "source": "https://www.espn.com/nfl/story/_/id/50829137/dolphins-activate-qb-malik-willis-injured-reserve",
-     "pulled_at": "Sat 12/19 6:45 PM PT"
+     "note": "ACTIVE (official inactives). Was Q (groin) per Fri report; active. | prior: groin/core; ACTIVATED from IR Sat 12/19, will start vs former team; McCord backup",
+     "source": "official inactives (not on list) — https://www.packers.com/news/packers-dolphins-week-15-inactives-dec-20-2026",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "MIA",
@@ -267,12 +263,12 @@
      "pos": "RB",
      "practice": "Wed DNP · Thu LP · Fri LP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 10,
+     "status": "Out",
+     "play_pct": 0,
      "type": "injury",
-     "note": "ankle; Q; Rapoport Sun ~7 AM ET: NOT expected to play. Allen/Wright lead, Carlos Washington Jr. reserve. Official at inactives",
-     "source": "https://www.cbssports.com/fantasy/football/news/dolphins-ollie-gordon-not-expected-to-play-sunday/",
-     "pulled_at": "Sun 12/20 8:25 AM PT"
+     "note": "INACTIVE (official list). ankle | prior: ankle; Q; Rapoport Sun ~7 AM ET: NOT expected to play. Allen/Wright lead, Carlos Washington Jr. reserve. Official at inactives",
+     "source": "official inactives — https://www.packers.com/news/packers-dolphins-week-15-inactives-dec-20-2026",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "MIA",
@@ -280,12 +276,12 @@
      "pos": "S",
      "practice": "Wed DNP · Thu DNP · Fri DNP",
      "estimated": false,
-     "status": "Doubtful",
-     "play_pct": 15,
+     "status": "Out",
+     "play_pct": 0,
      "type": "injury",
-     "note": "groin/quad; DNP all week; Anderson would start; no Sunday update found (still listed per PredictEm Sun 9:20 AM CT check)",
-     "source": "https://www.packers.com/news/packers-list-three-questionable-rule-out-four-vs-dolphins-week-15-injury-report",
-     "pulled_at": "Fri 12/18 7:30 PM PT"
+     "note": "INACTIVE (official list). groin/quad | prior: groin/quad; DNP all week; Anderson would start; no Sunday update found (still listed per PredictEm Sun 9:20 AM CT check)",
+     "source": "official inactives — https://www.packers.com/news/packers-dolphins-week-15-inactives-dec-20-2026",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "MIA",
@@ -306,12 +302,12 @@
      "pos": "S",
      "practice": "Wed LP · Thu FP · Fri FP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 75,
+     "status": "none",
+     "play_pct": 95,
      "type": "injury",
-     "note": "neck; FP Thu-Fri; Q; S Major Burns elevated Sat (On SI tied the move to Anderson's neck); no Sunday update found (still listed per PredictEm Sun 9:20 AM CT check)",
-     "source": "https://sports.yahoo.com/nfl/articles/dolphins-saturday-updates-week-15-192546052.html",
-     "pulled_at": "Sat 12/19 6:45 PM PT"
+     "note": "ACTIVE (official inactives). Was Q (neck). | prior: neck; FP Thu-Fri; Q; S Major Burns elevated Sat (On SI tied the move to Anderson's neck); no Sunday update found (still listed per PredictEm Sun 9:20 AM CT check)",
+     "source": "official inactives (not on list) — https://www.packers.com/news/packers-dolphins-week-15-inactives-dec-20-2026",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "MIA",
@@ -429,6 +425,97 @@
      "note": "knee",
      "source": "https://www.packers.com/news/packers-list-three-questionable-rule-out-four-vs-dolphins-week-15-injury-report",
      "pulled_at": "Fri 12/18 7:30 PM PT"
+    },
+    {
+     "team": "GB",
+     "player": "MarShawn Lloyd",
+     "pos": "RB",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). healthy scratch",
+     "source": "official inactives — https://www.packers.com/news/packers-dolphins-week-15-inactives-dec-20-2026",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "GB",
+     "player": "Jager Burton",
+     "pos": "C/G",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). healthy scratch",
+     "source": "official inactives — https://www.packers.com/news/packers-dolphins-week-15-inactives-dec-20-2026",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "GB",
+     "player": "Donovan Jennings",
+     "pos": "G/T",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). healthy scratch",
+     "source": "official inactives — https://www.packers.com/news/packers-dolphins-week-15-inactives-dec-20-2026",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "GB",
+     "player": "Tanner Arkin",
+     "pos": "TE",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). healthy scratch",
+     "source": "official inactives — https://www.packers.com/news/packers-dolphins-week-15-inactives-dec-20-2026",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "MIA",
+     "player": "Brady Cook",
+     "pos": "QB",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). 3rd QB",
+     "source": "official inactives — https://www.packers.com/news/packers-dolphins-week-15-inactives-dec-20-2026",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "MIA",
+     "player": "Marcellas Dial Jr.",
+     "pos": "CB",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). healthy scratch",
+     "source": "official inactives — https://www.packers.com/news/packers-dolphins-week-15-inactives-dec-20-2026",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "MIA",
+     "player": "Christian Haynes",
+     "pos": "G",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). healthy scratch",
+     "source": "official inactives — https://www.packers.com/news/packers-dolphins-week-15-inactives-dec-20-2026",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     }
    ]
   },
@@ -438,9 +525,11 @@
    "home": "TEN",
    "kickoff": "2026-12-20T18:00:00Z",
    "week": 15,
-   "pulled_at": "Sun 12/20 8:32 AM PT",
-   "pulled_iso": "2026-12-20T08:32:00-08:00",
+   "pulled_at": "Sun 12/20 8:55 AM PT",
+   "pulled_iso": "2026-12-20T08:55:00-08:00",
    "sources_checked": [
+    "https://www.colts.com/news/colts-announce-7-inactive-players-for-week-15-game-vs-tennessee-titans (IND official inactives, posted ~8:32 AM PT; read ~8:52 AM PT)",
+    "https://www.espn.com/nfl/game/_/gameId/401873131/colts-titans (no inactives; IND -1.5 DK, stored copy)",
     "https://www.espn.com/nfl/game/_/gameId/401873131/colts-titans (DraftKings line, captured Sun 12/20 07:02 UTC = Sat 11:02 PM PT)",
     "https://www.vavel.com/en-us/nfl/2026/12/20/1284626-colts-vs-titans-live-nfl-score-updates-and-touchdowns.html (live blog, upd Sun 10:43 AM ET; inactives not yet posted)",
     "https://sports.yahoo.com/nfl/articles/colts-beat-titans-27-24-111500385.html (Sun 11:15 AM UTC; QBs Richardson & Ward)",
@@ -458,12 +547,11 @@
     "https://www.fantasypros.com/nfl/players/inactives.php (captured 14:47 UTC = 6:47 AM PT; pre-inactives, Outs only)"
    ],
    "sources_unreachable": [
-    "No Sunday insider report found on CB Johnathan Edwards (illness) or Latham",
-    "Colts/Titans inactives not posted as of 8:25 AM PT",
-    "Alec Pierce not re-confirmed"
+    "Titans official inactives not found (tennesseetitans.com / aggregators had no list at 8:55 AM PT)",
+    "No fresh Sunday line found"
    ],
    "line_before": "IND -1.5 (-106) / O/U 47.5 / ML IND -117, TEN -101 (VegasInsider consensus, Sat 12/19 4:13 PM ET; open TEN -1.5 / 46.5)",
-   "line_now": "IND -1.5 (+103) / O/U 48.5 / ML IND -107, TEN -111 (DraftKings via ESPN, captured Sat 12/19 11:02 PM PT; DK open IND -1.5 / 47.5). Covers shows IND -1.5 / 48.",
+   "line_now": "IND -1.5 (+103) / O/U 48.5 / ML IND -107, TEN -111 (DraftKings via ESPN, captured Sat 12/19 11:02 PM PT; DK open IND -1.5 / 47.5). Covers shows IND -1.5 / 48. [8:55 AM PT inactives run: no newer line found]",
    "line_moved_on_news": "Spread flat at IND -1.5 but juice moved toward TEN (DK IND +103, ML nearly pick'em IND -107/TEN -111) and total up to 48-48.5. Coincides with Skoronski activation/Walley clear; not clearly tied to one item. No Sunday-morning number with a time stamp found.",
    "top3": [
     {
@@ -524,16 +612,12 @@
    ],
    "unknowns": [
     {
-     "what": "Edwards (illness), Latham (shoulder), Skoronski & Clemons (Q) final status; inactives not posted as of 8:31 AM PT. Checked again ~8:31 AM PT: official inactives not yet found online (FantasyPros list captured 6:47 AM PT shows only already-ruled-out players; MIA blank; legionreport CLE/NYG inactives page blocked by robots).",
-     "known_by": "Sun 12/20 8:30 AM PT (inactives)"
+     "what": "TEN inactives: JC Latham (Q, shoulder) and Peter Skoronski (Q, hamstring) final calls",
+     "known_by": "already posted ~8:30 AM PT — check tennesseetitans.com before 10:00 AM PT kickoff"
     },
     {
-     "what": "QB starters: Yahoo (Sun) and VAVEL expect IND Anthony Richardson and TEN Cam Ward; not officially confirmed",
-     "known_by": "Sun 12/20 8:30 AM PT"
-    },
-    {
-     "what": "TEN punter with Townsend out (not named in sources)",
-     "known_by": "Sun 12/20 8:30 AM PT"
+     "what": "QB starters (Richardson / Ward expected) not officially confirmed",
+     "known_by": "kickoff 10:00 AM PT"
     }
    ],
    "players": [
@@ -572,9 +656,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "ankle; ruled out Fri, 2nd straight missed game; Tuimoloau starts",
-     "source": "https://www.colts.com/news/who-s-in-who-s-out-colts-rule-three-out-ahead-of-sunday",
-     "pulled_at": "Fri 12/18 7:30 PM PT"
+     "note": "INACTIVE (official list). ankle | prior: ankle; ruled out Fri, 2nd straight missed game; Tuimoloau starts",
+     "source": "official inactives — https://www.colts.com/news/colts-announce-7-inactive-players-for-week-15-game-vs-tennessee-titans",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "IND",
@@ -611,9 +695,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "knee; ruled out Fri",
-     "source": "https://www.colts.com/news/who-s-in-who-s-out-colts-rule-three-out-ahead-of-sunday",
-     "pulled_at": "Fri 12/18 7:30 PM PT"
+     "note": "INACTIVE (official list). knee | prior: knee; ruled out Fri",
+     "source": "official inactives — https://www.colts.com/news/colts-announce-7-inactive-players-for-week-15-game-vs-tennessee-titans",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "IND",
@@ -634,12 +718,12 @@
      "pos": "DE",
      "practice": "Wed FP · Thu FP · Fri ?",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 85,
+     "status": "none",
+     "play_pct": 95,
      "type": "injury",
-     "note": "toe; ACTIVATED from IR Sat 12/19; Friday game status Q; no Sunday update found",
-     "source": "https://www.colts.com/news/colts-activate-de-micheal-clemons-from-ir-place-te-will-mallory-on-ir-elevate-te-sean-mckeon-de-cameron-sample-from-practice-squad-to-active-roster-sign-cb-kenneth-harris-to-53-man-roster-release-de-carl-lawson",
-     "pulled_at": "Sat 12/19 6:45 PM PT"
+     "note": "ACTIVE (official inactives). Activated off IR Sat; first game since Week 2 toe injury. | prior: toe; ACTIVATED from IR Sat 12/19; Friday game status Q; no Sunday update found",
+     "source": "official inactives (not on list) — https://www.colts.com/news/colts-announce-7-inactive-players-for-week-15-game-vs-tennessee-titans",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "IND",
@@ -676,9 +760,9 @@
      "status": "Questionable",
      "play_pct": 80,
      "type": "injury",
-     "note": "shoulder; DNP→LP→FP; no Sunday update found",
+     "note": "UNRESOLVED: Titans official inactives not found by 8:55 AM PT; play_pct from practice trend (LP→FP). | shoulder; DNP→LP→FP; no Sunday update found",
      "source": "https://www.tennesseetitans.com/news/quick-hits-on-the-titans-from-friday-of-colts-week-x8041",
-     "pulled_at": "Fri 12/18 7:30 PM PT"
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "TEN",
@@ -741,9 +825,9 @@
      "status": "Questionable",
      "play_pct": 80,
      "type": "injury",
-     "note": "hamstring; ACTIVATED from IR Sat 12/19; Friday game status Q, FP Fri; no Sunday update found",
+     "note": "UNRESOLVED: Titans official inactives not found by 8:55 AM PT; play_pct from practice trend (LP→FP). | hamstring; ACTIVATED from IR Sat 12/19; Friday game status Q, FP Fri; no Sunday update found",
      "source": "https://www.tennesseetitans.com/news/titans-activate-g-peter-skoronski-from-injured-reserve",
-     "pulled_at": "Sat 12/19 6:45 PM PT"
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "TEN",
@@ -868,12 +952,77 @@
      "pos": "CB",
      "practice": "Fri DNP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 50,
+     "status": "none",
+     "play_pct": 95,
      "type": "illness",
-     "note": "illness; added Fri; no Sunday update found",
-     "source": "https://sports.yahoo.com/nfl/articles/colts-rb-seth-mcgowan-returns-001708328.html",
-     "pulled_at": "Fri 12/18 7:30 PM PT"
+     "note": "ACTIVE (official inactives). Was Q (illness). | prior: illness; added Fri; no Sunday update found",
+     "source": "official inactives (not on list) — https://www.colts.com/news/colts-announce-7-inactive-players-for-week-15-game-vs-tennessee-titans",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "IND",
+     "player": "Shane Buechele",
+     "pos": "QB",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). 3rd QB",
+     "source": "official inactives — https://www.colts.com/news/colts-announce-7-inactive-players-for-week-15-game-vs-tennessee-titans",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "IND",
+     "player": "Kenneth Harris",
+     "pos": "CB",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). healthy scratch (signed Sat)",
+     "source": "official inactives — https://www.colts.com/news/colts-announce-7-inactive-players-for-week-15-game-vs-tennessee-titans",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "IND",
+     "player": "Easton Kilty",
+     "pos": "G",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). healthy scratch",
+     "source": "official inactives — https://www.colts.com/news/colts-announce-7-inactive-players-for-week-15-game-vs-tennessee-titans",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "IND",
+     "player": "Wanya Morris",
+     "pos": "T",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). healthy scratch",
+     "source": "official inactives — https://www.colts.com/news/colts-announce-7-inactive-players-for-week-15-game-vs-tennessee-titans",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "IND",
+     "player": "Tim Smith",
+     "pos": "DT",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). healthy scratch",
+     "source": "official inactives — https://www.colts.com/news/colts-announce-7-inactive-players-for-week-15-game-vs-tennessee-titans",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     }
    ]
   },
@@ -883,9 +1032,12 @@
    "home": "NYG",
    "kickoff": "2026-12-20T18:00:00Z",
    "week": 15,
-   "pulled_at": "Sun 12/20 8:32 AM PT",
-   "pulled_iso": "2026-12-20T08:32:00-08:00",
+   "pulled_at": "Sun 12/20 8:55 AM PT",
+   "pulled_iso": "2026-12-20T08:55:00-08:00",
    "sources_checked": [
+    "https://sports.yahoo.com/nfl/articles/denzel-boston-play-browns-against-163056972.html (Akron Beacon Journal via Yahoo, 8:30 AM PT: Boston active; partial CLE inactives match)",
+    "https://www.rotoballer.com/player-news/denzel-boston-active-for-browns-sunday/2026796 (8:36 AM PT)",
+    "https://jingletree.com/who-s-out-for-giants-vs-browns-full-inactive-list-and-what-it-means-328582.html (SI-syndicated full NYG + CLE inactive lists; page undated, matches Beacon Journal on CLE)",
     "https://www.cbssports.com/fantasy/football/news/browns-denzel-boston-expected-to-be-active-sunday/ (RotoWire citing Pelissero, Sun 12/20 7:08 AM ET)",
     "https://www.brownsnation.com/browns-make-final-call-on-denzel-bostons-sunday-status/ (Sun 12:53 UTC; Boston expected to play per Pelissero)",
     "https://sports.yahoo.com/nfl/articles/denzel-boston-playing-today-report-115737430.html (The Big Lead, Sun 11:57 AM UTC)",
@@ -901,15 +1053,12 @@
     "https://www.fantasypros.com/nfl/players/inactives.php (captured 14:47 UTC = 6:47 AM PT; pre-inactives, Outs only)"
    ],
    "sources_unreachable": [
-    "https://www.espn.com/nfl/game/_/gameId/401873130 (fetch permission not granted; no Sunday DK line read)",
-    "Browns/Giants inactives not posted as of 8:25 AM PT",
-    "covers.com Browns-Giants preview (client error)",
-    "Yahoo 'Browns Week 15 opponent loses QB' article (fetch failed; likely stale — giants.com lists Dart on IR since Sept)",
-    "No official Browns/Giants transaction post read; moves confirmed via SI, Dawgs By Nature, NFLTradeRumors",
-    "https://legionreport.com/browns-vs-giants-inactives/ (robots disallowed)"
+    "https://www.dawgsbynature.com/cleveland-browns-injuries/141381/browns-giants-inactives-cleveland-updates-status-on-the-weekly-denzel-boston-watch (robots-blocked)",
+    "giants.com inactives post not found; NYG list from one syndicated source only",
+    "No Sunday-morning line found"
    ],
    "line_before": "NYG -3 (-101) / O/U 41.5 / ML NYG -146, CLE +123 (VegasInsider consensus, Sat 12/19 4:13 PM ET; open NYG -2.5 / 37.5)",
-   "line_now": "No Sunday-morning line found; last confirmed NYG -3 (-101) / 41.5 / NYG -146 (VegasInsider Sat 4:13 PM ET)",
+   "line_now": "No Sunday-morning line found; last confirmed NYG -3 (-101) / 41.5 / NYG -146 (VegasInsider Sat 4:13 PM ET) [8:55 AM PT inactives run: no newer line found]",
    "line_moved_on_news": "Unknown for Sunday morning: no timestamped Sunday line found. Through Saturday no move on Boston/kicker news.",
    "top3": [
     {
@@ -975,16 +1124,13 @@
     "Boston Fri: Yardbarker 'limited'; others just 'returned to practice'. LP used.",
     "Korie Black: Friday listed Q (IR, designated to return); Giants made only one Sat move (Sauls), so Black was not activated by the 4 PM ET deadline and cannot play. Treated as IR.",
     "Browns Fri participation: the Friday report had no data; the official Giants.com final report shows FP Fri for Collins, Fannin, Howard, Jenkins, McGuire, Verse. Official used.",
-    "Search result 'Giants vs Browns Week 15 inactives' (inkl) is an old (Daniel Jones/Colt McCoy era) article, not 2026 - ignored."
+    "Search result 'Giants vs Browns Week 15 inactives' (inkl) is an old (Daniel Jones/Colt McCoy era) article, not 2026 - ignored.",
+    "NYG inactives: only source is an undated SI-syndicated page (Jingletree); no giants.com post found. CLE side matches Akron Beacon Journal — used, flagged."
    ],
    "unknowns": [
     {
-     "what": "Inactives (Boston expected active; Zvada active for kickoffs?) - not posted as of 8:31 AM PT. Checked again ~8:31 AM PT: official inactives not yet found online (FantasyPros list captured 6:47 AM PT shows only already-ruled-out players; MIA blank; legionreport CLE/NYG inactives page blocked by robots).",
-     "known_by": "Sun 12/20 8:30 AM PT"
-    },
-    {
-     "what": "QB starters: giants.com (12/16) has J.J. McCarthy (NYG) and Shedeur Sanders (CLE) as starters; not re-confirmed Sunday",
-     "known_by": "Sun 12/20 8:30 AM PT"
+     "what": "QB starters (Sanders CLE / McCarthy NYG expected) not re-confirmed Sunday",
+     "known_by": "kickoff 10:00 AM PT"
     },
     {
      "what": "Sunday-morning line",
@@ -1001,9 +1147,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "concussion; ruled out Fri, 2nd straight game; Sanders/Sampson lead backfield",
-     "source": "https://dawgpounddaily.com/browns-week-15-injury-report-quinshon-judkins-out-denzel-boston-still-in-play-01ma5dvc8zbr",
-     "pulled_at": "Fri 12/18 7:30 PM PT"
+     "note": "INACTIVE (official list). concussion | prior: concussion; ruled out Fri, 2nd straight game; Sanders/Sampson lead backfield",
+     "source": "official inactives — https://jingletree.com/who-s-out-for-giants-vs-browns-full-inactive-list-and-what-it-means-328582.html",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "CLE",
@@ -1011,12 +1157,12 @@
      "pos": "WR",
      "practice": "Wed DNP · Thu DNP · Fri LP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 85,
+     "status": "none",
+     "play_pct": 95,
      "type": "injury",
-     "note": "concussion/quad; cleared protocol Sat; still Q (quad). Pelissero Sun ~7 AM ET: expected to play; Big Lead: full workload would be a surprise. Final word at inactives",
-     "source": "https://www.cbssports.com/fantasy/football/news/browns-denzel-boston-expected-to-be-active-sunday/",
-     "pulled_at": "Sun 12/20 8:25 AM PT"
+     "note": "ACTIVE (official inactives). Cleared concussion protocol; active (Akron Beacon Journal 8:30 AM PT, RotoBaller 8:36 AM PT). | prior: concussion/quad; cleared protocol Sat; still Q (quad). Pelissero Sun ~7 AM ET: expected to play; Big Lead: full workload would be a surprise. Final word at inactives",
+     "source": "official inactives (not on list) — https://sports.yahoo.com/nfl/articles/denzel-boston-play-browns-against-163056972.html",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "CLE",
@@ -1118,9 +1264,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "shoulder; ruled out; Josh Sills starts at RG",
-     "source": "https://www.si.com/nfl/giants/onsi/giants-francis-mauigoa-darnell-mooney-out-vs-browns-01ma5jpz8xe1",
-     "pulled_at": "Fri 12/18 7:30 PM PT"
+     "note": "INACTIVE (official list). shoulder; Josh Sills starts at RG | prior: shoulder; ruled out; Josh Sills starts at RG",
+     "source": "official inactives — https://jingletree.com/who-s-out-for-giants-vs-browns-full-inactive-list-and-what-it-means-328582.html",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "NYG",
@@ -1131,9 +1277,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "knee; ruled out; Jalin Hyatt more snaps",
-     "source": "https://www.si.com/nfl/giants/onsi/giants-francis-mauigoa-darnell-mooney-out-vs-browns-01ma5jpz8xe1",
-     "pulled_at": "Fri 12/18 7:30 PM PT"
+     "note": "INACTIVE (official list). knee | prior: knee; ruled out; Jalin Hyatt more snaps",
+     "source": "official inactives — https://jingletree.com/who-s-out-for-giants-vs-browns-full-inactive-list-and-what-it-means-328582.html",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "NYG",
@@ -1209,9 +1355,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "concussion; ruled out Fri",
-     "source": "https://www.brownsnation.com/two-browns-players-ruled-out-for-giants-game/",
-     "pulled_at": "Fri 12/18 7:30 PM PT"
+     "note": "INACTIVE (official list). concussion | prior: concussion; ruled out Fri",
+     "source": "official inactives — https://jingletree.com/who-s-out-for-giants-vs-browns-full-inactive-list-and-what-it-means-328582.html",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "NYG",
@@ -1245,12 +1391,116 @@
      "pos": "K",
      "practice": "n/a",
      "estimated": false,
-     "status": "none",
-     "play_pct": null,
+     "status": "Out",
+     "play_pct": 0,
      "type": "coach_decision",
-     "note": "rookie K replaced as kicker by elevated Ben Sauls (Harbaugh); may still handle kickoffs if active",
-     "source": "https://www.si.com/nfl/giants/onsi/giants-elevate-ben-sauls-dalen-cambre-browns-justin-tucker-01ma83fyg37v",
-     "pulled_at": "Sat 12/19 6:45 PM PT"
+     "note": "INACTIVE (official list). healthy scratch; Ben Sauls kicks | prior: rookie K replaced as kicker by elevated Ben Sauls (Harbaugh); may still handle kickoffs if active",
+     "source": "official inactives — https://jingletree.com/who-s-out-for-giants-vs-browns-full-inactive-list-and-what-it-means-328582.html",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "CLE",
+     "player": "Isaiah Bond",
+     "pos": "WR",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). healthy scratch",
+     "source": "official inactives — https://jingletree.com/who-s-out-for-giants-vs-browns-full-inactive-list-and-what-it-means-328582.html",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "CLE",
+     "player": "Taylen Green",
+     "pos": "QB",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). emergency 3rd QB",
+     "source": "official inactives — https://jingletree.com/who-s-out-for-giants-vs-browns-full-inactive-list-and-what-it-means-328582.html",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "CLE",
+     "player": "Justin Jefferson",
+     "pos": "LB",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). healthy scratch",
+     "source": "official inactives — https://jingletree.com/who-s-out-for-giants-vs-browns-full-inactive-list-and-what-it-means-328582.html",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "CLE",
+     "player": "Toriano Pride Jr.",
+     "pos": "CB",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). healthy scratch",
+     "source": "official inactives — https://jingletree.com/who-s-out-for-giants-vs-browns-full-inactive-list-and-what-it-means-328582.html",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "CLE",
+     "player": "Parker Brailsford",
+     "pos": "C",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). healthy scratch",
+     "source": "official inactives — https://jingletree.com/who-s-out-for-giants-vs-browns-full-inactive-list-and-what-it-means-328582.html",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "NYG",
+     "player": "J.C. Davis",
+     "pos": "OL",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). healthy scratch",
+     "source": "official inactives — https://jingletree.com/who-s-out-for-giants-vs-browns-full-inactive-list-and-what-it-means-328582.html",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "NYG",
+     "player": "Tavierre Thomas",
+     "pos": "DB",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). healthy scratch",
+     "source": "official inactives — https://jingletree.com/who-s-out-for-giants-vs-browns-full-inactive-list-and-what-it-means-328582.html",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "NYG",
+     "player": "Von Miller",
+     "pos": "OLB",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). healthy scratch",
+     "source": "official inactives — https://jingletree.com/who-s-out-for-giants-vs-browns-full-inactive-list-and-what-it-means-328582.html",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     }
    ]
   },
@@ -1260,8 +1510,10 @@
    "home": "PIT",
    "kickoff": "2026-12-20T18:00:00Z",
    "week": 15,
-   "pulled_at": "Sun 12/20 8:32 AM PT",
+   "pulled_at": "Sun 12/20 8:55 AM PT",
    "sources_checked": [
+    "https://steelersdepot.com/2026/12/steelers-vs-ravens-inactives-for-week-15/ (both teams official inactives, posted 8:35 AM PT; read ~8:48 AM PT)",
+    "https://sports.yahoo.com/nfl/live/steelers-ravens-score-live-updates-news-highlights-stats-week-15-afc-north-163111237.html (Boswell out confirmed 8:14 AM PT)",
     "https://steelersdepot.com/2026/12/rapoport-chris-boswell-expected-to-miss-ravens-game-michael-badgley-to-kick/ (Rapoport: Badgley to kick; update 11:02 AM ET: Steelers officially rule Boswell OUT per Burt Lauten; Sun 12/20 ~8:00 AM PT)",
     "https://www.cbssports.com/fantasy/football/news/steelers-chris-boswell-officially-ruled-out-vs-baltimore/ (Boswell downgraded Q->Out, Sun 12/20 11:05 AM ET)",
     "https://www.rotowire.com/betting/nfl/game.php?id=2978717 (Dec 20 items: Boswell downgraded to out, Badgley kicks; inactives 'none reported yet'; lead, confirmed above)",
@@ -1280,12 +1532,11 @@
     "https://nfltraderumors.co/nfl-transactions-saturday-12-19-2/ (league-wide Sat transactions; lead, confirmed above)"
    ],
    "sources_unreachable": [
-    "Official inactives not posted as of last check (~8:15 AM PT); due ~8:30 AM PT",
-    "No Sunday insider/beat report found on Mike Green (foot, Q)",
-    "https://www.steelers.com/news/week-15-injury-report-ravens (official; not re-fetched)"
+    "https://legionreport.com/ravens-vs-steelers-inactives/ (robots-blocked)",
+    "No sportsbook line newer than Sun ~5:41 AM PT read; Kalshi last read 7:41 AM PT"
    ],
    "line_before": "PIT -2.5 / O/U 40.5 / ML PIT 58¢, BAL 43¢ (Kalshi, Sat 12/19 4:19 PM PT); sportsbooks 39.5 earlier in week (WagerTalk 12/17)",
-   "line_now": "PIT -2.5 (FanDuel -115; BetRivers PIT -3) / O/U 40.5 at sportsbooks / ML PIT -141 (DK), BAL +124 (FD) (rg.org, Sun 12/20 morning, read ~5:41 AM PT). Kalshi Sun 10:41 AM ET (7:41 PT): PIT 57-58¢, 'PIT by >2.5' 52¢, total now Over 39.5 at 50¢ (was 40.5 Sat).",
+   "line_now": "PIT -2.5 (FanDuel -115; BetRivers PIT -3) / O/U 40.5 at sportsbooks / ML PIT -141 (DK), BAL +124 (FD) (rg.org, Sun 12/20 morning, read ~5:41 AM PT). Kalshi Sun 10:41 AM ET (7:41 PT): PIT 57-58¢, 'PIT by >2.5' 52¢, total now Over 39.5 at 50¢ (was 40.5 Sat). [8:55 AM PT inactives run: no newer line found]",
    "line_moved_on_news": "Spread unchanged at PIT -2.5. Kalshi's total line dropped 40.5→39.5 Sunday morning, around the time Badgley-to-kick reports surfaced; sportsbooks still 40.5 at last read (before the official Boswell OUT at ~8:02 AM PT). The 1-pt dip fits the kicker news but can't be confirmed as caused by it.",
    "top3": [
     {
@@ -1294,9 +1545,9 @@
      "why": "NEW: Downgraded Questionable→OUT Sun morning (back), official via Steelers' Burt Lauten; Rapoport first reported it. Michael Badgley (elevated Sat) kicks and handles kickoffs. Boswell's first missed game of 2026 (29/34 FG). Matters in a ~40 total game."
     },
     {
-     "player": "Mike Green (Q) + Hendrickson (IR)",
+     "player": "Mike Green (ACTIVE) + Hendrickson (IR)",
      "team": "BAL",
-     "why": "Green (foot) DNP Thu→LP Fri, still Questionable; no Sat/Sun insider update found. Hendrickson IR. Isaac signed, Rucker elevated as edge cover. Decided at inactives (~8:30 AM PT)."
+     "why": "Green (foot) active per official inactives — BAL keeps its top healthy pass rusher (10 sacks); Hendrickson still IR. Slight help for BAL vs. the injury-adjusted line."
     },
     {
      "player": "Wiggins + Martin + Kone",
@@ -1305,7 +1556,7 @@
     }
    ],
    "clusters": [
-    "BAL edge: Hendrickson IR, Green Q (foot); Isaac signed, Rucker elevated as cover",
+    "BAL edge: Hendrickson IR; Green ACTIVE",
     "BAL CB: Wiggins OUT, Martin OUT (both concussion), Kone OUT (not activated); Oruwariye elevated",
     "BAL WR: Walker to IR (season over); Duvernay signed to 53",
     "PIT defense: CB Murphy-Bunting OUT, EDGE Sawyer OUT, CB Kent OUT (PUP); LB Mapu elevated",
@@ -1346,20 +1597,13 @@
     "BAL@PIT total: statz.ai text says 40.0 but its table shows 40.5 (dated 12/17); Kalshi live 40.5 — Kalshi used. WagerTalk/FanDuel 39.5/38.5 earlier in the week.",
     "Boswell: official Friday report/nfl.com page still show Questionable; Steelers official downgrade Sun 11:02 AM ET (Lauten, via Steelers Depot/CBS) — newer official wins: Out.",
     "Kone/Loop: nfl.com Week 15 page still lists both Questionable (Friday state); Saturday moves (Kone not activated = Out; Loop activated, no status) are newer and kept.",
-    "Total: Kalshi 39.5 Sun 7:41 AM PT vs sportsbooks 40.5 (rg.org, read ~5:41 AM PT) — different markets/times; both shown."
+    "Total: Kalshi 39.5 Sun 7:41 AM PT vs sportsbooks 40.5 (rg.org, read ~5:41 AM PT) — different markets/times; both shown.",
+    "Badgley: Steelers Depot says elevated from practice squad Sat; Yahoo live blog says signed Fri. Either way he kicks — Steelers Depot (closer to team) used."
    ],
    "unknowns": [
     {
-     "what": "Mike Green (Q, foot) — no Sunday report found",
-     "known_by": "Sun 12/20 ~8:30 AM PT inactives"
-    },
-    {
-     "what": "Official inactives (not posted at last check ~8:15 AM PT)",
-     "known_by": "Sun 12/20 ~8:30 AM PT"
-    },
-    {
-     "what": "Sportsbook total reaction to Boswell OUT (40.5 vs Kalshi 39.5)",
-     "known_by": "Sun 12/20 before 10:00 AM PT kickoff"
+     "what": "Sportsbook total reaction to Boswell OUT (40.5 books vs Kalshi 39.5)",
+     "known_by": "before 10:00 AM PT kickoff"
     }
    ],
    "players": [
@@ -1385,9 +1629,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "concussion",
-     "source": "https://steelersdepot.com/2026/12/ravens-week-15-friday-injury-report-three-key-defenders-ruled-out/",
-     "pulled_at": "Fri 12/18 7:20 PM PT"
+     "note": "INACTIVE (official list). concussion | prior: concussion",
+     "source": "official inactives — https://steelersdepot.com/2026/12/steelers-vs-ravens-inactives-for-week-15/",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "BAL",
@@ -1398,9 +1642,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "concussion",
-     "source": "https://steelersdepot.com/2026/12/ravens-week-15-friday-injury-report-three-key-defenders-ruled-out/",
-     "pulled_at": "Fri 12/18 7:20 PM PT"
+     "note": "INACTIVE (official list). concussion | prior: concussion",
+     "source": "official inactives — https://steelersdepot.com/2026/12/steelers-vs-ravens-inactives-for-week-15/",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "BAL",
@@ -1554,9 +1798,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "quad",
-     "source": "https://steelersdepot.com/2026/12/steelers-week-15-friday-injury-report-three-players-ruled-out-boswell-questionable/",
-     "pulled_at": "Fri 12/18 7:20 PM PT"
+     "note": "INACTIVE (official list). quad | prior: quad",
+     "source": "official inactives — https://steelersdepot.com/2026/12/steelers-vs-ravens-inactives-for-week-15/",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "PIT",
@@ -1619,9 +1863,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "back; LP all week, Q Fri; Rapoport Sun: Badgley expected to kick; Steelers officially downgraded to OUT Sun ~8:02 AM PT (Burt Lauten). First missed game of 2026",
-     "source": "https://steelersdepot.com/2026/12/rapoport-chris-boswell-expected-to-miss-ravens-game-michael-badgley-to-kick/",
-     "pulled_at": "Sun 12/20 8:32 AM PT"
+     "note": "INACTIVE (official list). back; Badgley kicks | prior: back; LP all week, Q Fri; Rapoport Sun: Badgley expected to kick; Steelers officially downgraded to OUT Sun ~8:02 AM PT (Burt Lauten). First missed game of 2026",
+     "source": "official inactives — https://steelersdepot.com/2026/12/steelers-vs-ravens-inactives-for-week-15/",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "PIT",
@@ -1645,9 +1889,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "knee; Out (3rd straight game)",
-     "source": "https://steelersdepot.com/2026/12/steelers-week-15-friday-injury-report-three-players-ruled-out-boswell-questionable/",
-     "pulled_at": "Fri 12/18 7:20 PM PT"
+     "note": "INACTIVE (official list). knee | prior: knee; Out (3rd straight game)",
+     "source": "official inactives — https://steelersdepot.com/2026/12/steelers-vs-ravens-inactives-for-week-15/",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "PIT",
@@ -1681,12 +1925,12 @@
      "pos": "OLB",
      "practice": "Thu DNP · Fri LP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 55,
+     "status": "none",
+     "play_pct": 95,
      "type": "injury",
-     "note": "foot (new Thu); DNP→LP, Questionable. Ethan Burke next up (RotoWire); no Sat/Sun insider update found (Sun 8:35 AM PT check)",
-     "source": "https://sports.yahoo.com/nfl/articles/steelers-vs-ravens-week-15-204525046.html",
-     "pulled_at": "Sun 12/20 8:32 AM PT"
+     "note": "ACTIVE (official inactives). Was Q (foot; DNP Thu, LP Fri). Not on Ravens 7-man inactive list. | prior: foot (new Thu); DNP→LP, Questionable. Ethan Burke next up (RotoWire); no Sat/Sun insider update found (Sun 8:35 AM PT check)",
+     "source": "official inactives (not on list) — https://steelersdepot.com/2026/12/steelers-vs-ravens-inactives-for-week-15/",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "BAL",
@@ -1791,9 +2035,126 @@
      "note": "calf; on IR since 11/26 (Steelers Depot Sun lists him among absences)",
      "source": "https://fieldlevelmedia.com/news/steelers-activate-wr-michael-pittman-jr-ben-skowronek-placed-on-ir/",
      "pulled_at": "Sun 12/20 8:32 AM PT"
+    },
+    {
+     "team": "PIT",
+     "player": "Drew Allar",
+     "pos": "QB",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). 3rd QB",
+     "source": "official inactives — https://steelersdepot.com/2026/12/steelers-vs-ravens-inactives-for-week-15/",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "PIT",
+     "player": "Eli Heidenreich",
+     "pos": "RB/WR",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). healthy scratch",
+     "source": "official inactives — https://steelersdepot.com/2026/12/steelers-vs-ravens-inactives-for-week-15/",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "PIT",
+     "player": "Kaden Wetjen",
+     "pos": "KR/WR",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). healthy scratch",
+     "source": "official inactives — https://steelersdepot.com/2026/12/steelers-vs-ravens-inactives-for-week-15/",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "PIT",
+     "player": "Esezi Otomewo",
+     "pos": "DT",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). healthy scratch",
+     "source": "official inactives — https://steelersdepot.com/2026/12/steelers-vs-ravens-inactives-for-week-15/",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "BAL",
+     "player": "Adam Randall",
+     "pos": "RB",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list).",
+     "source": "official inactives — https://steelersdepot.com/2026/12/steelers-vs-ravens-inactives-for-week-15/",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "BAL",
+     "player": "Rayshawn Jenkins",
+     "pos": "S",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list).",
+     "source": "official inactives — https://steelersdepot.com/2026/12/steelers-vs-ravens-inactives-for-week-15/",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "BAL",
+     "player": "Emery Jones",
+     "pos": "OG",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list).",
+     "source": "official inactives — https://steelersdepot.com/2026/12/steelers-vs-ravens-inactives-for-week-15/",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "BAL",
+     "player": "Aeneas Peebles",
+     "pos": "DT",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list).",
+     "source": "official inactives — https://steelersdepot.com/2026/12/steelers-vs-ravens-inactives-for-week-15/",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "BAL",
+     "player": "John Jenkins",
+     "pos": "NT",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list).",
+     "source": "official inactives — https://steelersdepot.com/2026/12/steelers-vs-ravens-inactives-for-week-15/",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     }
    ],
-   "pulled_iso": "2026-12-20T08:32:00-08:00"
+   "pulled_iso": "2026-12-20T08:55:00-08:00"
   },
   {
    "espn_event_id": "401873134",
@@ -1801,8 +2162,10 @@
    "home": "TB",
    "kickoff": "2026-12-20T18:00:00Z",
    "week": 15,
-   "pulled_at": "Sun 12/20 8:32 AM PT",
+   "pulled_at": "Sun 12/20 8:55 AM PT",
    "sources_checked": [
+    "https://www.neworleanssaints.com/news/new-orleans-saints-inactives-tampa-bay-buccaneers-2026-nfl-week-15 (NO official inactives, posted ~8:30 AM PT; TB listed TBD)",
+    "https://www.rotowire.com/betting/nfl/game/buccaneers-vs-saints-odds-2026-12-20-2978722 (unofficial TB inactives, untimed; NO list matches official; QB Rattler; odds did not load)",
     "https://bettingladies.com/nfl/matchups/buccaneers-vs-saints (FanDuel, table updated Sun 12/20 8:59 AM ET; page as of 11:12 AM ET; line-movement capture 10:59 AM ET shows total 43.5)",
     "https://www.dimers.com/nfl/predictions/2026_15_tb_no (bet365, updated Sun 12/20 8:39 AM ET; two inconsistent tables)",
     "https://www.vavel.com/en-us/nfl/2026/12/20/1284627-saints-vs-buccaneers-live-nfl-score-updates-and-touchdowns.html (Sun 10:43 AM ET: inactives not posted; Anzalone/Elliss/Stalbird still Q)",
@@ -1818,12 +2181,12 @@
     "https://www.buccaneers.com/news/2026-game-preview-saints-buccaneers-week-15 (official preview; statuses match)"
    ],
    "sources_unreachable": [
-    "Official inactives not posted as of last check (~8:15 AM PT); due ~8:30 AM PT",
-    "No Sunday insider/beat report found on Anzalone, Elliss or Stalbird",
-    "buccaneers.com Saturday roster-move post (none found; 'no elevations' only from RotoBaller)"
+    "buccaneers.com official inactives not found",
+    "https://legionreport.com/saints-vs-buccaneers-inactives/ (not fetched; site robots-blocks)",
+    "No fresh Sunday line read (RotoWire odds widget did not load)"
    ],
    "line_before": "TB -6.5 / O/U 42.5 / ML TB -330, NO +265 (FanDuel via BettingLadies, Sat 12/19 8:59 PM ET)",
-   "line_now": "TB -6.5 (-110) / O/U 42.5 per FanDuel odds table (Sun 8:59 AM ET), but BettingLadies' line-movement capture at 10:59 AM ET shows total 43.5 / ML TB -300, NO +245. bet365 (Dimers, Sun 8:39 AM ET) shows TB -6 / 43.5 / ML -310/+250 in one table and TB -6.5 / 42.5 / -257/+265 in another.",
+   "line_now": "TB -6.5 (-110) / O/U 42.5 per FanDuel odds table (Sun 8:59 AM ET), but BettingLadies' line-movement capture at 10:59 AM ET shows total 43.5 / ML TB -300, NO +245. bet365 (Dimers, Sun 8:39 AM ET) shows TB -6 / 43.5 / ML -310/+250 in one table and TB -6.5 / 42.5 / -257/+265 in another. [8:55 AM PT inactives run: no newer line found]",
    "line_moved_on_news": "Spread steady TB -6.5 (bet365 -6 in one table). Total appears to have ticked up 42.5→43.5 Sunday morning at FanDuel/bet365; no new injury news explains it (no status changes found) — looks like market action, not injury news. ML drifted slightly toward NO (FD -330→-300).",
    "top3": [
     {
@@ -1869,6 +2232,11 @@
      "out": "Barion Brown (NO WR/KR)",
      "replacement": "Jalen Cropper (elevated)",
      "dropoff": "small"
+    },
+    {
+     "out": "Tyler Shough (NO QB)",
+     "replacement": "Spencer Rattler (per RotoWire lineup)",
+     "dropoff": "already priced (Shough out all week)"
     }
    ],
    "conflicts": [
@@ -1880,16 +2248,8 @@
    ],
    "unknowns": [
     {
-     "what": "Anzalone (Q), Elliss (Q), Stalbird (Q) — no Sunday reports found",
-     "known_by": "Sun 12/20 ~8:30 AM PT inactives"
-    },
-    {
-     "what": "Bucs no-elevation report (RotoBaller only)",
-     "known_by": "Sun 12/20 ~8:30 AM PT inactives"
-    },
-    {
-     "what": "Official inactives (not posted at last check ~8:15 AM PT)",
-     "known_by": "Sun 12/20 ~8:30 AM PT"
+     "what": "Bucs official inactives / Alex Anzalone (Q, ankle; DNP-DNP-FP) final call",
+     "known_by": "already posted ~8:30 AM PT — check buccaneers.com before 10:00 AM PT"
     },
     {
      "what": "Confirmed Sunday total (42.5 vs 43.5)",
@@ -1906,9 +2266,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "right (throwing) shoulder/AC; ruled out by Moore 12/14 (PFT)",
-     "source": "https://www.buccaneers.com/news/buccaneers-saints-injury-report-dec-18-week-15-2026",
-     "pulled_at": "Fri 12/18 7:20 PM PT"
+     "note": "INACTIVE (official list). shoulder; Spencer Rattler starts | prior: right (throwing) shoulder/AC; ruled out by Moore 12/14 (PFT)",
+     "source": "official inactives — https://www.neworleanssaints.com/news/new-orleans-saints-inactives-tampa-bay-buccaneers-2026-nfl-week-15",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "NO",
@@ -1932,9 +2292,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "knee; Out. Not placed on IR Sat — Saints Wire expects return 'sooner than later'",
-     "source": "https://sports.yahoo.com/nfl/articles/last-minute-roster-moves-suggest-202454584.html",
-     "pulled_at": "Sat 12/19 7:00 PM PT"
+     "note": "INACTIVE (official list). knee | prior: knee; Out. Not placed on IR Sat — Saints Wire expects return 'sooner than later'",
+     "source": "official inactives — https://www.neworleanssaints.com/news/new-orleans-saints-inactives-tampa-bay-buccaneers-2026-nfl-week-15",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "NO",
@@ -1942,12 +2302,12 @@
      "pos": "LB",
      "practice": "Wed DNP · Thu DNP · Fri LP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 50,
+     "status": "none",
+     "play_pct": 95,
      "type": "illness",
-     "note": "illness; DNP→DNP→LP; no Sunday update found (still Q at 10:43 AM ET per VAVEL)",
-     "source": "https://www.buccaneers.com/news/buccaneers-saints-injury-report-dec-18-week-15-2026",
-     "pulled_at": "Sun 12/20 8:32 AM PT"
+     "note": "ACTIVE (official inactives). Was Q (illness). | prior: illness; DNP→DNP→LP; no Sunday update found (still Q at 10:43 AM ET per VAVEL)",
+     "source": "official inactives (not on list) — https://www.neworleanssaints.com/news/new-orleans-saints-inactives-tampa-bay-buccaneers-2026-nfl-week-15",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "NO",
@@ -1958,9 +2318,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "hamstring",
-     "source": "https://www.buccaneers.com/news/buccaneers-saints-injury-report-dec-18-week-15-2026",
-     "pulled_at": "Fri 12/18 7:20 PM PT"
+     "note": "INACTIVE (official list). hamstring | prior: hamstring",
+     "source": "official inactives — https://www.neworleanssaints.com/news/new-orleans-saints-inactives-tampa-bay-buccaneers-2026-nfl-week-15",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "NO",
@@ -1981,12 +2341,12 @@
      "pos": "LB",
      "practice": "Wed LP · Thu DNP · Fri LP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 50,
+     "status": "none",
+     "play_pct": 95,
      "type": "injury",
-     "note": "hamstring; LP→DNP→LP, Questionable. Saints elevated no LB Sat — Saints Wire reads it as good news (inference, no report); no Sunday update found (still Q at 10:43 AM ET per VAVEL)",
-     "source": "https://sports.yahoo.com/nfl/articles/last-minute-roster-moves-suggest-202454584.html",
-     "pulled_at": "Sun 12/20 8:32 AM PT"
+     "note": "ACTIVE (official inactives). Was Q (hamstring). | prior: hamstring; LP→DNP→LP, Questionable. Saints elevated no LB Sat — Saints Wire reads it as good news (inference, no report); no Sunday update found (still Q at 10:43 AM ET per VAVEL)",
+     "source": "official inactives (not on list) — https://www.neworleanssaints.com/news/new-orleans-saints-inactives-tampa-bay-buccaneers-2026-nfl-week-15",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "NO",
@@ -1997,9 +2357,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "shin; downgraded LP→DNP",
-     "source": "https://www.buccaneers.com/news/buccaneers-saints-injury-report-dec-18-week-15-2026",
-     "pulled_at": "Fri 12/18 7:20 PM PT"
+     "note": "INACTIVE (official list). shin | prior: shin; downgraded LP→DNP",
+     "source": "official inactives — https://www.neworleanssaints.com/news/new-orleans-saints-inactives-tampa-bay-buccaneers-2026-nfl-week-15",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "NO",
@@ -2075,9 +2435,9 @@
      "status": "Questionable",
      "play_pct": 70,
      "type": "injury",
-     "note": "ankle; DNP→DNP→FP, Questionable; no Sunday update found (still Q at 10:43 AM ET per VAVEL)",
+     "note": "UNRESOLVED: Bucs official inactives not found by 8:55 AM PT. RotoWire (untimed, unofficial) TB inactives = Irving, Elijah Roberts, Skule, Easton Stick, Winfield — Anzalone not on it. | ankle; DNP→DNP→FP, Questionable; no Sunday update found (still Q at 10:43 AM ET per VAVEL)",
      "source": "https://www.buccaneers.com/news/buccaneers-saints-injury-report-dec-18-week-15-2026",
-     "pulled_at": "Sun 12/20 8:32 AM PT"
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "TB",
@@ -2195,9 +2555,48 @@
      "note": "knee",
      "source": "https://www.buccaneers.com/news/buccaneers-saints-injury-report-dec-18-week-15-2026",
      "pulled_at": "Fri 12/18 7:20 PM PT"
+    },
+    {
+     "team": "NO",
+     "player": "Bryce Lance",
+     "pos": "WR",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). healthy scratch",
+     "source": "official inactives — https://www.neworleanssaints.com/news/new-orleans-saints-inactives-tampa-bay-buccaneers-2026-nfl-week-15",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "NO",
+     "player": "Asim Richards",
+     "pos": "OT",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list).",
+     "source": "official inactives — https://www.neworleanssaints.com/news/new-orleans-saints-inactives-tampa-bay-buccaneers-2026-nfl-week-15",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "NO",
+     "player": "Nathan Shepherd",
+     "pos": "DL",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list).",
+     "source": "official inactives — https://www.neworleanssaints.com/news/new-orleans-saints-inactives-tampa-bay-buccaneers-2026-nfl-week-15",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     }
    ],
-   "pulled_iso": "2026-12-20T08:32:00-08:00"
+   "pulled_iso": "2026-12-20T08:55:00-08:00"
   },
   {
    "espn_event_id": "401873127",
@@ -2205,8 +2604,10 @@
    "home": "WSH",
    "kickoff": "2026-12-20T18:00:00Z",
    "week": 15,
-   "pulled_at": "Sun 12/20 8:32 AM PT",
+   "pulled_at": "Sun 12/20 8:55 AM PT",
    "sources_checked": [
+    "https://sports.yahoo.com/nfl/articles/falcons-vs-commanders-live-updates-150131297.html (Falcons Wire, 7:01 AM PT; partial: ATL Bowman Jr., WSH Dyami Brown + Omenihu; full lists TBD)",
+    "https://www.vavel.com/en-us/nfl/2026/12/20/1284628-falcons-vs-commanders-live-nfl-score-updates-and-touchdowns.html (8:04 AM PT; no inactives)",
     "https://www.nbcsports.com/fantasy/football/player-news/2026-12-20/rap-antonio-williams-knee-is-likely-to-play (Rapoport: A. Williams 'likely to play', Sun 12/20 4:25 AM PT)",
     "https://www.rotowire.com/betting/nfl/game.php?id=2978729 (Dec 20: only Williams item; inactives 'none reported yet')",
     "https://bettingladies.com/nfl/matchups/commanders-vs-falcons (FanDuel, captures through Sun 12/20 10:59 AM ET: total 41.5→43.5 overnight)",
@@ -2224,13 +2625,13 @@
     "https://www.commanders.com/news/game-status-commanders-falcons-week-15 (official WSH Fri statuses, kept)"
    ],
    "sources_unreachable": [
-    "Official inactives not posted as of last check (~8:15 AM PT); due ~8:30 AM PT",
-    "https://www.covers.com/sport/football/nfl/matchup/380123/odds (fetch permission not answered this run)",
+    "https://www.hogshaven.com/washington-commanders-injuries/463070/washington-commanders-vs-atlanta-falcons-inactives-in-nfl-week-15 (robots-blocked)",
     "https://legionreport.com/falcons-vs-commanders-inactives/ (robots-blocked)",
-    "No Sunday report found on Cosmi, Hellams, London or Woods; no source found explaining the total move"
+    "atlantafalcons.com / commanders.com inactives posts not found",
+    "No fresh Sunday line beyond the 7:59 AM PT FanDuel capture"
    ],
    "line_before": "WSH -5.5 / O/U 41.5 / ML WSH -260, ATL +215 (FanDuel via BettingLadies, Sat 12/19 8:59 PM ET)",
-   "line_now": "WSH -5.5 (-110) / O/U 43.5 (O +100, U -120) / ML WSH -280, ATL +230 (FanDuel via BettingLadies; captures 6:59–10:59 AM ET Sun 12/20). RotoWire implied team totals WSH 24.5 / ATL 19.0 (=43.5) agree.",
+   "line_now": "WSH -5.5 (-110) / O/U 43.5 (O +100, U -120) / ML WSH -280, ATL +230 (FanDuel via BettingLadies; captures 6:59–10:59 AM ET Sun 12/20). RotoWire implied team totals WSH 24.5 / ATL 19.0 (=43.5) agree. [8:55 AM PT inactives run: no newer line found]",
    "line_moved_on_news": "Spread unchanged at WSH -5.5. Total jumped 41.5→42.5 (3:00 AM ET)→43.5 (6:59 AM ET) overnight; the only Sunday injury news was positive for WSH's offense (Rapoport: A. Williams likely to play, 7:25 AM ET), which fits the direction but is small — cause not confirmed (no weather/other news found). ML moved slightly to WSH (-260→-280).",
    "top3": [
     {
@@ -2278,20 +2679,13 @@
     "Stefon Diggs: Wed NIR-rest per SI/TeamRankings; not on official commanders.com table Wed, Thu or Fri — treat as cleared.",
     "Tim Settle Jr.: on official Wed/Thu table (personal) but absent from the Friday game-status table — no status, expected to play.",
     "Falcons official Fri headline says 3 questionable, but its list shows 4 (Robinson, London, Woods, Hellams); Robinson's tag since removed — 3 Q remain.",
-    "Total: Saturday 41.5 everywhere; Sunday FanDuel 43.5 — newest wins (43.5)."
+    "Total: Saturday 41.5 everywhere; Sunday FanDuel 43.5 — newest wins (43.5).",
+    "Schefter actives/inactives post quoted by RotoBaller mixed players from several games (A. Williams active, Waller/Boswell inactive) — not used as a team list."
    ],
    "unknowns": [
     {
-     "what": "Cosmi / Hellams / London / Woods game-day calls — no Sunday reports found",
-     "known_by": "Sun 12/20 ~8:30 AM PT inactives"
-    },
-    {
-     "what": "Whether WR Beaux Collins was actually released (unconfirmed)",
-     "known_by": "Sun 12/20 ~8:30 AM PT inactives"
-    },
-    {
-     "what": "Official inactives (not posted at last check ~8:15 AM PT)",
-     "known_by": "Sun 12/20 ~8:30 AM PT"
+     "what": "Official inactives — Cosmi, A. Williams (WSH); Woods, London, Hellams (ATL)",
+     "known_by": "already posted ~8:30 AM PT — check team sites before 10:00 AM PT"
     },
     {
      "what": "Reason for total move 41.5→43.5",
@@ -2360,9 +2754,9 @@
      "status": "Questionable",
      "play_pct": 55,
      "type": "injury",
-     "note": "back; Questionable (official ATL); no Sunday update found (still Q at 11:04 AM ET per VAVEL)",
+     "note": "UNRESOLVED: official ATL/WSH inactives not found by 8:55 AM PT. | back; Questionable (official ATL); no Sunday update found (still Q at 11:04 AM ET per VAVEL)",
      "source": "https://www.atlantafalcons.com/news/falcons-injury-report-brian-robinson-jr-lacale-london-questionable-commanders-matchup",
-     "pulled_at": "Sun 12/20 8:32 AM PT"
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "ATL",
@@ -2438,9 +2832,9 @@
      "status": "Questionable",
      "play_pct": 60,
      "type": "injury",
-     "note": "hip; LP all week, Questionable; missed last week; no Sunday update found (still Q at 11:04 AM ET per VAVEL)",
+     "note": "Falcons Wire pregame (Yahoo, 7:01 AM PT, pre-inactives) lists him among projected starters. UNRESOLVED: official ATL/WSH inactives not found by 8:55 AM PT. | hip; LP all week, Questionable; missed last week; no Sunday update found (still Q at 11:04 AM ET per VAVEL)",
      "source": "https://www.atlantafalcons.com/news/falcons-injury-report-brian-robinson-jr-lacale-london-questionable-commanders-matchup",
-     "pulled_at": "Sun 12/20 8:32 AM PT"
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "WSH",
@@ -2451,9 +2845,9 @@
      "status": "Questionable",
      "play_pct": 60,
      "type": "injury",
-     "note": "ankle/knee; returned to practice Fri, Quinn 'optimistic'; no Sunday update found (still Q at 11:04 AM ET per VAVEL)",
+     "note": "UNRESOLVED: official ATL/WSH inactives not found by 8:55 AM PT. | ankle/knee; returned to practice Fri, Quinn 'optimistic'; no Sunday update found (still Q at 11:04 AM ET per VAVEL)",
      "source": "https://www.commanders.com/news/game-status-commanders-falcons-week-15",
-     "pulled_at": "Sun 12/20 8:32 AM PT"
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "WSH",
@@ -2568,9 +2962,9 @@
      "status": "Questionable",
      "play_pct": 90,
      "type": "injury",
-     "note": "knee; meniscus surgery 12/1; FP Fri, Questionable — Keim Fri: expected to play; Rapoport Sun 4:25 AM PT: 'likely to play'",
+     "note": "UNRESOLVED: official ATL/WSH inactives not found by 8:55 AM PT. | knee; meniscus surgery 12/1; FP Fri, Questionable — Keim Fri: expected to play; Rapoport Sun 4:25 AM PT: 'likely to play'",
      "source": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-20/rap-antonio-williams-knee-is-likely-to-play",
-     "pulled_at": "Sun 12/20 8:32 AM PT"
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "WSH",
@@ -2685,9 +3079,9 @@
      "status": "Questionable",
      "play_pct": 35,
      "type": "injury",
-     "note": "foot; LP→DNP Fri, Questionable; no Sunday update found (still Q at 11:04 AM ET per VAVEL)",
+     "note": "Falcons Wire pregame (Yahoo, 7:01 AM PT, pre-inactives) lists him among projected starters. UNRESOLVED: official ATL/WSH inactives not found by 8:55 AM PT. | foot; LP→DNP Fri, Questionable; no Sunday update found (still Q at 11:04 AM ET per VAVEL)",
      "source": "https://www.atlantafalcons.com/news/falcons-injury-report-brian-robinson-jr-lacale-london-questionable-commanders-matchup",
-     "pulled_at": "Sun 12/20 8:32 AM PT"
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "ATL",
@@ -2794,7 +3188,7 @@
      "pulled_at": "Sat 12/19 7:00 PM PT"
     }
    ],
-   "pulled_iso": "2026-12-20T08:32:00-08:00"
+   "pulled_iso": "2026-12-20T08:55:00-08:00"
   },
   {
    "espn_event_id": "401873129",
@@ -2802,8 +3196,11 @@
    "home": "CAR",
    "kickoff": "2026-12-20T18:00:00Z",
    "week": 15,
-   "pulled_at": "Sun 12/20 8:32 AM PT",
+   "pulled_at": "Sun 12/20 8:55 AM PT",
    "sources_checked": [
+    "https://www.panthers.com/news/week-15-inactives-vs-cincinnati-darren-waller-out-again-this-week (CAR official inactives, posted 8:33 AM PT)",
+    "https://www.rotoballer.com/player-news/samaje-perine-absent-from-warmups/2026789 (Perine active 8:32 AM PT; partial CIN inactives via Petraglia)",
+    "https://www.fantasypros.com/nfl/players/inactives.php (unofficial; lead only)",
     "https://www.bengals.com/news/week-15-2026-injury-report-panthers-bengals (official, both teams, Fri column + game statuses)",
     "https://www.panthers.com/news/panthers-place-tight-end-feleipe-franks-on-injured-reserve-bengals-week-15 (official CAR Sat 12/19 4:00 PM ET roster moves: Franks IR, Weston signed, Moore elevated, Horn/Ekwonu not activated)",
     "https://sports.yahoo.com/nfl/articles/panthers-decisions-lt-ikem-ekwonu-212746292.html (Panthers Wire Sat 1:27 PM PT, confirms moves)",
@@ -2820,15 +3217,12 @@
     "https://www.si.com/betting/darren-waller-injury-update-betting-impact-for-bengals-vs-panthers-in-nfl-week-15-2026 (Sun 12/20 2:50 AM PT: Waller still Doubtful, no game-day decision)"
    ],
    "sources_unreachable": [
+    "bengals.com official inactives not found; CIN list partial (truncated)",
     "https://legionreport.com/bengals-vs-panthers-inactives/ (robots-blocked)",
-    "https://www.actionnetwork.com/nfl/cincinnati-bengals-vs-carolina-panthers-prediction-pick-odds-nfl-week-15-december-20 (client error)",
-    "site.api.espn.com (blocked by network policy)",
-    "Original Jeremy Fowler (ESPN) Perine post not opened; relayed via RotoWire",
-    "bengals.com / panthers.com Sunday inactives (not posted at time of pull)",
-    "Official team inactive posts (X/team sites) not yet indexed/found at 8:35 AM PT"
+    "No fresh Sunday line beyond DK 8:06 AM PT (CBS)"
    ],
    "line_before": "CIN -3.5 (-103) / O/U 55.5 / ML CIN -184, CAR +154 (VegasInsider consensus, Sat 12/19 4:13 PM ET); Hard Rock 56.5",
-   "line_now": "CIN -3.5 (+100) / O/U 55.5 / ML CIN -178, CAR +150 (FanDuel, fetched Sun 6:35 AM PT); BetMGM CAR +175 (Covers, Sun 8:28 AM ET); DraftKings CIN -3.5 / 56 / ML CIN -206, CAR +172 (CBS, Sun 11:06 AM ET)",
+   "line_now": "CIN -3.5 (+100) / O/U 55.5 / ML CIN -178, CAR +150 (FanDuel, fetched Sun 6:35 AM PT); BetMGM CAR +175 (Covers, Sun 8:28 AM ET); DraftKings CIN -3.5 / 56 / ML CIN -206, CAR +172 (CBS, Sun 11:06 AM ET) [8:55 AM PT inactives run: no newer line found]",
    "line_moved_on_news": "No. Spread steady at -3.5 and total 55.5–56; ML drifted slightly toward CIN at some books (CAR +150 to +175). Perine trending to play is minor; no injury-driven move.",
    "top3": [
     {
@@ -2844,13 +3238,13 @@
     {
      "player": "Joe Burrow / Samaje Perine",
      "team": "CIN",
-     "why": "Burrow (ribs) no status, starts. Sun: Perine (Q, hip) 'trending positively' per ESPN's Jeremy Fowler; if inactive, Tahj Brooks is RB2."
+     "why": "Perine ACTIVE (8:32 AM PT) despite missing early warmups. Burrow (ribs) no status, starts. Sun: Perine (Q, hip) 'trending positively' per ESPN's Jeremy Fowler; if inactive, Tahj Brooks is RB2."
     }
    ],
    "clusters": [
     "CAR front seven: Lloyd OUT, P. Jones OUT, D. Brown LP x3 (no status)",
-    "CAR TE: Franks OUT (now IR, season over), Waller Doubtful",
-    "CAR OL: Ekwonu OUT (not activated), Lewis Questionable (DNP/DNP/LP)",
+    "CAR TE: Franks OUT (now IR, season over), Waller INACTIVE",
+    "CAR OL: Ekwonu OUT (not activated), Lewis ACTIVE",
     "CAR secondary: Horn OUT (not activated, 10th straight missed game)",
     "CIN DT: Hill DNP Fri, Lawrence rest DNP Fri, Allen LP (all no status)"
    ],
@@ -2886,12 +3280,17 @@
     "Perine: atozsports Wed FP vs official no Wed listing → official used (carried from Thu).",
     "Horn/Ekwonu: nfl.com league report (cached Fri) still shows Questionable; official panthers.com Sat says not activated, listed out → panthers.com used.",
     "panthers.com says David Moore elevated 'for Week 16' → treated as a typo; elevation is for Sunday's Week 15 game (confirmed by Panthers Wire/NFLTradeRumors).",
-    "Lines: CBS (DraftKings, Sun 11:06 AM ET) shows CIN -206 ML / total 56 vs FanDuel -178 / 55.5 → book-to-book spread, both listed; spread -3.5 everywhere."
+    "Lines: CBS (DraftKings, Sun 11:06 AM ET) shows CIN -206 ML / total 56 vs FanDuel -178 / 55.5 → book-to-book spread, both listed; spread -3.5 everywhere.",
+    "Perine: RotoBaller 8:20 AM PT \"absent from early warmups\" vs 8:32 AM PT \"active\" (Petraglia) — newer wins: active."
    ],
    "unknowns": [
     {
-     "what": "Inactives (Perine, Lewis, Waller decisions) — official lists not found as of 8:35 AM PT (due 8:30)",
-     "known_by": "Sun 12/20 8:30 AM PT"
+     "what": "Full CIN inactive list incl. Oren Burks (Doubtful, groin)",
+     "known_by": "already posted ~8:30 AM PT — check bengals.com before 10:00 AM PT"
+    },
+    {
+     "what": "Perine workload (absent from early warmups)",
+     "known_by": "in-game"
     }
    ],
    "players": [
@@ -2928,11 +3327,11 @@
      "practice": "Wed FP · Thu FP · Fri FP",
      "estimated": false,
      "status": "Doubtful",
-     "play_pct": 10,
+     "play_pct": 5,
      "type": "injury",
-     "note": "groin; IR, designated to return; not expected to be activated this week",
+     "note": "UNRESOLVED: full CIN list not confirmed; FantasyPros (unofficial, untimed) shows him inactive. | groin; IR, designated to return; not expected to be activated this week",
      "source": "https://www.bengals.com/news/week-15-2026-injury-report-panthers-bengals",
-     "pulled_at": "Fri 12/18 7:25 PM PT"
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "CIN",
@@ -2953,12 +3352,12 @@
      "pos": "RB",
      "practice": "Wed — · Thu LP · Fri DNP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 75,
+     "status": "none",
+     "play_pct": 90,
      "type": "injury",
-     "note": "hip; DNP Fri. Sat: no PS RB elevated (Ben Baby). Sun 12/20: 'trending positively' for Sunday per ESPN's Jeremy Fowler (via RotoWire). If inactive, Tahj Brooks is RB2",
-     "source": "https://www.rotowire.com/betting/nfl/game.php?id=2978701",
-     "pulled_at": "Sun 12/20 8:32 AM PT"
+     "note": "ACTIVE per Mike Petraglia (CLNS) relayed by RotoBaller 8:32 AM PT (\"didn't see him in warmups but is active\"). Earlier 8:20 AM PT note: absent from early warmups. Fowler (ESPN) 5:02 AM PT: trending positively. | prior: hip; DNP Fri. Sat: no PS RB elevated (Ben Baby). Sun 12/20: 'trending positively' for Sunday per ESPN's Jeremy Fowler (via RotoWire). If inactive, Tahj Brooks is RB2",
+     "source": "https://www.rotoballer.com/player-news/samaje-perine-absent-from-warmups/2026789",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "CIN",
@@ -2982,9 +3381,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "groin; ruled out for Week 15 by HC Dave Canales Mon 12/14, 'week-to-week'",
-     "source": "https://www.bengals.com/news/week-15-2026-injury-report-panthers-bengals",
-     "pulled_at": "Fri 12/18 7:25 PM PT"
+     "note": "INACTIVE (official list). groin | prior: groin; ruled out for Week 15 by HC Dave Canales Mon 12/14, 'week-to-week'",
+     "source": "official inactives — https://www.panthers.com/news/week-15-inactives-vs-cincinnati-darren-waller-out-again-this-week",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "CAR",
@@ -2992,12 +3391,12 @@
      "pos": "LG",
      "practice": "Wed DNP · Thu DNP · Fri LP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 50,
+     "status": "none",
+     "play_pct": 95,
      "type": "injury",
-     "note": "ankle; first practice of week Fri (LP). No Sunday update found",
-     "source": "https://www.bengals.com/news/week-15-2026-injury-report-panthers-bengals",
-     "pulled_at": "Fri 12/18 7:25 PM PT"
+     "note": "ACTIVE (official inactives). Was Q (ankle; DNP-DNP-LP). | prior: ankle; first practice of week Fri (LP). No Sunday update found",
+     "source": "official inactives (not on list) — https://www.panthers.com/news/week-15-inactives-vs-cincinnati-darren-waller-out-again-this-week",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "CAR",
@@ -3008,9 +3407,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "ankle",
-     "source": "https://www.bengals.com/news/week-15-2026-injury-report-panthers-bengals",
-     "pulled_at": "Fri 12/18 7:25 PM PT"
+     "note": "INACTIVE (official list). ankle | prior: ankle",
+     "source": "official inactives — https://www.panthers.com/news/week-15-inactives-vs-cincinnati-darren-waller-out-again-this-week",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "CAR",
@@ -3018,12 +3417,12 @@
      "pos": "TE",
      "practice": "Wed DNP · Thu DNP · Fri DNP",
      "estimated": false,
-     "status": "Doubtful",
-     "play_pct": 15,
+     "status": "Out",
+     "play_pct": 0,
      "type": "injury",
-     "note": "knee; DNP all week. Doubtful but treated as a game-time decision (RotoWire). No Sunday insider update found",
-     "source": "https://www.rotowire.com/betting/nfl/game.php?id=2978701",
-     "pulled_at": "Sun 12/20 8:32 AM PT"
+     "note": "INACTIVE (official list). knee | prior: knee; DNP all week. Doubtful but treated as a game-time decision (RotoWire). No Sunday insider update found",
+     "source": "official inactives — https://www.panthers.com/news/week-15-inactives-vs-cincinnati-darren-waller-out-again-this-week",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "CAR",
@@ -3128,9 +3527,113 @@
      "note": "signed to 53 from practice squad Sat 12/19 (replaces Franks); special-teamer",
      "source": "https://www.panthers.com/news/panthers-place-tight-end-feleipe-franks-on-injured-reserve-bengals-week-15",
      "pulled_at": "Sat 12/19 6:50 PM PT"
+    },
+    {
+     "team": "CAR",
+     "player": "Haynes King",
+     "pos": "QB",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). emergency 3rd QB",
+     "source": "official inactives — https://www.panthers.com/news/week-15-inactives-vs-cincinnati-darren-waller-out-again-this-week",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "CAR",
+     "player": "Sam Hecht",
+     "pos": "C",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). healthy scratch",
+     "source": "official inactives — https://www.panthers.com/news/week-15-inactives-vs-cincinnati-darren-waller-out-again-this-week",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "CAR",
+     "player": "TeRah Edwards",
+     "pos": "DT",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). healthy scratch",
+     "source": "official inactives — https://www.panthers.com/news/week-15-inactives-vs-cincinnati-darren-waller-out-again-this-week",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "CIN",
+     "player": "Jalen Davis",
+     "pos": "",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). On CIN inactive list per Petraglia via RotoBaller (list truncated in source).",
+     "source": "official inactives — https://www.rotoballer.com/player-news/samaje-perine-absent-from-warmups/2026789",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "CIN",
+     "player": "Brian Parker",
+     "pos": "",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). On CIN inactive list per Petraglia via RotoBaller (list truncated in source).",
+     "source": "official inactives — https://www.rotoballer.com/player-news/samaje-perine-absent-from-warmups/2026789",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "CIN",
+     "player": "Jacob Bayer",
+     "pos": "",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). On CIN inactive list per Petraglia via RotoBaller (list truncated in source).",
+     "source": "official inactives — https://www.rotoballer.com/player-news/samaje-perine-absent-from-warmups/2026789",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "CIN",
+     "player": "Mitch Tinsley",
+     "pos": "",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). On CIN inactive list per Petraglia via RotoBaller (list truncated in source).",
+     "source": "official inactives — https://www.rotoballer.com/player-news/samaje-perine-absent-from-warmups/2026789",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "CIN",
+     "player": "Landon Robinson",
+     "pos": "",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). On CIN inactive list per Petraglia via RotoBaller (list truncated in source).",
+     "source": "official inactives — https://www.rotoballer.com/player-news/samaje-perine-absent-from-warmups/2026789",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     }
    ],
-   "pulled_iso": "2026-12-20T08:32:00-08:00"
+   "pulled_iso": "2026-12-20T08:55:00-08:00"
   },
   {
    "espn_event_id": "401873132",
@@ -3138,8 +3641,11 @@
    "home": "HOU",
    "kickoff": "2026-12-20T18:00:00Z",
    "week": 15,
-   "pulled_at": "Sun 12/20 8:32 AM PT",
+   "pulled_at": "Sun 12/20 8:55 AM PT",
    "sources_checked": [
+    "https://www.houstontexans.com/news/inactives-week-15-vs-jacksonville-jaguars (HOU official inactives, posted ~8:30 AM PT)",
+    "https://www.jaguars.com/news/in-and-out-2026-week-15-lawrence-out (JAX official inactives, posted 8:30 AM PT; Ewers starts)",
+    "https://sports.yahoo.com/nfl/articles/jacksonville-jaguars-vs-houston-texans-163246979.html (Times-Union 8:32 AM PT)",
     "https://www.jaguars.com/news/jaguars-friday-ewers-super-comfortable-entering-sunday (official JAX Fri final statuses)",
     "https://sports.yahoo.com/nfl/articles/jaguars-elevate-qb-carter-bradley-215615657.html (Jaguars Wire Sat 1:56 PM PT: Bradley + Taylor elevated)",
     "https://nfltraderumors.co/nfl-transactions-saturday-12-19-2/ (Sat transactions: JAX Bradley/Taylor, HOU Jordan)",
@@ -3160,13 +3666,10 @@
     "https://www.nbcsports.com/fantasy/football/player-news/2026-12-20/christian-barmore-knee-expected-to-play (Rotoworld, Sun 12/20 4:32 AM PT, citing Rapoport)"
    ],
    "sources_unreachable": [
-    "Jaguars/Texans official Sunday inactives (not posted at time of pull)",
-    "site.api.espn.com (blocked by network policy)",
-    "No Sunday insider read found for HOU T. Brown, Ersery, Hall, Hansen or JAX Merriweather",
-    "Official team inactive posts (X/team sites) not yet indexed/found at 8:35 AM PT"
+    "No fresh Sunday line beyond FanDuel 6:35 AM PT / BetMGM 5:28 AM PT"
    ],
    "line_before": "HOU -4.5 (-102) / O/U 40.5 / ML HOU -211, JAX +176 (VegasInsider consensus, Sat 12/19 4:13 PM ET; books HOU -3.5 to -4.5)",
-   "line_now": "HOU -3.5 (-116) / O/U 40.5 / ML HOU -200, JAX +168 (FanDuel, fetched Sun 6:35 AM PT); BetMGM JAX +149 (Covers, Sun 8:28 AM ET); DraftKings JAX +4 / 41 (Pickswise, untimed)",
+   "line_now": "HOU -3.5 (-116) / O/U 40.5 / ML HOU -200, JAX +168 (FanDuel, fetched Sun 6:35 AM PT); BetMGM JAX +149 (Covers, Sun 8:28 AM ET); DraftKings JAX +4 / 41 (Pickswise, untimed) [8:55 AM PT inactives run: no newer line found]",
    "line_moved_on_news": "Slightly back toward JAX: HOU -4.5 consensus Sat → -3.5/-4 at FD/DK Sunday, JAX ML +176 → +149–168. Total flat ~40.5–41. Not driven by any Sunday injury news (Barmore expected to play is a small HOU plus).",
    "top3": [
     {
@@ -3180,17 +3683,22 @@
      "why": "Sun: Barmore (Q) expected to make Texans debut per Ian Rapoport; To'oTo'o expected to play per Aaron Wilson (Sat); Hall Q (LP). HOU defense likely mostly intact."
     },
     {
-     "player": "Ed Ingram / Trent Brown / Ersery",
+     "player": "Wyatt Teller + Ed Ingram (both G)",
      "team": "HOU",
-     "why": "G Ingram OUT; both tackles Questionable but FP Friday so likely play. OL less of a concern than midweek."
+     "why": "NEW: Teller surprise inactive (not on injury report) on top of Ingram — both starting guards out vs. JAX front; T. Brown/Ersery active at tackle. Mild drag on HOU offense/total."
     }
    ],
    "clusters": [
-    "HOU OL: Fisher IR, Ingram OUT, T. Brown + Ersery Questionable (FP Fri)",
-    "HOU DL/LB: Barmore Q (LP), Hall Q (LP), To'oTo'o Q (DNP Fri, expected to play), Hansen Q (FP)",
+    "HOU OL: Fisher IR, G Ingram + G Wyatt Teller BOTH INACTIVE; T. Brown + Ersery active",
+    "HOU DL/LB: DT Hall + LB Hansen INACTIVE; Barmore + To'oTo'o active",
     "JAX: Lawrence + McLeod both OUT (concussion)"
    ],
    "replacements": [
+    {
+     "out": "Trevor Lawrence (JAX QB, concussion)",
+     "replacement": "Quinn Ewers (first Jaguars start); Carter Bradley elevated as backup",
+     "dropoff": "large (priced in since Fri)"
+    },
     {
      "out": "Trevor Lawrence (JAX QB)",
      "replacement": "Quinn Ewers (Carter Bradley elevated as backup)",
@@ -3220,12 +3728,12 @@
    ],
    "unknowns": [
     {
-     "what": "Inactives (HOU T. Brown, Ersery, Hall, Barmore, To'oTo'o, Hansen; JAX Merriweather) — official lists not found as of 8:35 AM PT (due 8:30)",
-     "known_by": "Sun 12/20 8:30 AM PT"
-    },
-    {
      "what": "Barmore snap load (5–25 snaps per SI)",
      "known_by": "in-game"
+    },
+    {
+     "what": "Wyatt Teller inactive reason (was not on injury report)",
+     "known_by": "in-game / postgame"
     }
    ],
    "players": [
@@ -3238,9 +3746,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "concussion; ruled out Fri. Quinn Ewers makes first start. JAX 'hopeful' he returns Week 16 vs DAL 12/27 per ESPN's Jeremy Fowler",
-     "source": "https://www.cbssports.com/nfl/news/trevor-lawrence-injury-update-jaguars-qb-out-texans-concussion-quinn-ewers/",
-     "pulled_at": "Fri 12/18 7:25 PM PT"
+     "note": "INACTIVE (official list). concussion; Quinn Ewers makes first JAX start | prior: concussion; ruled out Fri. Quinn Ewers makes first start. JAX 'hopeful' he returns Week 16 vs DAL 12/27 per ESPN's Jeremy Fowler",
+     "source": "official inactives — https://www.jaguars.com/news/in-and-out-2026-week-15-lawrence-out",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "JAX",
@@ -3251,9 +3759,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "concussion; core special teamer. Fri practice not published",
-     "source": "https://www.jaguars.com/news/jaguars-friday-ewers-super-comfortable-entering-sunday",
-     "pulled_at": "Fri 12/18 7:25 PM PT"
+     "note": "INACTIVE (official list). concussion | prior: concussion; core special teamer. Fri practice not published",
+     "source": "official inactives — https://www.jaguars.com/news/in-and-out-2026-week-15-lawrence-out",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "JAX",
@@ -3264,9 +3772,9 @@
      "status": "none",
      "play_pct": 92,
      "type": "injury",
-     "note": "right shoulder; no game status, returns after missing 3 games",
-     "source": "https://www.jaguars.com/news/jaguars-friday-ewers-super-comfortable-entering-sunday",
-     "pulled_at": "Fri 12/18 7:25 PM PT"
+     "note": "ACTIVE (not on JAX inactive list). right shoulder; no game status, returns after missing 3 games",
+     "source": "official inactives (not on list) — https://www.jaguars.com/news/in-and-out-2026-week-15-lawrence-out",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "JAX",
@@ -3313,12 +3821,12 @@
      "pos": "S",
      "practice": "Wed — · Thu LP · Fri —",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 50,
+     "status": "Out",
+     "play_pct": 0,
      "type": "injury",
-     "note": "foot; was inactive vs PIT; no Sunday update found",
-     "source": "https://www.jaguars.com/news/jaguars-friday-ewers-super-comfortable-entering-sunday",
-     "pulled_at": "Fri 12/18 7:25 PM PT"
+     "note": "INACTIVE (official list). foot | prior: foot; was inactive vs PIT; no Sunday update found",
+     "source": "official inactives — https://www.jaguars.com/news/in-and-out-2026-week-15-lawrence-out",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "JAX",
@@ -3355,9 +3863,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "ankle",
-     "source": "https://sports.yahoo.com/nfl/articles/texans-rule-two-list-six-224420831.html",
-     "pulled_at": "Fri 12/18 7:25 PM PT"
+     "note": "INACTIVE (official list). ankle | prior: ankle",
+     "source": "official inactives — https://www.houstontexans.com/news/inactives-week-15-vs-jacksonville-jaguars",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "HOU",
@@ -3365,12 +3873,12 @@
      "pos": "OT",
      "practice": "Wed DNP · Thu LP · Fri FP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 85,
+     "status": "none",
+     "play_pct": 95,
      "type": "injury",
-     "note": "finger; full Fri; no Sunday update found",
-     "source": "https://sports.yahoo.com/nfl/articles/texans-rule-two-list-six-224420831.html",
-     "pulled_at": "Fri 12/18 7:25 PM PT"
+     "note": "ACTIVE (official inactives). Was Q (finger). | prior: finger; full Fri; no Sunday update found",
+     "source": "official inactives (not on list) — https://www.houstontexans.com/news/inactives-week-15-vs-jacksonville-jaguars",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "HOU",
@@ -3381,9 +3889,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "concussion",
-     "source": "https://sports.yahoo.com/nfl/articles/texans-rule-two-list-six-224420831.html",
-     "pulled_at": "Fri 12/18 7:25 PM PT"
+     "note": "INACTIVE (official list). concussion | prior: concussion",
+     "source": "official inactives — https://www.houstontexans.com/news/inactives-week-15-vs-jacksonville-jaguars",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "HOU",
@@ -3391,12 +3899,12 @@
      "pos": "DL",
      "practice": "Wed DNP · Thu LP · Fri LP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 60,
+     "status": "Out",
+     "play_pct": 0,
      "type": "injury",
-     "note": "knee (SI lists ankle); LP Fri; no Sunday update found",
-     "source": "https://sports.yahoo.com/nfl/articles/texans-rule-two-list-six-224420831.html",
-     "pulled_at": "Fri 12/18 7:25 PM PT"
+     "note": "INACTIVE (official list). knee | prior: knee (SI lists ankle); LP Fri; no Sunday update found",
+     "source": "official inactives — https://www.houstontexans.com/news/inactives-week-15-vs-jacksonville-jaguars",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "HOU",
@@ -3404,12 +3912,12 @@
      "pos": "LT",
      "practice": "Wed LP · Thu LP · Fri FP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 85,
+     "status": "none",
+     "play_pct": 95,
      "type": "injury",
-     "note": "groin; full Fri, missed last week; no Sunday update found",
-     "source": "https://sports.yahoo.com/nfl/articles/texans-rule-two-list-six-224420831.html",
-     "pulled_at": "Fri 12/18 7:25 PM PT"
+     "note": "ACTIVE (official inactives). Was Q (groin). | prior: groin; full Fri, missed last week; no Sunday update found",
+     "source": "official inactives (not on list) — https://www.houstontexans.com/news/inactives-week-15-vs-jacksonville-jaguars",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "HOU",
@@ -3456,12 +3964,12 @@
      "pos": "LB",
      "practice": "Wed — · Thu LP · Fri DNP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 75,
+     "status": "none",
+     "play_pct": 95,
      "type": "injury",
-     "note": "hand; DNP Fri, but expected to play per Aaron Wilson (KPRC2) Sat. Kenneth Murray starts if he sits",
-     "source": "https://www.cbssports.com/fantasy/football/news/texans-henry-tootoo-trending-toward-playing-sunday/",
-     "pulled_at": "Sat 12/19 6:50 PM PT"
+     "note": "ACTIVE (official inactives). Was Q (hand). | prior: hand; DNP Fri, but expected to play per Aaron Wilson (KPRC2) Sat. Kenneth Murray starts if he sits",
+     "source": "official inactives (not on list) — https://www.houstontexans.com/news/inactives-week-15-vs-jacksonville-jaguars",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "HOU",
@@ -3469,12 +3977,12 @@
      "pos": "DT",
      "practice": "Wed — · Thu LP · Fri LP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 85,
+     "status": "none",
+     "play_pct": 95,
      "type": "injury",
-     "note": "knee; LP Fri. Sun 12/20 4:32 AM PT: expected to play (Texans debut) per NFL Network's Ian Rapoport (via Rotoworld); depth role, DC Burke said 5–25 snaps",
-     "source": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-20/christian-barmore-knee-expected-to-play",
-     "pulled_at": "Sun 12/20 8:32 AM PT"
+     "note": "ACTIVE (official inactives). Was Q (knee). | prior: knee; LP Fri. Sun 12/20 4:32 AM PT: expected to play (Texans debut) per NFL Network's Ian Rapoport (via Rotoworld); depth role, DC Burke said 5–25 snaps",
+     "source": "official inactives (not on list) — https://www.houstontexans.com/news/inactives-week-15-vs-jacksonville-jaguars",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "HOU",
@@ -3482,12 +3990,12 @@
      "pos": "LB",
      "practice": "Wed LP · Thu LP · Fri FP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 85,
+     "status": "Out",
+     "play_pct": 0,
      "type": "injury",
-     "note": "back; full Fri; no Sunday update found",
-     "source": "https://sports.yahoo.com/nfl/articles/texans-rule-two-list-six-224420831.html",
-     "pulled_at": "Fri 12/18 7:25 PM PT"
+     "note": "INACTIVE (official list). back | prior: back; full Fri; no Sunday update found",
+     "source": "official inactives — https://www.houstontexans.com/news/inactives-week-15-vs-jacksonville-jaguars",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "HOU",
@@ -3508,12 +4016,12 @@
      "pos": "WR",
      "practice": "Wed FP · Thu FP · Fri —",
      "estimated": false,
-     "status": "none",
-     "play_pct": 97,
+     "status": "Out",
+     "play_pct": 0,
      "type": "injury",
-     "note": "hip",
-     "source": "https://sports.yahoo.com/nfl/articles/texans-rule-two-list-six-224420831.html",
-     "pulled_at": "Fri 12/18 7:25 PM PT"
+     "note": "INACTIVE (official list). | prior: hip",
+     "source": "official inactives — https://www.houstontexans.com/news/inactives-week-15-vs-jacksonville-jaguars",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     },
     {
      "team": "HOU",
@@ -3592,9 +4100,74 @@
      "note": "elevated from practice squad Sat 12/19 (3rd elevation); RB depth with Montgomery on IR",
      "source": "https://sports.yahoo.com/nfl/articles/jawhar-jordans-activation-means-texans-220002666.html",
      "pulled_at": "Sat 12/19 6:50 PM PT"
+    },
+    {
+     "team": "HOU",
+     "player": "Wyatt Teller",
+     "pos": "G",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). not on injury report",
+     "source": "official inactives — https://www.houstontexans.com/news/inactives-week-15-vs-jacksonville-jaguars",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "JAX",
+     "player": "CJ Williams",
+     "pos": "WR",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). rookie",
+     "source": "official inactives — https://www.jaguars.com/news/in-and-out-2026-week-15-lawrence-out",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "JAX",
+     "player": "Albert Regis",
+     "pos": "DT",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). rookie",
+     "source": "official inactives — https://www.jaguars.com/news/in-and-out-2026-week-15-lawrence-out",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "JAX",
+     "player": "Bryan Thomas Jr.",
+     "pos": "DE",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). rookie",
+     "source": "official inactives — https://www.jaguars.com/news/in-and-out-2026-week-15-lawrence-out",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "JAX",
+     "player": "Jalen Huskey",
+     "pos": "S",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official list). rookie",
+     "source": "official inactives — https://www.jaguars.com/news/in-and-out-2026-week-15-lawrence-out",
+     "pulled_at": "Sun 12/20 8:55 AM PT"
     }
    ],
-   "pulled_iso": "2026-12-20T08:32:00-08:00"
+   "pulled_iso": "2026-12-20T08:55:00-08:00"
   },
   {
    "espn_event_id": "401873135",
