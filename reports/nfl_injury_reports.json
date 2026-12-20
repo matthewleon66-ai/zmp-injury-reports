@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T08:55:00-08:00",
+ "updated": "2026-12-20T08:58:00-08:00",
  "reports": [
   {
    "espn_event_id": "401873133",
@@ -2164,6 +2164,7 @@
    "week": 15,
    "pulled_at": "Sun 12/20 8:55 AM PT",
    "sources_checked": [
+    "https://www.joebucsfan.com/2026/12/alex-anzalone-is-active-against-the-saints/ (TB inactives + Anzalone active, Sun 11:39 AM ET; merged 8:58 AM PT)",
     "https://www.neworleanssaints.com/news/new-orleans-saints-inactives-tampa-bay-buccaneers-2026-nfl-week-15 (NO official inactives, posted ~8:30 AM PT; TB listed TBD)",
     "https://www.rotowire.com/betting/nfl/game/buccaneers-vs-saints-odds-2026-12-20-2978722 (unofficial TB inactives, untimed; NO list matches official; QB Rattler; odds did not load)",
     "https://bettingladies.com/nfl/matchups/buccaneers-vs-saints (FanDuel, table updated Sun 12/20 8:59 AM ET; page as of 11:12 AM ET; line-movement capture 10:59 AM ET shows total 43.5)",
@@ -2181,9 +2182,9 @@
     "https://www.buccaneers.com/news/2026-game-preview-saints-buccaneers-week-15 (official preview; statuses match)"
    ],
    "sources_unreachable": [
-    "buccaneers.com official inactives not found",
     "https://legionreport.com/saints-vs-buccaneers-inactives/ (not fetched; site robots-blocks)",
-    "No fresh Sunday line read (RotoWire odds widget did not load)"
+    "No fresh Sunday line read (RotoWire odds widget did not load)",
+    "buccaneers.com official post not found; TB list from JoeBucsFan"
    ],
    "line_before": "TB -6.5 / O/U 42.5 / ML TB -330, NO +265 (FanDuel via BettingLadies, Sat 12/19 8:59 PM ET)",
    "line_now": "TB -6.5 (-110) / O/U 42.5 per FanDuel odds table (Sun 8:59 AM ET), but BettingLadies' line-movement capture at 10:59 AM ET shows total 43.5 / ML TB -300, NO +245. bet365 (Dimers, Sun 8:39 AM ET) shows TB -6 / 43.5 / ML -310/+250 in one table and TB -6.5 / 42.5 / -257/+265 in another. [8:55 AM PT inactives run: no newer line found]",
@@ -2247,10 +2248,6 @@
     "Sunday total: BettingLadies odds table 42.5 vs its own 10:59 AM ET capture 43.5; Dimers bet365 shows both 43.5 and 42.5 — reported as 42.5–43.5, likely 43.5 latest."
    ],
    "unknowns": [
-    {
-     "what": "Bucs official inactives / Alex Anzalone (Q, ankle; DNP-DNP-FP) final call",
-     "known_by": "already posted ~8:30 AM PT — check buccaneers.com before 10:00 AM PT"
-    },
     {
      "what": "Confirmed Sunday total (42.5 vs 43.5)",
      "known_by": "before 10:00 AM PT kickoff"
@@ -2409,9 +2406,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "personal",
-     "note": "ankle/personal; ruled out by Bowles Fri",
-     "source": "https://www.buccaneers.com/news/buccaneers-saints-injury-report-dec-18-week-15-2026",
-     "pulled_at": "Fri 12/18 7:20 PM PT"
+     "note": "INACTIVE (official inactives). ankle/personal Prior: ankle/personal; ruled out by Bowles Fri",
+     "source": "official inactives (https://www.joebucsfan.com/2026/12/alex-anzalone-is-active-against-the-saints/)",
+     "pulled_at": "Sun 12/20 8:58 AM PT"
     },
     {
      "team": "TB",
@@ -2422,9 +2419,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "ankle",
-     "source": "https://www.buccaneers.com/news/buccaneers-saints-injury-report-dec-18-week-15-2026",
-     "pulled_at": "Fri 12/18 7:20 PM PT"
+     "note": "INACTIVE (official inactives). ankle Prior: ankle",
+     "source": "official inactives (https://www.joebucsfan.com/2026/12/alex-anzalone-is-active-against-the-saints/)",
+     "pulled_at": "Sun 12/20 8:58 AM PT"
     },
     {
      "team": "TB",
@@ -2432,12 +2429,12 @@
      "pos": "LB",
      "practice": "Wed DNP · Thu DNP · Fri FP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 70,
+     "status": "none",
+     "play_pct": 100,
      "type": "injury",
-     "note": "UNRESOLVED: Bucs official inactives not found by 8:55 AM PT. RotoWire (untimed, unofficial) TB inactives = Irving, Elijah Roberts, Skule, Easton Stick, Winfield — Anzalone not on it. | ankle; DNP→DNP→FP, Questionable; no Sunday update found (still Q at 10:43 AM ET per VAVEL)",
-     "source": "https://www.buccaneers.com/news/buccaneers-saints-injury-report-dec-18-week-15-2026",
-     "pulled_at": "Sun 12/20 8:55 AM PT"
+     "note": "ACTIVE (was Q, ankle) per JoeBucsFan 11:39 AM ET. Prior: ankle; DNP→DNP→FP, Questionable; no Sunday update found (still Q at 10:43 AM ET per VAVEL)",
+     "source": "https://www.joebucsfan.com/2026/12/alex-anzalone-is-active-against-the-saints/",
+     "pulled_at": "Sun 12/20 8:58 AM PT"
     },
     {
      "team": "TB",
@@ -2461,9 +2458,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "calf",
-     "source": "https://www.buccaneers.com/news/buccaneers-saints-injury-report-dec-18-week-15-2026",
-     "pulled_at": "Fri 12/18 7:20 PM PT"
+     "note": "INACTIVE (official inactives). calf Prior: calf",
+     "source": "official inactives (https://www.joebucsfan.com/2026/12/alex-anzalone-is-active-against-the-saints/)",
+     "pulled_at": "Sun 12/20 8:58 AM PT"
     },
     {
      "team": "TB",
@@ -2594,6 +2591,32 @@
      "note": "INACTIVE (official list).",
      "source": "official inactives — https://www.neworleanssaints.com/news/new-orleans-saints-inactives-tampa-bay-buccaneers-2026-nfl-week-15",
      "pulled_at": "Sun 12/20 8:55 AM PT"
+    },
+    {
+     "team": "TB",
+     "player": "Elijah Roberts",
+     "pos": "DL",
+     "practice": "n/a",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official inactives). healthy scratch / not on injury report",
+     "source": "official inactives (https://www.joebucsfan.com/2026/12/alex-anzalone-is-active-against-the-saints/)",
+     "pulled_at": "Sun 12/20 8:58 AM PT"
+    },
+    {
+     "team": "TB",
+     "player": "Easton Stick",
+     "pos": "QB",
+     "practice": "n/a",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "injury",
+     "note": "INACTIVE (official inactives). 3rd QB",
+     "source": "official inactives (https://www.joebucsfan.com/2026/12/alex-anzalone-is-active-against-the-saints/)",
+     "pulled_at": "Sun 12/20 8:58 AM PT"
     }
    ],
    "pulled_iso": "2026-12-20T08:55:00-08:00"
@@ -2606,6 +2629,8 @@
    "week": 15,
    "pulled_at": "Sun 12/20 8:55 AM PT",
    "sources_checked": [
+    "https://www.commanders.com/news/inactives-commanders-vs-falcons-week-15 (official WSH inactives, Sun 11:31 AM ET; merged 8:58 AM PT)",
+    "https://hottakes.com/articles/antonio-williams-and-denzel-boston-active-chris-boswell-out-in-sundays-f-5ba37d4d-c758-48db-b9fb-a1d3b275b92a (Schefter relay: A. Williams active)",
     "https://sports.yahoo.com/nfl/articles/falcons-vs-commanders-live-updates-150131297.html (Falcons Wire, 7:01 AM PT; partial: ATL Bowman Jr., WSH Dyami Brown + Omenihu; full lists TBD)",
     "https://www.vavel.com/en-us/nfl/2026/12/20/1284628-falcons-vs-commanders-live-nfl-score-updates-and-touchdowns.html (8:04 AM PT; no inactives)",
     "https://www.nbcsports.com/fantasy/football/player-news/2026-12-20/rap-antonio-williams-knee-is-likely-to-play (Rapoport: A. Williams 'likely to play', Sun 12/20 4:25 AM PT)",
@@ -2627,8 +2652,8 @@
    "sources_unreachable": [
     "https://www.hogshaven.com/washington-commanders-injuries/463070/washington-commanders-vs-atlanta-falcons-inactives-in-nfl-week-15 (robots-blocked)",
     "https://legionreport.com/falcons-vs-commanders-inactives/ (robots-blocked)",
-    "atlantafalcons.com / commanders.com inactives posts not found",
-    "No fresh Sunday line beyond the 7:59 AM PT FanDuel capture"
+    "No fresh Sunday line beyond the 7:59 AM PT FanDuel capture",
+    "atlantafalcons.com inactives post not found (ATL Q players Woods/London/Hellams unresolved)"
    ],
    "line_before": "WSH -5.5 / O/U 41.5 / ML WSH -260, ATL +215 (FanDuel via BettingLadies, Sat 12/19 8:59 PM ET)",
    "line_now": "WSH -5.5 (-110) / O/U 43.5 (O +100, U -120) / ML WSH -280, ATL +230 (FanDuel via BettingLadies; captures 6:59–10:59 AM ET Sun 12/20). RotoWire implied team totals WSH 24.5 / ATL 19.0 (=43.5) agree. [8:55 AM PT inactives run: no newer line found]",
@@ -2684,12 +2709,12 @@
    ],
    "unknowns": [
     {
-     "what": "Official inactives — Cosmi, A. Williams (WSH); Woods, London, Hellams (ATL)",
-     "known_by": "already posted ~8:30 AM PT — check team sites before 10:00 AM PT"
-    },
-    {
      "what": "Reason for total move 41.5→43.5",
      "known_by": "unknown"
+    },
+    {
+     "what": "ATL official inactives - Woods, London, Hellams (Q) unresolved",
+     "known_by": "posted 8:30 AM PT; not retrieved"
     }
    ],
    "players": [
@@ -2842,12 +2867,12 @@
      "pos": "RG",
      "practice": "Wed DNP · Thu DNP · Fri LP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 60,
+     "status": "none",
+     "play_pct": 100,
      "type": "injury",
-     "note": "UNRESOLVED: official ATL/WSH inactives not found by 8:55 AM PT. | ankle/knee; returned to practice Fri, Quinn 'optimistic'; no Sunday update found (still Q at 11:04 AM ET per VAVEL)",
-     "source": "https://www.commanders.com/news/game-status-commanders-falcons-week-15",
-     "pulled_at": "Sun 12/20 8:55 AM PT"
+     "note": "Active (not on official inactives). ankle/knee; returned to practice Fri, Quinn 'optimistic'; no Sunday update found (still Q at 11:04 AM ET per VAVEL)",
+     "source": "official inactives (https://www.commanders.com/news/inactives-commanders-vs-falcons-week-15)",
+     "pulled_at": "Sun 12/20 8:58 AM PT"
     },
     {
      "team": "WSH",
@@ -2856,11 +2881,11 @@
      "practice": "Wed DNP · Thu LP · Fri FP",
      "estimated": false,
      "status": "none",
-     "play_pct": 95,
+     "play_pct": 100,
      "type": "injury",
-     "note": "knee",
-     "source": "https://www.commanders.com/news/game-status-commanders-falcons-week-15",
-     "pulled_at": "Fri 12/18 7:20 PM PT"
+     "note": "Active (not on official inactives). knee",
+     "source": "official inactives (https://www.commanders.com/news/inactives-commanders-vs-falcons-week-15)",
+     "pulled_at": "Sun 12/20 8:58 AM PT"
     },
     {
      "team": "WSH",
@@ -2871,9 +2896,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "calf; 2nd straight missed game",
-     "source": "https://www.commanders.com/news/game-status-commanders-falcons-week-15",
-     "pulled_at": "Fri 12/18 7:20 PM PT"
+     "note": "INACTIVE (official inactives). calf Prior: calf; 2nd straight missed game",
+     "source": "official inactives (https://www.commanders.com/news/inactives-commanders-vs-falcons-week-15)",
+     "pulled_at": "Sun 12/20 8:58 AM PT"
     },
     {
      "team": "WSH",
@@ -2895,11 +2920,11 @@
      "practice": "Wed DNP · Thu LP · Fri FP",
      "estimated": false,
      "status": "none",
-     "play_pct": 95,
+     "play_pct": 100,
      "type": "injury",
-     "note": "ankle",
-     "source": "https://www.commanders.com/news/game-status-commanders-falcons-week-15",
-     "pulled_at": "Fri 12/18 7:20 PM PT"
+     "note": "Active (not on official inactives). ankle",
+     "source": "official inactives (https://www.commanders.com/news/inactives-commanders-vs-falcons-week-15)",
+     "pulled_at": "Sun 12/20 8:58 AM PT"
     },
     {
      "team": "WSH",
@@ -2908,11 +2933,11 @@
      "practice": "Wed DNP · Thu LP · Fri LP",
      "estimated": false,
      "status": "none",
-     "play_pct": 85,
+     "play_pct": 100,
      "type": "injury",
-     "note": "ankle; no game status",
-     "source": "https://www.commanders.com/news/game-status-commanders-falcons-week-15",
-     "pulled_at": "Fri 12/18 7:20 PM PT"
+     "note": "Active (not on official inactives). ankle; no game status",
+     "source": "official inactives (https://www.commanders.com/news/inactives-commanders-vs-falcons-week-15)",
+     "pulled_at": "Sun 12/20 8:58 AM PT"
     },
     {
      "team": "WSH",
@@ -2921,11 +2946,11 @@
      "practice": "Wed DNP · Thu FP · Fri FP",
      "estimated": false,
      "status": "none",
-     "play_pct": 95,
+     "play_pct": 100,
      "type": "illness",
-     "note": "",
-     "source": "https://www.commanders.com/news/game-status-commanders-falcons-week-15",
-     "pulled_at": "Fri 12/18 7:20 PM PT"
+     "note": "Active (not on official inactives). ",
+     "source": "official inactives (https://www.commanders.com/news/inactives-commanders-vs-falcons-week-15)",
+     "pulled_at": "Sun 12/20 8:58 AM PT"
     },
     {
      "team": "WSH",
@@ -2934,11 +2959,11 @@
      "practice": "Wed DNP (unofficial)",
      "estimated": false,
      "status": "none",
-     "play_pct": 95,
+     "play_pct": 100,
      "type": "rest",
-     "note": "Wed NIR-rest per SI/TeamRankings only; not on official table any day — expected to play",
-     "source": "https://www.commanders.com/news/game-status-commanders-falcons-week-15",
-     "pulled_at": "Fri 12/18 7:20 PM PT"
+     "note": "Active (not on official inactives). Wed NIR-rest per SI/TeamRankings only; not on official table any day — expected to play",
+     "source": "official inactives (https://www.commanders.com/news/inactives-commanders-vs-falcons-week-15)",
+     "pulled_at": "Sun 12/20 8:58 AM PT"
     },
     {
      "team": "WSH",
@@ -2947,11 +2972,11 @@
      "practice": "Wed DNP · Thu LP · Fri not listed",
      "estimated": false,
      "status": "none",
-     "play_pct": 90,
+     "play_pct": 100,
      "type": "personal",
-     "note": "NIR — personal (official); off Fri table, no status",
-     "source": "https://www.commanders.com/news/game-status-commanders-falcons-week-15",
-     "pulled_at": "Fri 12/18 7:20 PM PT"
+     "note": "Active (not on official inactives). NIR — personal (official); off Fri table, no status",
+     "source": "official inactives (https://www.commanders.com/news/inactives-commanders-vs-falcons-week-15)",
+     "pulled_at": "Sun 12/20 8:58 AM PT"
     },
     {
      "team": "WSH",
@@ -2959,12 +2984,12 @@
      "pos": "WR",
      "practice": "Wed LP · Thu DNP · Fri FP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 90,
+     "status": "none",
+     "play_pct": 100,
      "type": "injury",
-     "note": "UNRESOLVED: official ATL/WSH inactives not found by 8:55 AM PT. | knee; meniscus surgery 12/1; FP Fri, Questionable — Keim Fri: expected to play; Rapoport Sun 4:25 AM PT: 'likely to play'",
-     "source": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-20/rap-antonio-williams-knee-is-likely-to-play",
-     "pulled_at": "Sun 12/20 8:55 AM PT"
+     "note": "Active (not on official inactives). knee; meniscus surgery 12/1; FP Fri, Questionable — Keim Fri: expected to play; Rapoport Sun 4:25 AM PT: 'likely to play'",
+     "source": "official inactives (https://www.commanders.com/news/inactives-commanders-vs-falcons-week-15)",
+     "pulled_at": "Sun 12/20 8:58 AM PT"
     },
     {
      "team": "WSH",
@@ -2973,11 +2998,11 @@
      "practice": "Wed LP · Thu LP · Fri FP",
      "estimated": false,
      "status": "none",
-     "play_pct": 95,
+     "play_pct": 100,
      "type": "injury",
-     "note": "knee",
-     "source": "https://www.commanders.com/news/game-status-commanders-falcons-week-15",
-     "pulled_at": "Fri 12/18 7:20 PM PT"
+     "note": "Active (not on official inactives). knee",
+     "source": "official inactives (https://www.commanders.com/news/inactives-commanders-vs-falcons-week-15)",
+     "pulled_at": "Sun 12/20 8:58 AM PT"
     },
     {
      "team": "WSH",
@@ -2986,11 +3011,11 @@
      "practice": "Wed LP · Thu LP · Fri FP",
      "estimated": false,
      "status": "none",
-     "play_pct": 95,
+     "play_pct": 100,
      "type": "injury",
-     "note": "neck",
-     "source": "https://www.commanders.com/news/game-status-commanders-falcons-week-15",
-     "pulled_at": "Fri 12/18 7:20 PM PT"
+     "note": "Active (not on official inactives). neck",
+     "source": "official inactives (https://www.commanders.com/news/inactives-commanders-vs-falcons-week-15)",
+     "pulled_at": "Sun 12/20 8:58 AM PT"
     },
     {
      "team": "WSH",
@@ -2999,11 +3024,11 @@
      "practice": "Wed FP · Thu FP · Fri FP",
      "estimated": false,
      "status": "none",
-     "play_pct": 98,
+     "play_pct": 100,
      "type": "injury",
-     "note": "left elbow",
-     "source": "https://www.commanders.com/news/game-status-commanders-falcons-week-15",
-     "pulled_at": "Fri 12/18 7:20 PM PT"
+     "note": "Active (not on official inactives). left elbow",
+     "source": "official inactives (https://www.commanders.com/news/inactives-commanders-vs-falcons-week-15)",
+     "pulled_at": "Sun 12/20 8:58 AM PT"
     },
     {
      "team": "WSH",
@@ -3155,11 +3180,11 @@
      "practice": "Fri LP",
      "estimated": false,
      "status": "none",
-     "play_pct": 95,
+     "play_pct": 100,
      "type": "rest",
-     "note": "NIR rest (new Fri)",
-     "source": "https://www.commanders.com/news/game-status-commanders-falcons-week-15",
-     "pulled_at": "Fri 12/18 7:20 PM PT"
+     "note": "Active (not on official inactives). NIR rest (new Fri)",
+     "source": "official inactives (https://www.commanders.com/news/inactives-commanders-vs-falcons-week-15)",
+     "pulled_at": "Sun 12/20 8:58 AM PT"
     },
     {
      "team": "WSH",
@@ -3186,6 +3211,71 @@
      "note": "elevated from practice squad Sat 12/19 (2nd of 3 elevations) as Dalton's backup",
      "source": "https://www.atlantafalcons.com/news/falcons-activate-brian-robinson-injured-reserve-daniel-jones",
      "pulled_at": "Sat 12/19 7:00 PM PT"
+    },
+    {
+     "team": "WSH",
+     "player": "Athan Kaliakmanis",
+     "pos": "QB",
+     "practice": "n/a",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "injury",
+     "note": "INACTIVE (official inactives). emergency QB",
+     "source": "official inactives (https://www.commanders.com/news/inactives-commanders-vs-falcons-week-15)",
+     "pulled_at": "Sun 12/20 8:58 AM PT"
+    },
+    {
+     "team": "WSH",
+     "player": "Fabian Moreau",
+     "pos": "CB",
+     "practice": "n/a",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official inactives). healthy scratch / not on injury report",
+     "source": "official inactives (https://www.commanders.com/news/inactives-commanders-vs-falcons-week-15)",
+     "pulled_at": "Sun 12/20 8:58 AM PT"
+    },
+    {
+     "team": "WSH",
+     "player": "Robert Henry Jr.",
+     "pos": "RB",
+     "practice": "n/a",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official inactives). healthy scratch / not on injury report",
+     "source": "official inactives (https://www.commanders.com/news/inactives-commanders-vs-falcons-week-15)",
+     "pulled_at": "Sun 12/20 8:58 AM PT"
+    },
+    {
+     "team": "WSH",
+     "player": "Tanoa Togiai",
+     "pos": "G",
+     "practice": "n/a",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official inactives). healthy scratch / not on injury report",
+     "source": "official inactives (https://www.commanders.com/news/inactives-commanders-vs-falcons-week-15)",
+     "pulled_at": "Sun 12/20 8:58 AM PT"
+    },
+    {
+     "team": "WSH",
+     "player": "Esa Pole",
+     "pos": "T",
+     "practice": "n/a",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "INACTIVE (official inactives). healthy scratch / not on injury report",
+     "source": "official inactives (https://www.commanders.com/news/inactives-commanders-vs-falcons-week-15)",
+     "pulled_at": "Sun 12/20 8:58 AM PT"
     }
    ],
    "pulled_iso": "2026-12-20T08:55:00-08:00"
