@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:02:00-08:00",
+ "updated": "2026-12-21T15:56:00-08:00",
  "reports": [
   {
    "espn_event_id": "401873139",
@@ -7,8 +7,11 @@
    "home": "KC",
    "kickoff": "2026-12-22T01:15:00Z",
    "week": 15,
-   "pulled_at": "Mon 12/21 4:02 PM PT",
+   "pulled_at": "Mon 12/21 4:00 PM PT",
    "sources_checked": [
+    "https://nfltraderumors.co/chiefs-activate-cb-ljarius-sneed/ (Mon 12/21 11:04 AM ET: Sneed activated off IR, FitzPatrick waived, Perkins-McAllister elevated)",
+    "https://www.sportsbettingdime.com/news/nfl/patriots-vs-chiefs-public-betting-splits-sharp-money-trends-dec-21/ (Mon 12/21 1:30 PM ET odds: KC -10.5 / 36.5, ML -629/+458)",
+    "https://heavy.com/sports/nfl/kansas-city-chiefs/chiefs-harrison-butker-kicker-decision-patriots/ (Fri 12/18: Tucker sole active K, Butker down)",
     "https://sports.yahoo.com/nfl/live/patriots-chiefs-score-live-updates-highlights-stats-week-15-monday-night-football-234943185.html (official inactives entry Mon 12/21 3:48 PM PT; Chiefs list cut off on page after 6 names)",
     "https://www.nbcboston.com/news/sports/nfl/new-england-patriots/live-updates-chiefs-patrick-mahomes-monday-night-football/4067011/ (live blog ~3:23 PM PT: DeVito playing, Henderson out per Rapoport, Lomu to IR, NE +10.5)",
     "https://sports.yahoo.com/nfl/articles/patriots-good-news-injured-star-184123064.html (Heavy via Yahoo, Mon 10:41 AM PT: Rapoport says DeVito expected to start, not 100%)",
@@ -25,8 +28,8 @@
     "No sportsbook page with a timestamp after ~10:41 AM PT Monday; no live total found after 7:05 AM PT"
    ],
    "line_before": "KC -10.5 / O/U 37.5, ML -600 / NE +450 (Covers, Sun 12/20 4:30 AM PT); total opened 39 per TheSpread",
-   "line_now": "KC -10.5 (-110) / O/U 37, ML KC -625 / NE +460 (TheSpread, Mon 12/21 AM); NBC Boston still NE +10.5 at ~3:23 PM PT",
-   "line_moved_on_news": "Spread held at KC -10.5 through DeVito's 'expected to start' news; the total slipped 37.5 to 37 (TheSpread says that's money on a low-scoring game, not injury news). No price found yet after inactives.",
+   "line_now": "KC -10.5 (-110) / O/U 36.5 (o -115), ML KC -629 / NE +458 (SportsBettingDime, Mon 12/21 10:30 AM PT); TheSpread Mon AM: -10.5 / 37, ML -625/+460; still NE +10.5 per Heavy/NBC Boston Mon afternoon",
+   "line_moved_on_news": "Spread held at KC -10.5 all the way through DeVito's 'expected to start' news. Total drifted 39 (open) to 37.5 to 36.5 by Monday midday; sources tie it to under money / a limited DeVito, not a specific injury. No price found after inactives.",
    "top3": [
     {
      "player": "Tommy DeVito",
@@ -36,7 +39,7 @@
     {
      "player": "Jaylon Moore / Omarr Norman-Lott / Bryson Eason (inactive)",
      "team": "KC",
-     "why": "Three KC Questionables ruled INACTIVE: starting-caliber OT Moore plus two DTs. Moore out along with T Diego Pounds thins KC's tackle depth; two DL out helps the NE run game a little."
+     "why": "Three KC Questionables ruled INACTIVE: starting-caliber OT Moore plus two DTs. Moore out along with T Diego Pounds thins KC's tackle depth; two DL out helps the NE run game a little. Note: K Harrison Butker inactive is a coaching choice (Justin Tucker kicks), not an injury."
     },
     {
      "player": "TreVeyon Henderson (not activated) + Lomu to IR",
@@ -76,18 +79,20 @@
      "out": "TreVeyon Henderson (NE RB, not activated)",
      "replacement": "Rhamondre Stevenson",
      "dropoff": "small"
+    },
+    {
+     "out": "Harrison Butker (KC K, coaching decision)",
+     "replacement": "Justin Tucker",
+     "dropoff": "small/none (team's choice)"
     }
    ],
    "conflicts": [
     "Henderson: Yahoo's official NE inactives list doesn't include him, while NBC Boston/Rapoport say he's out. RESOLVED: he wasn't activated from IR, so he isn't on the 53 and can't appear on inactives. Treated as Out.",
     "DeVito injury: official report says 'chest'; Rapoport/Heavy say 'ribs'.",
-    "Earlier conflicts (Maye roster status, NE estimated Friday participation, Woods/Norman-Lott Thursday participation) are covered in the prior report and moot now that inactives are posted."
+    "Earlier conflicts (Maye roster status, NE estimated Friday participation, Woods/Norman-Lott Thursday participation) are covered in the prior report and moot now that inactives are posted.",
+    "Sneed: earlier report had him Questionable/unconfirmed; Chiefs announced his IR activation Mon morning (NFLTR citing team). Activation wins; he's not on the readable inactives."
    ],
    "unknowns": [
-    {
-     "what": "Rest of the KC inactives list (after QB Garrett Mussm...): whether L'Jarius Sneed was activated off IR and whether Jeff Bassa is active",
-     "known_by": "Now (posted 3:45 PM PT), confirm on the gamebook / before kickoff 5:15 PM PT"
-    },
     {
      "what": "Line after inactives (spread/total at close)",
      "known_by": "Kickoff 5:15 PM PT"
@@ -95,6 +100,10 @@
     {
      "what": "Whether DeVito holds up for the full game (ribs)",
      "known_by": "In-game"
+    },
+    {
+     "what": "7th KC inactive (list cut off after QB 'Mussm...'); Jeff Bassa not among the 6 readable names, so likely active but unconfirmed",
+     "known_by": "Now (posted ~3:45 PM PT); confirm on the gamebook before 5:15 PM PT kickoff"
     }
    ],
    "players": [
@@ -299,12 +308,12 @@
      "pos": "CB",
      "practice": "Thu FP · Fri FP · Sat FP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": null,
+     "status": "none",
+     "play_pct": 90,
      "type": "injury",
-     "note": "knee; Questionable on IR (window open since 12/8). Not on the visible part of the KC inactives list, which is cut off. Activation from IR NOT confirmed.",
-     "source": "official inactives (https://sports.yahoo.com/nfl/live/patriots-chiefs-score-live-updates-highlights-stats-week-15-monday-night-football-234943185.html)",
-     "pulled_at": "Mon 12/21 4:02 PM PT"
+     "note": "knee. ACTIVATED from IR Mon (Chiefs moves, 11:04 AM ET: Sneed activated, TE John FitzPatrick waived, CB D'Arco Perkins-McAllister elevated from PS). Not among the 6 KC inactives readable; full all week. Expected to play.",
+     "source": "https://nfltraderumors.co/chiefs-activate-cb-ljarius-sneed/",
+     "pulled_at": "Mon 12/21 4:00 PM PT"
     },
     {
      "team": "KC",
@@ -341,9 +350,9 @@
      "status": "Questionable",
      "play_pct": null,
      "type": "injury",
-     "note": "ankle/shoulder; Questionable. Not on the visible part of the KC inactives list (cut off), so unconfirmed.",
+     "note": "ankle/shoulder; Questionable. Not on the visible part of the KC inactives list (cut off), so unconfirmed. Not among the 6 readable KC inactives (7th name unreadable); likely active, unconfirmed.",
      "source": "official inactives (https://sports.yahoo.com/nfl/live/patriots-chiefs-score-live-updates-highlights-stats-week-15-monday-night-football-234943185.html)",
-     "pulled_at": "Mon 12/21 4:02 PM PT"
+     "pulled_at": "Mon 12/21 4:00 PM PT"
     },
     {
      "team": "KC",
@@ -457,10 +466,10 @@
      "estimated": false,
      "status": "Out",
      "play_pct": 0,
-     "type": "discipline",
-     "note": "Coach's decision: benched for Justin Tucker (only one active K per Toub). Expected; stays on the 53.",
-     "source": "official inactives (https://sports.yahoo.com/nfl/live/patriots-chiefs-score-live-updates-highlights-stats-week-15-monday-night-football-234943185.html)",
-     "pulled_at": "Mon 12/21 4:02 PM PT"
+     "type": "rest",
+     "note": "Not injured: coaching decision. Toub: Justin Tucker is KC's only active kicker 'going forward'; Butker stays on the 53 but is inactive. Tucker kicks.",
+     "source": "official inactives (Yahoo live blog) + https://heavy.com/sports/nfl/kansas-city-chiefs/chiefs-harrison-butker-kicker-decision-patriots/",
+     "pulled_at": "Mon 12/21 4:00 PM PT"
     },
     {
      "team": "KC",
@@ -477,16 +486,16 @@
     },
     {
      "team": "KC",
-     "player": "Garrett Mussm... (name cut off)",
+     "player": "Garrett Nussmeier (likely; name cut off as 'Mussm...')",
      "pos": "QB",
      "practice": "n/a",
      "estimated": false,
      "status": "Out",
      "play_pct": 0,
      "type": "rest",
-     "note": "INACTIVE; likely 3rd QB. Name cut off on source page.",
+     "note": "3rd QB, routine inactive (also inactive vs CIN earlier per Chiefs beat writer). Not an injury.",
      "source": "official inactives (https://sports.yahoo.com/nfl/live/patriots-chiefs-score-live-updates-highlights-stats-week-15-monday-night-football-234943185.html)",
-     "pulled_at": "Mon 12/21 4:02 PM PT"
+     "pulled_at": "Mon 12/21 4:00 PM PT"
     }
    ],
    "pulled_iso": "2026-12-21T16:02:00-08:00"
