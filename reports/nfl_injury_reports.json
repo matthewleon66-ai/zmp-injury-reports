@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:15:00-08:00",
+ "updated": "2026-12-20T16:20:00-08:00",
  "reports": [
   {
    "espn_event_id": "401873135",
@@ -1524,8 +1524,18 @@
    "home": "MIN",
    "kickoff": "2026-12-21T01:20:00Z",
    "week": 15,
-   "pulled_at": "Sun 12/20 4:15 PM PT",
+   "pulled_at": "Sun 12/20 4:20 PM PT",
    "sources_checked": [
+    "https://sports.yahoo.com/nfl/live/lions-vikings-score-live-updates-highlights-stats-week-15-sunday-night-football-000005177.html (Yahoo live blog, inactives entry Sun 3:58 PM PT: both teams' official inactive lists)",
+    "https://detroitsportsnation.com/detroit-lions-inactives-vikings-jahmyr-gibbs/gkaplan/detroit-lions/12/20/2026/516675/ (DET inactives, Sun 4:03 PM PT, matches Yahoo)",
+    "https://heavy.com/sports/nfl/minnesota-vikings/tj-hockenson-injury-update-lions/ (Sun 4:00 PM PT: Hockenson officially active, not on Vikings inactives tweet)",
+    "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-t-j-hockenson-is-active-for-vikings-lions (PFT Sun 4:00 PM PT)",
+    "https://www.fox9.com/live-blog/sports/live-updates-vikings-host-lions-sunday-night-football-week-15 (headlines: Hockenson to play; Wentz out)",
+    "https://heavy.com/sports/nfl/minnesota-vikings/carson-wentz-injury-cousins-murray-brosmer-lions/ (Sun ~2:30 PM PT: Goessling - Wentz (QB3) out, back spasms; Cousins starts, Murray QB2)",
+    "https://sports.yahoo.com/nfl/articles/carson-wentz-ruled-vikings-lions-231003448.html (Sun 3:10 PM PT, Alec Lewis: Murray backup, Brosmer emergency 3rd)",
+    "https://lindyssports.com/nfl/detroit-lions/lions-injury-report-jahmyr-gibbs-back-but-eight-out-as-vikings-chase-nfc-north-tie (Sun 2:51 PM PT: Hubbard LT / Borom RT per SI)",
+    "https://www.sportsline.com/insiders/lions-vs-vikings-odds-line-time-proven-computer-model-reveals-picks-for-2026-nfl-week-15-sunday-night-football-matchup/ (updated Sun 1:52 PM PT: MIN -3.5, O/U 46.5)",
+    "https://www.si.com/betting/lions-vs-vikings-prediction-odds-spread-injuries-trends-for-nfl-week-15-2026 (FanDuel odds, Wed 12/16)",
     "https://sports.yahoo.com/nfl/articles/nfl-inactive-report-235458241.html (AP official inactives, Sun 12/20 3:54 PM PT)",
     "https://sports.yahoo.com/nfl/live/lions-vikings-score-live-updates-highlights-stats-week-15-sunday-night-football-000005177.html (Yahoo live blog, inactives entry 3:58 PM PT)",
     "https://detroitsportsnation.com/detroit-lions-inactives-vikings-jahmyr-gibbs/gkaplan/detroit-lions/12/20/2026/516675/ (DET inactives, 4:03 PM PT)",
@@ -1555,43 +1565,47 @@
     "https://defirate.com/odds/nfl/detroit-vs-minnesota-12-20-2026/ (feed Sat 12/19 5:34 PM PT)"
    ],
    "sources_unreachable": [
+    "rotowire.com odds widget did not load (no live odds)",
+    "nfl.com/injuries and team X accounts not fetched directly; inactives read via Yahoo live blog, DSN, Heavy (embedded Vikings tweet)",
+    "No source found giving a Sunday-afternoon moneyline or naming the book behind SportsLine's -3.5/46.5",
+    "lionswire.usatoday.com, prideofdetroit.com, startribune.com not fetched",
     "actionnetwork.com SNF odds page (fetch failed Sun 4:10 PM PT)",
     "No game-day (post-inactives) line found from any source; rotowire odds module did not load",
     "lionswire.usatoday.com full inactives text (Yahoo copy showed only gallery); covered by AP list",
     "nfl.com/injuries not fetched directly",
     "No source names DET starting RT (Hubbard vs Beachum)"
    ],
-   "line_before": "Open MIN -4.5 (-103) / O/U 45.5 (WagerTalk opening table); Fri-Sat MIN -4.5 / 44.5-45, ML MIN -190 to -214 / DET +160 to +190",
-   "line_now": "MIN -4.5 (FD/DK MIN -4.5 +100, DET +4.5 -120), O/U 44.5 (45.5 BetRivers), ML MIN -196 / DET +180 (rg.org, Sun 12/20 ~5:27 AM PT; latest timestamped line found - no post-inactives line located)",
-   "line_moved_on_news": "No move found: MIN -4.5 has held all week (brief dips to -3.5 on 12/15 and 12/18); total drifted 45.5 -> 44.5 on Under money. Inactives (Hockenson active, Rakestraw out) were in line with expectations, so no news-driven move expected.",
+   "line_before": "MIN -4.5 / O/U 44.5, ML MIN -196 / DET +180 (FD/DK/BetRivers via rg.org, Sun 12/20 ~5:27 AM PT)",
+   "line_now": "MIN -3.5 / O/U 46.5 (SportsLine, updated Sun 12/20 1:52 PM PT, book not named); no current ML found",
+   "line_moved_on_news": "Moved toward DET by a point (-4.5 to -3.5) and total up 2 (44.5 to 46.5) from Sun AM to Sun afternoon (different sources, book unnamed - treat as unconfirmed). No source ties it to injury news; Hockenson active and Wentz (QB3) out are both non-movers.",
    "top3": [
     {
-     "player": "Detroit OL (Sewell IR, Mays IR, Miller INACTIVE, Cochran INACTIVE, Manu Out)",
+     "player": "Detroit OL (Sewell IR, Mays IR, Miller/Cochran inactive, Manu Out)",
      "team": "DET",
-     "why": "Both starting tackles out, confirmed by official inactives. Borom LT; RT Hubbard vs Beachum still unannounced. Biggest spread factor vs MIN pass rush."
+     "why": "Both starting tackles out vs. MIN pass rush. Sun reports: Hubbard at LT with Borom sliding to RT (Lindy's via SI); earlier depth chart had Borom LT. Confirm at kickoff."
     },
     {
      "player": "T.J. Hockenson",
      "team": "MIN",
-     "why": "Was Questionable (chest/illness) - officially ACTIVE per inactives (Seifert/ESPN, PFT). Removes the main MIN downside risk; watch snap count."
+     "why": "Was Questionable (chest/illness): officially ACTIVE (not on 3:50 PM inactives). MIN TE room at full strength minus IR players."
     },
     {
-     "player": "Ennis Rakestraw Jr.",
+     "player": "Jahmyr Gibbs / DET RB depth",
      "team": "DET",
-     "why": "Questionable (shoulder) -> INACTIVE. Thins a DET secondary already missing S Clark (suspension) and S Harper; Ya-Sin and McCreary start at CB."
+     "why": "Gibbs active after missing a week (ankle). Pacheco and Vaki inactive, so Gibbs carries heavy load with Saylors/Small behind."
     }
    ],
    "clusters": [
-    "DET OL: LT Sewell IR, C Mays IR, RT Miller INACTIVE, OT Cochran INACTIVE, OL Manu Out (IR window), Bartch IR",
-    "DET RB: Pacheco INACTIVE, Vaki INACTIVE (Gibbs active; Saylors + Small behind him)",
-    "DET secondary: CB Rakestraw INACTIVE, S Clark Out (suspension), S Harper Out (IR window)",
+    "DET OL: LT Sewell IR, C Mays IR, RT Miller inactive, OT Cochran inactive, OL Manu Out (IR window), Bartch IR",
+    "DET RB: Pacheco inactive, Vaki inactive (Gibbs active)",
+    "DET secondary: S Clark Out (suspension), S Harper Out (IR window), CB Rakestraw inactive",
     "DET LB: Jack Campbell, Rodriguez, Bachie on IR",
-    "MIN QB depth: Wentz INACTIVE (back), Brosmer inactive as emergency 3rd QB"
+    "MIN QB depth: Wentz (QB3) inactive w/ back spasms; Cousins starts, Murray QB2, Brosmer emergency 3rd (inactive list)"
    ],
    "replacements": [
     {
      "out": "Penei Sewell / Blake Miller (DET tackles)",
-     "replacement": "Larry Borom (LT) + Chris Hubbard or Kelvin Beachum (RT; Hubbard slight favorite per Sun depth chart)",
+     "replacement": "Chris Hubbard (LT) + Larry Borom (RT) per Lindy's/SI Sun; earlier depth chart had Borom LT, Hubbard/Beachum RT",
      "dropoff": "large"
     },
     {
@@ -1600,22 +1614,27 @@
      "dropoff": "moderate"
     },
     {
+     "out": "Ennis Rakestraw Jr. (DET CB)",
+     "replacement": "Ya-Sin and McCreary already listed as starting CBs",
+     "dropoff": "small"
+    },
+    {
      "out": "DeAndre Carter (DET KR/PR)",
      "replacement": "Cedrick Wilson Jr. (PR, elevated); Saylors/Small (KR)",
      "dropoff": "small"
     },
     {
-     "out": "Ennis Rakestraw Jr. (DET CB, inactive)",
-     "replacement": "Ya-Sin and McCreary start; depth CBs see nickel snaps",
-     "dropoff": "small-moderate"
-    },
-    {
-     "out": "Carson Wentz (MIN backup QB, inactive - back)",
-     "replacement": "Brosmer is emergency 3rd QB (also inactive); only matters if starter gets hurt",
-     "dropoff": "none unless starter injured"
+     "out": "Carson Wentz (MIN QB3)",
+     "replacement": "Kyler Murray becomes QB2 behind starter Kirk Cousins",
+     "dropoff": "none unless Cousins is hurt"
     }
    ],
    "conflicts": [
+    "Hockenson: Fri official Questionable; Rapoport Sun AM expected to play; official inactives (3:50 PM) confirm ACTIVE. Inactives win.",
+    "Rakestraw: Fri official Questionable; Lindy's (2:51 PM) still Questionable; official inactives list him INACTIVE. Inactives win.",
+    "DET tackles: Sun 3 AM depth chart had Borom LT / Hubbard-or-Beachum RT; Lindy's (Sun 2:51 PM, citing SI) has Hubbard LT, Borom RT. Newer kept, unconfirmed until kickoff.",
+    "Line: Sun AM books MIN -4.5 / 44.5; SportsLine Sun 1:52 PM PT MIN -3.5 / 46.5 (book unnamed). Newer kept, flagged as unconfirmed.",
+    "Yahoo live blog pre-inactives text lists Sewell as 'ruled out'; he is on IR, not on the 46-man list - IR status stands.",
     "Lacy: DSN lists 'Tyran Lacy' and AP/PFT list him as OL; DET official Fri report has DL Tyler Lacy (shoulder). Same player; official team report kept for name/pos.",
     "MIN LB: AP and Yahoo list ILB Josh Ross inactive; PFT summary says 'John Ross'. AP official list won.",
     "Lines: SI (Wed 12/16, FanDuel) had MIN -3.5 / -190; FanDuel Research and later sources show MIN -4.5. Newest kept (-4.5).",
@@ -1625,12 +1644,12 @@
    ],
    "unknowns": [
     {
-     "what": "DET starting RT: Hubbard vs Beachum",
+     "what": "DET starting tackles (Hubbard LT/Borom RT vs. Borom LT)",
      "known_by": "Sun 12/20 5:20 PM PT (kickoff)"
     },
     {
-     "what": "Hockenson snap share / in-game re-aggravation (illness + chest)",
-     "known_by": "In game"
+     "what": "Confirmed live spread/total/ML from a named book",
+     "known_by": "Sun 12/20 5:20 PM PT (kickoff)"
     }
    ],
    "players": [
@@ -1641,11 +1660,11 @@
      "practice": "Wed LP (est) · Thu LP · Fri LP",
      "estimated": false,
      "status": "none",
-     "play_pct": 100,
+     "play_pct": 97,
      "type": "injury",
-     "note": "ACTIVE (not on official inactives). ankle; LP all week but NO game status = cleared to play (missed 1 game); says '90-95%'",
-     "source": "official inactives",
-     "pulled_at": "Sun 12/20 4:15 PM PT"
+     "note": "ankle; ACTIVE after missing last week (not on official inactives)",
+     "source": "official inactives (https://sports.yahoo.com/nfl/live/lions-vikings-score-live-updates-highlights-stats-week-15-sunday-night-football-000005177.html)",
+     "pulled_at": "Sun 12/20 4:20 PM PT"
     },
     {
      "team": "DET",
@@ -1656,9 +1675,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "INACTIVE (official). knee; ~6-week timetable; still NOT placed on IR after Sat moves",
-     "source": "official inactives",
-     "pulled_at": "Sun 12/20 4:15 PM PT"
+     "note": "INACTIVE (official). knee; ~6-week timetable; still NOT placed on IR after Sat moves | INACTIVE (official inactives Sun 3:50 PM PT)",
+     "source": "official inactives (https://sports.yahoo.com/nfl/live/lions-vikings-score-live-updates-highlights-stats-week-15-sunday-night-football-000005177.html)",
+     "pulled_at": "Sun 12/20 4:20 PM PT"
     },
     {
      "team": "DET",
@@ -1669,9 +1688,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "INACTIVE (official). knee meniscus; season likely over; still NOT placed on IR after Sat moves",
-     "source": "official inactives",
-     "pulled_at": "Sun 12/20 4:15 PM PT"
+     "note": "INACTIVE (official). knee meniscus; season likely over; still NOT placed on IR after Sat moves | INACTIVE (official inactives Sun 3:50 PM PT)",
+     "source": "official inactives (https://sports.yahoo.com/nfl/live/lions-vikings-score-live-updates-highlights-stats-week-15-sunday-night-football-000005177.html)",
+     "pulled_at": "Sun 12/20 4:20 PM PT"
     },
     {
      "team": "DET",
@@ -1682,9 +1701,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "INACTIVE (official). shoulder",
-     "source": "official inactives",
-     "pulled_at": "Sun 12/20 4:15 PM PT"
+     "note": "INACTIVE (official). shoulder | INACTIVE (official inactives Sun 3:50 PM PT)",
+     "source": "official inactives (https://sports.yahoo.com/nfl/live/lions-vikings-score-live-updates-highlights-stats-week-15-sunday-night-football-000005177.html)",
+     "pulled_at": "Sun 12/20 4:20 PM PT"
     },
     {
      "team": "DET",
@@ -1695,9 +1714,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "INACTIVE (official). concussion; Saylors + Jabari Small (elevated Sat) back up Gibbs",
-     "source": "official inactives",
-     "pulled_at": "Sun 12/20 4:15 PM PT"
+     "note": "INACTIVE (official). concussion; Saylors + Jabari Small (elevated Sat) back up Gibbs | INACTIVE (official inactives Sun 3:50 PM PT)",
+     "source": "official inactives (https://sports.yahoo.com/nfl/live/lions-vikings-score-live-updates-highlights-stats-week-15-sunday-night-football-000005177.html)",
+     "pulled_at": "Sun 12/20 4:20 PM PT"
     },
     {
      "team": "DET",
@@ -1708,9 +1727,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "INACTIVE (official). ankle; added Thu, downgraded to DNP Fri, ruled out",
-     "source": "official inactives",
-     "pulled_at": "Sun 12/20 4:15 PM PT"
+     "note": "INACTIVE (official). ankle; added Thu, downgraded to DNP Fri, ruled out | INACTIVE (official inactives Sun 3:50 PM PT)",
+     "source": "official inactives (https://sports.yahoo.com/nfl/live/lions-vikings-score-live-updates-highlights-stats-week-15-sunday-night-football-000005177.html)",
+     "pulled_at": "Sun 12/20 4:20 PM PT"
     },
     {
      "team": "DET",
@@ -1734,9 +1753,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "INACTIVE (official). shoulder; LP all week. No Sunday update found (Sun depth chart lists Ya-Sin and McCreary as starting CBs).",
-     "source": "official inactives",
-     "pulled_at": "Sun 12/20 4:15 PM PT"
+     "note": "shoulder; LP all week, Questionable Fri; INACTIVE per official inactives Sun 3:50 PM PT",
+     "source": "official inactives (https://sports.yahoo.com/nfl/live/lions-vikings-score-live-updates-highlights-stats-week-15-sunday-night-football-000005177.html)",
+     "pulled_at": "Sun 12/20 4:20 PM PT"
     },
     {
      "team": "DET",
@@ -1747,9 +1766,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "INACTIVE (official). abdomen; LP all week, Questionable Fri, DOWNGRADED TO OUT Sat (team social post); not traveling. Cedrick Wilson elevated as returner.",
-     "source": "official inactives",
-     "pulled_at": "Sun 12/20 4:15 PM PT"
+     "note": "INACTIVE (official). abdomen; LP all week, Questionable Fri, DOWNGRADED TO OUT Sat (team social post); not traveling. Cedrick Wilson elevated as returner. | INACTIVE (official inactives Sun 3:50 PM PT)",
+     "source": "official inactives (https://sports.yahoo.com/nfl/live/lions-vikings-score-live-updates-highlights-stats-week-15-sunday-night-football-000005177.html)",
+     "pulled_at": "Sun 12/20 4:20 PM PT"
     },
     {
      "team": "DET",
@@ -1849,11 +1868,11 @@
      "practice": "not on report",
      "estimated": false,
      "status": "none",
-     "play_pct": 100,
+     "play_pct": 97,
      "type": "personal",
-     "note": "ACTIVE (not on official inactives). traveling separately to Minnesota for personal reasons; no injury designation. ESPN's Woodyard (Sat 4:22 PM PT): availability unchanged; Sun depth chart: on track to play.",
-     "source": "official inactives",
-     "pulled_at": "Sun 12/20 4:15 PM PT"
+     "note": "traveled separately (personal); not on official inactives = active",
+     "source": "official inactives (https://sports.yahoo.com/nfl/live/lions-vikings-score-live-updates-highlights-stats-week-15-sunday-night-football-000005177.html)",
+     "pulled_at": "Sun 12/20 4:20 PM PT"
     },
     {
      "team": "MIN",
@@ -1861,12 +1880,12 @@
      "pos": "TE",
      "practice": "Wed DNP · Thu LP · Fri LP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 100,
+     "status": "none",
+     "play_pct": 97,
      "type": "illness",
-     "note": "ACTIVE (official inactives; Seifert/ESPN, PFT). Was Questionable chest/illness, DNP/LP/LP.",
-     "source": "official inactives",
-     "pulled_at": "Sun 12/20 4:15 PM PT"
+     "note": "chest/illness; Questionable Fri; ACTIVE - not on official inactives (Sun 3:50 PM PT)",
+     "source": "official inactives (https://heavy.com/sports/nfl/minnesota-vikings/tj-hockenson-injury-update-lions/)",
+     "pulled_at": "Sun 12/20 4:20 PM PT"
     },
     {
      "team": "MIN",
@@ -1875,11 +1894,11 @@
      "practice": "Wed LP · Thu — · Fri —",
      "estimated": false,
      "status": "none",
-     "play_pct": 100,
+     "play_pct": 99,
      "type": "rest",
-     "note": "Active (not on official inactives). NIR-rest Wed only; off report Thu/Fri",
-     "source": "official inactives",
-     "pulled_at": "Sun 12/20 4:15 PM PT"
+     "note": "Active (not on official inactives). NIR-rest Wed only; off report Thu/Fri | active (not on inactives)",
+     "source": "official inactives (https://sports.yahoo.com/nfl/live/lions-vikings-score-live-updates-highlights-stats-week-15-sunday-night-football-000005177.html)",
+     "pulled_at": "Sun 12/20 4:20 PM PT"
     },
     {
      "team": "MIN",
@@ -1888,11 +1907,11 @@
      "practice": "Wed LP · Thu LP · Fri FP",
      "estimated": false,
      "status": "none",
-     "play_pct": 100,
+     "play_pct": 99,
      "type": "injury",
-     "note": "Active (not on official inactives). groin; full Fri, no status; missed last 2",
-     "source": "official inactives",
-     "pulled_at": "Sun 12/20 4:15 PM PT"
+     "note": "Active (not on official inactives). groin; full Fri, no status; missed last 2 | active (not on inactives)",
+     "source": "official inactives (https://sports.yahoo.com/nfl/live/lions-vikings-score-live-updates-highlights-stats-week-15-sunday-night-football-000005177.html)",
+     "pulled_at": "Sun 12/20 4:20 PM PT"
     },
     {
      "team": "MIN",
@@ -1901,11 +1920,11 @@
      "practice": "Wed FP · Thu FP · Fri FP",
      "estimated": false,
      "status": "none",
-     "play_pct": 100,
+     "play_pct": 99,
      "type": "injury",
-     "note": "Active (not on official inactives). thigh; full all week, no status; missed last 4",
-     "source": "official inactives",
-     "pulled_at": "Sun 12/20 4:15 PM PT"
+     "note": "Active (not on official inactives). thigh; full all week, no status; missed last 4 | active (not on inactives)",
+     "source": "official inactives (https://sports.yahoo.com/nfl/live/lions-vikings-score-live-updates-highlights-stats-week-15-sunday-night-football-000005177.html)",
+     "pulled_at": "Sun 12/20 4:20 PM PT"
     },
     {
      "team": "MIN",
@@ -1914,11 +1933,11 @@
      "practice": "Wed — · Thu DNP · Fri —",
      "estimated": false,
      "status": "none",
-     "play_pct": 100,
+     "play_pct": 99,
      "type": "personal",
-     "note": "Active (not on official inactives). NIR-personal Thu only; off report Fri",
-     "source": "official inactives",
-     "pulled_at": "Sun 12/20 4:15 PM PT"
+     "note": "Active (not on official inactives). NIR-personal Thu only; off report Fri | active (not on inactives)",
+     "source": "official inactives (https://sports.yahoo.com/nfl/live/lions-vikings-score-live-updates-highlights-stats-week-15-sunday-night-football-000005177.html)",
+     "pulled_at": "Sun 12/20 4:20 PM PT"
     },
     {
      "team": "MIN",
@@ -1927,11 +1946,11 @@
      "practice": "Wed — · Thu — · Fri DNP",
      "estimated": false,
      "status": "none",
-     "play_pct": 100,
+     "play_pct": 99,
      "type": "rest",
-     "note": "Active (not on official inactives). new Fri: NIR-rest, no game status",
-     "source": "official inactives",
-     "pulled_at": "Sun 12/20 4:15 PM PT"
+     "note": "Active (not on official inactives). new Fri: NIR-rest, no game status | active (not on inactives)",
+     "source": "official inactives (https://sports.yahoo.com/nfl/live/lions-vikings-score-live-updates-highlights-stats-week-15-sunday-night-football-000005177.html)",
+     "pulled_at": "Sun 12/20 4:20 PM PT"
     },
     {
      "team": "MIN",
@@ -1940,11 +1959,11 @@
      "practice": "Wed — · Thu — · Fri LP",
      "estimated": false,
      "status": "none",
-     "play_pct": 100,
+     "play_pct": 99,
      "type": "rest",
-     "note": "Active (not on official inactives). new Fri: NIR-rest, no game status",
-     "source": "official inactives",
-     "pulled_at": "Sun 12/20 4:15 PM PT"
+     "note": "Active (not on official inactives). new Fri: NIR-rest, no game status | active (not on inactives)",
+     "source": "official inactives (https://sports.yahoo.com/nfl/live/lions-vikings-score-live-updates-highlights-stats-week-15-sunday-night-football-000005177.html)",
+     "pulled_at": "Sun 12/20 4:20 PM PT"
     },
     {
      "team": "MIN",
@@ -1953,11 +1972,11 @@
      "practice": "Wed — · Thu — · Fri LP",
      "estimated": false,
      "status": "none",
-     "play_pct": 100,
+     "play_pct": 99,
      "type": "rest",
-     "note": "Active (not on official inactives). new Fri: NIR-rest, no game status",
-     "source": "official inactives",
-     "pulled_at": "Sun 12/20 4:15 PM PT"
+     "note": "Active (not on official inactives). new Fri: NIR-rest, no game status | active (not on inactives)",
+     "source": "official inactives (https://sports.yahoo.com/nfl/live/lions-vikings-score-live-updates-highlights-stats-week-15-sunday-night-football-000005177.html)",
+     "pulled_at": "Sun 12/20 4:20 PM PT"
     },
     {
      "team": "MIN",
@@ -2049,9 +2068,87 @@
      "note": "INACTIVE (official).",
      "source": "official inactives",
      "pulled_at": "Sun 12/20 4:15 PM PT"
+    },
+    {
+     "team": "MIN",
+     "player": "Carson Wentz",
+     "pos": "QB",
+     "practice": "not on report",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "injury",
+     "note": "back spasms; ruled out Sun afternoon (Goessling/Star Tribune, Alec Lewis/The Athletic); QB3 - Cousins starts, Murray QB2",
+     "source": "official inactives (https://sports.yahoo.com/nfl/live/lions-vikings-score-live-updates-highlights-stats-week-15-sunday-night-football-000005177.html)",
+     "pulled_at": "Sun 12/20 4:20 PM PT"
+    },
+    {
+     "team": "MIN",
+     "player": "Max Brosmer",
+     "pos": "QB",
+     "practice": "not on report",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "inactive as emergency 3rd QB",
+     "source": "official inactives (https://sports.yahoo.com/nfl/live/lions-vikings-score-live-updates-highlights-stats-week-15-sunday-night-football-000005177.html)",
+     "pulled_at": "Sun 12/20 4:20 PM PT"
+    },
+    {
+     "team": "MIN",
+     "player": "Jakobe Thomas",
+     "pos": "S",
+     "practice": "not on report",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "healthy scratch (official inactives)",
+     "source": "official inactives (https://sports.yahoo.com/nfl/live/lions-vikings-score-live-updates-highlights-stats-week-15-sunday-night-football-000005177.html)",
+     "pulled_at": "Sun 12/20 4:20 PM PT"
+    },
+    {
+     "team": "MIN",
+     "player": "Josh Ross",
+     "pos": "ILB",
+     "practice": "not on report",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "healthy scratch (official inactives; PFT summary spelled 'John Ross')",
+     "source": "official inactives (https://sports.yahoo.com/nfl/live/lions-vikings-score-live-updates-highlights-stats-week-15-sunday-night-football-000005177.html)",
+     "pulled_at": "Sun 12/20 4:20 PM PT"
+    },
+    {
+     "team": "MIN",
+     "player": "Keshawn Banks",
+     "pos": "OLB",
+     "practice": "not on report",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "elevated Sat but inactive (official inactives)",
+     "source": "official inactives (https://sports.yahoo.com/nfl/live/lions-vikings-score-live-updates-highlights-stats-week-15-sunday-night-football-000005177.html)",
+     "pulled_at": "Sun 12/20 4:20 PM PT"
+    },
+    {
+     "team": "MIN",
+     "player": "Jeshaun Jones",
+     "pos": "WR",
+     "practice": "not on report",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "rest",
+     "note": "healthy scratch (official inactives)",
+     "source": "official inactives (https://sports.yahoo.com/nfl/live/lions-vikings-score-live-updates-highlights-stats-week-15-sunday-night-football-000005177.html)",
+     "pulled_at": "Sun 12/20 4:20 PM PT"
     }
    ],
-   "pulled_iso": "2026-12-20T16:15:00-08:00"
+   "pulled_iso": "2026-12-20T16:20:00-08:00"
   },
   {
    "espn_event_id": "401873139",
