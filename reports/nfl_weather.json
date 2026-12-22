@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T11:17:33Z",
- "updated_pt": "Tue 12/22 3:17 AM PT",
+ "updated": "2026-12-22T19:05:03Z",
+ "updated_pt": "Tue 12/22 11:05 AM PT",
  "note": "Weather layer for the ZAYS MOTION PLAYS Sports tab. Built by weather/build_weather.py (GitHub Action). Fresh NWS + Open-Meteo pulls; never cached weather.",
  "columns": "Kickoff (PT) | Stadium | Roof | Wind (sustained / gust / direction) | Temp / Feels | Precip | Tags | Confidence | Total (open → now) | Source | Updated",
  "errors": [],
@@ -178,12 +178,8 @@
    "pulled_at_iso": "2026-12-22T11:17:33Z",
    "error": null,
    "weather_game": false,
-   "edge_rerun_needed": true,
-   "odds_display": {
-    "now": "O/U 36.5",
-    "before": "O/U 37.5",
-    "changed": true
-   },
+   "edge_rerun_needed": false,
+   "odds_display": null,
    "card": "Thu 12/24 5:15 PM PT | Lincoln Financial Field | OPEN-AIR | 10 mph (peak 10) / gust 14 / W | 54°F / 51°F | 95% rain 0.21\" | BREEZY | MEDIUM | 41.5 → 36.5 | NWS + Open-Meteo | Tue 12/22 3:17 AM PT"
   },
   {
@@ -202,8 +198,8 @@
     "open": 47.5,
     "open_source": "ESPN",
     "first_seen": 49.5,
-    "prev": 48.5,
-    "now": 49.5,
+    "prev": 49.5,
+    "now": 48.5,
     "spread": "CHI -3.5",
     "book": "DraftKings",
     "history": [
@@ -218,6 +214,10 @@
      {
       "t": "2026-12-21T22:28:37Z",
       "total": 49.5
+     },
+     {
+      "t": "2026-12-22T19:05:03Z",
+      "total": 48.5
      }
     ]
    },
@@ -361,11 +361,11 @@
    "weather_game": true,
    "edge_rerun_needed": true,
    "odds_display": {
-    "now": "O/U 49.5",
-    "before": "O/U 48.5",
+    "now": "O/U 48.5",
+    "before": "O/U 49.5",
     "changed": true
    },
-   "card": "Fri 12/25 10:00 AM PT | Soldier Field | OPEN-AIR | 19 mph (peak 20) / gust 28 / SW [Open-Meteo 13] | 34°F / 20°F | 0% none | WINDY GUSTY COLD SOURCES DISAGREE | MEDIUM | 47.5 → 49.5 | NWS + Open-Meteo | Tue 12/22 3:17 AM PT"
+   "card": "Fri 12/25 10:00 AM PT | Soldier Field | OPEN-AIR | 19 mph (peak 20) / gust 28 / SW [Open-Meteo 13] | 34°F / 20°F | 0% none | WINDY GUSTY COLD SOURCES DISAGREE | MEDIUM | 47.5 → 48.5 | NWS + Open-Meteo | Tue 12/22 3:17 AM PT"
   },
   {
    "espn_event_id": "401873142",
@@ -383,8 +383,8 @@
     "open": 46.5,
     "open_source": "ESPN",
     "first_seen": 47.5,
-    "prev": 52.5,
-    "now": 51.5,
+    "prev": 51.5,
+    "now": 52.5,
     "spread": "BUF -3",
     "book": "DraftKings",
     "history": [
@@ -415,6 +415,10 @@
      {
       "t": "2026-12-22T11:17:33Z",
       "total": 51.5
+     },
+     {
+      "t": "2026-12-22T19:05:03Z",
+      "total": 52.5
      }
     ]
    },
@@ -554,7 +558,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Fri 12/25 1:30 PM PT | Empower Field at Mile High | OPEN-AIR | 4 mph (peak 5) / gust 9 / SSW | 49°F / 41°F | 4% none | CALM | MEDIUM | 46.5 → 51.5 | NWS + Open-Meteo | Tue 12/22 3:17 AM PT"
+   "card": "Fri 12/25 1:30 PM PT | Empower Field at Mile High | OPEN-AIR | 4 mph (peak 5) / gust 9 / SSW | 49°F / 41°F | 4% none | CALM | MEDIUM | 46.5 → 52.5 | NWS + Open-Meteo | Tue 12/22 3:17 AM PT"
   },
   {
    "espn_event_id": "401873143",
@@ -915,8 +919,8 @@
     "open": 46.5,
     "open_source": "ESPN",
     "first_seen": 43.5,
-    "prev": 42.5,
-    "now": 41.5,
+    "prev": 41.5,
+    "now": 42.5,
     "spread": "MIN -7",
     "book": "DraftKings",
     "history": [
@@ -931,6 +935,10 @@
      {
       "t": "2026-12-21T14:51:47Z",
       "total": 41.5
+     },
+     {
+      "t": "2026-12-22T19:05:03Z",
+      "total": 42.5
      }
     ]
    },
@@ -939,14 +947,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Tue 12/22 3:17 AM PT",
-   "pulled_at_iso": "2026-12-22T11:17:33Z",
+   "pulled_at": "Tue 12/22 11:05 AM PT",
+   "pulled_at_iso": "2026-12-22T19:05:03Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sat 12/26 5:00 PM PT | U.S. Bank Stadium | INDOOR – weather N/A | — | — | — | INDOOR | MEDIUM | 46.5 → 41.5 | — | Tue 12/22 3:17 AM PT"
+   "card": "Sat 12/26 5:00 PM PT | U.S. Bank Stadium | INDOOR – weather N/A | — | — | — | INDOOR | MEDIUM | 46.5 → 42.5 | — | Tue 12/22 11:05 AM PT"
   },
   {
    "espn_event_id": "401873146",
@@ -959,7 +967,7 @@
    "city": "Atlanta, GA",
    "neutral_site": false,
    "roof": "ROOF TBD",
-   "confidence": "LOW",
+   "confidence": "MEDIUM",
    "total": {
     "open": 45.5,
     "open_source": "ESPN",
@@ -1116,7 +1124,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/27 10:00 AM PT | Mercedes-Benz Stadium | ROOF TBD | 10 mph (peak 10) / gust 18 / NW | 49°F / 43°F | 24% rain | BREEZY ROOF TBD | LOW | 45.5 → 42.5 | NWS + Open-Meteo | Tue 12/22 3:17 AM PT"
+   "card": "Sun 12/27 10:00 AM PT | Mercedes-Benz Stadium | ROOF TBD | 10 mph (peak 10) / gust 18 / NW | 49°F / 43°F | 24% rain | BREEZY ROOF TBD | MEDIUM | 45.5 → 42.5 | NWS + Open-Meteo | Tue 12/22 3:17 AM PT"
   },
   {
    "espn_event_id": "401873150",
@@ -1129,7 +1137,7 @@
    "city": "Miami Gardens, FL",
    "neutral_site": false,
    "roof": "OPEN-AIR",
-   "confidence": "LOW",
+   "confidence": "MEDIUM",
    "total": {
     "open": 44.5,
     "open_source": "ESPN",
@@ -1285,7 +1293,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/27 10:00 AM PT | Hard Rock Stadium | OPEN-AIR | 12 mph (peak 13) / gust 21 / N | 75°F / 74°F | 17% rain | BREEZY | LOW | 44.5 → 41.5 | NWS + Open-Meteo | Tue 12/22 3:17 AM PT"
+   "card": "Sun 12/27 10:00 AM PT | Hard Rock Stadium | OPEN-AIR | 12 mph (peak 13) / gust 21 / N | 75°F / 74°F | 17% rain | BREEZY | MEDIUM | 44.5 → 41.5 | NWS + Open-Meteo | Tue 12/22 3:17 AM PT"
   },
   {
    "espn_event_id": "401873148",
@@ -1298,14 +1306,14 @@
    "city": "New Orleans, LA",
    "neutral_site": false,
    "roof": "INDOOR",
-   "confidence": "LOW",
+   "confidence": "MEDIUM",
    "total": {
     "open": 44.5,
     "open_source": "ESPN",
     "first_seen": 43.5,
     "prev": 43.5,
     "now": 44.5,
-    "spread": "NO -6.5",
+    "spread": "NO -6",
     "book": "DraftKings",
     "history": [
      {
@@ -1323,14 +1331,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Tue 12/22 3:17 AM PT",
-   "pulled_at_iso": "2026-12-22T11:17:33Z",
+   "pulled_at": "Tue 12/22 11:05 AM PT",
+   "pulled_at_iso": "2026-12-22T19:05:03Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/27 10:00 AM PT | Caesars Superdome | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 44.5 → 44.5 | — | Tue 12/22 3:17 AM PT"
+   "card": "Sun 12/27 10:00 AM PT | Caesars Superdome | INDOOR – weather N/A | — | — | — | INDOOR | MEDIUM | 44.5 → 44.5 | — | Tue 12/22 11:05 AM PT"
   },
   {
    "espn_event_id": "401873151",
@@ -1343,14 +1351,14 @@
    "city": "East Rutherford, NJ",
    "neutral_site": false,
    "roof": "OPEN-AIR",
-   "confidence": "LOW",
+   "confidence": "MEDIUM",
    "total": {
     "open": 41.5,
     "open_source": "ESPN",
     "first_seen": 41.5,
     "prev": 41.5,
     "now": 40.5,
-    "spread": "NYJ -1.5",
+    "spread": "NYJ -2.5",
     "book": "DraftKings",
     "history": [
      {
@@ -1499,7 +1507,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/27 10:00 AM PT | MetLife Stadium | OPEN-AIR | 5 mph (peak 5) / gust 9 / NW | 49°F / 46°F | 9% none | CALM | LOW | 41.5 → 40.5 | NWS + Open-Meteo | Tue 12/22 3:17 AM PT"
+   "card": "Sun 12/27 10:00 AM PT | MetLife Stadium | OPEN-AIR | 5 mph (peak 5) / gust 9 / NW | 49°F / 46°F | 9% none | CALM | MEDIUM | 41.5 → 40.5 | NWS + Open-Meteo | Tue 12/22 3:17 AM PT"
   },
   {
    "espn_event_id": "401873144",
@@ -1512,7 +1520,7 @@
    "city": "Pittsburgh, PA",
    "neutral_site": false,
    "roof": "OPEN-AIR",
-   "confidence": "LOW",
+   "confidence": "MEDIUM",
    "total": {
     "open": 41.5,
     "open_source": "ESPN",
@@ -1668,7 +1676,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/27 10:00 AM PT | Acrisure Stadium | OPEN-AIR | 8 mph (peak 8) / gust 14 / W | 42°F / 37°F | 23% snow | CALM | LOW | 41.5 → 42.5 | NWS + Open-Meteo | Tue 12/22 3:17 AM PT"
+   "card": "Sun 12/27 10:00 AM PT | Acrisure Stadium | OPEN-AIR | 8 mph (peak 8) / gust 14 / W | 42°F / 37°F | 23% snow | CALM | MEDIUM | 41.5 → 42.5 | NWS + Open-Meteo | Tue 12/22 3:17 AM PT"
   },
   {
    "espn_event_id": "401873149",
@@ -1681,7 +1689,7 @@
    "city": "Baltimore, MD",
    "neutral_site": false,
    "roof": "OPEN-AIR",
-   "confidence": "LOW",
+   "confidence": "MEDIUM",
    "total": {
     "open": 43.5,
     "open_source": "ESPN",
@@ -1837,7 +1845,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/27 10:00 AM PT | M&T Bank Stadium | OPEN-AIR | 6 mph (peak 6) / gust 10 / NW | 50°F / 47°F | 11% none | CALM | LOW | 43.5 → 40.5 | NWS + Open-Meteo | Tue 12/22 3:17 AM PT"
+   "card": "Sun 12/27 10:00 AM PT | M&T Bank Stadium | OPEN-AIR | 6 mph (peak 6) / gust 10 / NW | 50°F / 47°F | 11% none | CALM | MEDIUM | 43.5 → 40.5 | NWS + Open-Meteo | Tue 12/22 3:17 AM PT"
   },
   {
    "espn_event_id": "401873152",
@@ -1875,14 +1883,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Tue 12/22 3:17 AM PT",
-   "pulled_at_iso": "2026-12-22T11:17:33Z",
+   "pulled_at": "Tue 12/22 11:05 AM PT",
+   "pulled_at_iso": "2026-12-22T19:05:03Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/27 1:05 PM PT | Allegiant Stadium | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 43.5 → 51.5 | — | Tue 12/22 3:17 AM PT"
+   "card": "Sun 12/27 1:05 PM PT | Allegiant Stadium | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 43.5 → 51.5 | — | Tue 12/22 11:05 AM PT"
   },
   {
    "espn_event_id": "401873153",
@@ -1900,8 +1908,8 @@
     "open": 46.5,
     "open_source": "ESPN",
     "first_seen": 48.5,
-    "prev": 48.5,
-    "now": 47.5,
+    "prev": 47.5,
+    "now": 46.5,
     "spread": "SF -3",
     "book": "DraftKings",
     "history": [
@@ -1912,6 +1920,10 @@
      {
       "t": "2026-12-21T14:51:47Z",
       "total": 47.5
+     },
+     {
+      "t": "2026-12-22T19:05:03Z",
+      "total": 46.5
      }
     ]
    },
@@ -2051,7 +2063,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/27 1:25 PM PT | GEHA Field at Arrowhead Stadium | OPEN-AIR | 5 mph (peak 5) / gust 9 / SW | 43°F / 37°F | 1% none | CALM | LOW | 46.5 → 47.5 | NWS + Open-Meteo | Tue 12/22 3:17 AM PT"
+   "card": "Sun 12/27 1:25 PM PT | GEHA Field at Arrowhead Stadium | OPEN-AIR | 5 mph (peak 5) / gust 9 / SW | 43°F / 37°F | 1% none | CALM | LOW | 46.5 → 46.5 | NWS + Open-Meteo | Tue 12/22 3:17 AM PT"
   },
   {
    "espn_event_id": "401873154",
@@ -2069,8 +2081,8 @@
     "open": 51.5,
     "open_source": "ESPN",
     "first_seen": 54.5,
-    "prev": 54.5,
-    "now": 53.5,
+    "prev": 53.5,
+    "now": 54.5,
     "spread": "JAX -3.5",
     "book": "DraftKings",
     "history": [
@@ -2081,6 +2093,10 @@
      {
       "t": "2026-12-21T05:08:44Z",
       "total": 53.5
+     },
+     {
+      "t": "2026-12-22T19:05:03Z",
+      "total": 54.5
      }
     ]
    },
@@ -2221,7 +2237,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 12/27 5:20 PM PT | AT&T Stadium | ROOF TBD | 5 mph (peak 5) / gust 5 / SSE | 50°F / 47°F | 0% none | CALM ROOF TBD | LOW | 51.5 → 53.5 | NWS + Open-Meteo | Tue 12/22 3:17 AM PT"
+   "card": "Sun 12/27 5:20 PM PT | AT&T Stadium | ROOF TBD | 5 mph (peak 5) / gust 5 / SSE | 50°F / 47°F | 0% none | CALM ROOF TBD | LOW | 51.5 → 54.5 | NWS + Open-Meteo | Tue 12/22 3:17 AM PT"
   },
   {
    "espn_event_id": "401873155",
@@ -2239,9 +2255,9 @@
     "open": 48.5,
     "open_source": "ESPN",
     "first_seen": 49.5,
-    "prev": 48.5,
-    "now": 49.5,
-    "spread": "DET -6",
+    "prev": 49.5,
+    "now": 50.5,
+    "spread": "DET -5.5",
     "book": "DraftKings",
     "history": [
      {
@@ -2255,6 +2271,10 @@
      {
       "t": "2026-12-22T03:45:58Z",
       "total": 49.5
+     },
+     {
+      "t": "2026-12-22T19:05:03Z",
+      "total": 50.5
      }
     ]
    },
@@ -2263,14 +2283,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Tue 12/22 3:17 AM PT",
-   "pulled_at_iso": "2026-12-22T11:17:33Z",
+   "pulled_at": "Tue 12/22 11:05 AM PT",
+   "pulled_at_iso": "2026-12-22T19:05:03Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Mon 12/28 5:15 PM PT | Ford Field | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 48.5 → 49.5 | — | Tue 12/22 3:17 AM PT"
+   "card": "Mon 12/28 5:15 PM PT | Ford Field | INDOOR – weather N/A | — | — | — | INDOOR | LOW | 48.5 → 50.5 | — | Tue 12/22 11:05 AM PT"
   }
  ]
 }
