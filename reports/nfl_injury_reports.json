@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:52:11-08:00",
+ "updated": "2026-12-24T16:05:00-08:00",
  "reports": [
   {
    "espn_event_id": "401873140",
@@ -7,7 +7,7 @@
    "home": "PHI",
    "kickoff": "2026-12-25T01:15:00Z",
    "week": 16,
-   "pulled_at": "Wed 12/23 6:45 PM PT",
+   "pulled_at": "Thu 12/24 4:05 PM PT",
    "sources_checked": [
     "https://www.houstontexans.com/team/injury-report.html (official, Mon/Tue/Wed + game status)",
     "nfl.com/injuries (official Week 16 page, Wed report)",
@@ -17,20 +17,28 @@
     "https://www.teamrankings.com/nfl/matchup/texans-eagles-week-16-2026/injuries",
     "https://www.si.com/betting/nfl-week-16-opening-odds-for-every-game-bears-bills-seahawks-favored-on-christmas-lions-favored-vs-giants-2026 (DK openers, Mon 12/21 6 AM ET)",
     "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/ (updated Tue 12/22 1:11 PM)",
-    "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-16-lines-spreads-results-all-16-games (bet365, as of Wed 12/23 11:11 AM ET)"
+    "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-16-lines-spreads-results-all-16-games (bet365, as of Wed 12/23 11:11 AM ET)",
+    "https://www.philadelphiaeagles.com/team/injury-report/ (official, final Wk16 report; no inactives section)",
+    "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles (official, updated Wed 12/23 4:06 PM; no Wk16 inactives article)",
+    "https://www.nbcsports.com/fantasy/football/player-news/2026-12-24/wilson-tank-dell-abdomen-expected-to-play (Thu ~11:12 AM PT)",
+    "https://www.inquirer.com/eagles/texans-keys-nfl-week-16-tanner-mckee-cj-stroud-20261224.html (Thu 5:01 AM ET)",
+    "https://www.sportsbettingdime.com/news/nfl/last-minute-picks-weather-forecast-closing-odds-texans-eagles-tnf/ (Novig lines, Thu 3:22 PM PT)",
+    "https://www.therx.com/sportswire/therx-insiders-daily-briefing-texans-eagles-christmas-eve/58308/ (Thu early AM)",
+    "https://www.fsroundup.com/nfl/inactives (updated Thu 3:42 PM PT; not labelled official)",
+    "https://www.vavel.com/en-us/nfl/2026/12/24/1285097-texans-vs-eagles-live-nfl-score-updates-and-touchdowns.html (Thu 2:31 PM PT)"
    ],
    "sources_unreachable": [
-    "Eagles official injury page and transactions not fetched (Eagles data taken from the Texans' official report page, which lists both teams, and nfl.com)",
-    "No line with a timestamp after Wed 11:11 AM ET"
+    "OFFICIAL INACTIVES NOT FOUND as of 4:05 PM PT: no team site, nfl.com page or news report found had posted them (pages seen were cached up to ~3:42 PM PT). Carter/Dell/Jones/Ringo statuses below are NOT confirmed by inactives.",
+    "No sportsbook (DK/FD) line timestamped Thursday afternoon; latest priced line is Novig via SportsBettingDime"
    ],
-   "line_before": "HOU -8.5 / O/U 37.5 (DK open, Mon 12/21); Borgata opened HOU -8 / 37 Sun night",
-   "line_now": "HOU -7.5 / O/U 36.5, ML -370/+290 (bet365, Wed 12/23 11:11 AM ET); other books -6.5 to -7",
-   "line_moved_on_news": "Line came down 1 point toward PHI on Monday Eagles money (VegasInsider); Milton's ankle and McKee starting were known before the open, so this isn't a fresh-news move.",
+   "line_before": "HOU -8.5 / O/U 37.5, ML -374 (DK open, Mon 12/21)",
+   "line_now": "HOU -6.5 (-104) / O/U 35.5, ML -285/+270 (Novig, via SBD Thu 3:22 PM PT); BookMaker -7, Bovada -6.5, total 35.5 at several books (early Thu, TheRx); DK -7 / 36.5 Wed",
+   "line_moved_on_news": "Spread down 2 and total down 2 since the open, driven by money on the points and the under (SBD), not by any new injury; no move tied to inactives yet because they weren't found.",
    "top3": [
     {
      "player": "Saquon Barkley (Out)",
      "team": "PHI",
-     "why": "Eagles' best offensive player out and Will Shipley also out, so the backfield is thin behind a QB3. Hurts the PHI team total."
+     "why": "Eagles' best offensive player out (reported moved to IR Wed) and Will Shipley also out; A.J. Dillon (signed from practice squad Wed) is RB2. Hurts the PHI team total."
     },
     {
      "player": "Joe Milton III (Out) / Jalen Hurts (IR)",
@@ -56,23 +64,31 @@
      "dropoff": "Large. Third-string QB, Eagles 0-3 in his starts."
     },
     {
-     "out": "Saquon Barkley",
-     "replacement": "Next RB on the depth chart (not confirmed in sources)",
-     "dropoff": "Large. Shipley is out too."
+     "out": "Saquon Barkley / Will Shipley",
+     "replacement": "A.J. Dillon (RB2 per FS Roundup; signed from practice squad Wed per TheRx) with the next back on the depth chart",
+     "dropoff": "Large."
     },
     {
      "out": "Henry To'oTo'o",
      "replacement": "Not confirmed",
      "dropoff": "Moderate. Starting LB."
+    },
+    {
+     "out": "Jonathan Jones / Kelee Ringo (if inactive)",
+     "replacement": "Mac McWilliams (per Eagles site)",
+     "dropoff": "Moderate; PHI already without Riq Woolen."
     }
    ],
    "conflicts": [
-    "SI (Mon 12/21) had Barkley Q, Milton Doubtful, Goedert/Hall/Hansen Q. Official Wednesday report wins: Barkley and Milton Out, Goedert/Hall/Hansen no status."
+    "SI (Mon 12/21) had Barkley Q, Milton Doubtful, Goedert/Hall/Hansen Q. Official Wednesday report wins: Barkley and Milton Out, Goedert/Hall/Hansen no status.",
+    "Inquirer (Thu AM) lists Stingley and Blankenship Questionable and To'oTo'o 'could be out'; official Texans report (Wed) wins: To'oTo'o Out, Stingley/Blankenship no status.",
+    "Inquirer/ByteWire report Barkley (and Milton, Young per ByteWire) placed on IR; official final report shows them Out. Same practical result: not playing.",
+    "FS Roundup lists HOU RB Noah Whittington Out; he is not on the official Texans report. Not added."
    ],
    "unknowns": [
     {
-     "what": "Jalen Carter, Tank Dell, Jonathan Jones, Kelee Ringo: active or inactive",
-     "known_by": "Thu 12/24 3:45 PM PT (inactives)"
+     "what": "Official inactives for both teams (esp. Jalen Carter, Tank Dell, Jonathan Jones, Kelee Ringo)",
+     "known_by": "Should already be posted (3:45 PM PT); confirm before kickoff 5:15 PM PT"
     }
    ],
    "players": [
@@ -135,11 +151,11 @@
      "practice": "Mon LP · Tue LP · Wed LP",
      "estimated": false,
      "status": "Questionable",
-     "play_pct": 60,
+     "play_pct": 75,
      "type": "injury",
-     "note": "Abdomen; limited all three days, no trend up",
-     "source": "https://www.houstontexans.com/team/injury-report.html (official, Mon/Tue/Wed + game status)",
-     "pulled_at": "Wed 12/23 6:45 PM PT"
+     "note": "Abdomen; LP all week. KPRC/NBC Houston's Aaron Wilson (Thu ~11 AM PT): 'expected to play'. Not confirmed by inactives.",
+     "source": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-24/wilson-tank-dell-abdomen-expected-to-play",
+     "pulled_at": "Thu 12/24 4:05 PM PT"
     },
     {
      "team": "HOU",
@@ -267,7 +283,7 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "Neck",
+     "note": "Neck. Reported placed on IR Wed (Inquirer); out for the season.",
      "source": "https://www.houstontexans.com/team/injury-report.html (official, Mon/Tue/Wed + game status)",
      "pulled_at": "Wed 12/23 6:45 PM PT"
     },
@@ -345,9 +361,9 @@
      "status": "Questionable",
      "play_pct": 20,
      "type": "injury",
-     "note": "Neck; DNP all week despite Questionable tag",
+     "note": "Neck; DNP all week. No game-day report found either way; inactives not yet confirmed.",
      "source": "https://www.houstontexans.com/team/injury-report.html (official, Mon/Tue/Wed + game status)",
-     "pulled_at": "Wed 12/23 6:45 PM PT"
+     "pulled_at": "Thu 12/24 4:05 PM PT"
     },
     {
      "team": "PHI",
@@ -358,9 +374,9 @@
      "status": "Questionable",
      "play_pct": 55,
      "type": "injury",
-     "note": "Ankle; limited all week",
+     "note": "Ankle; limited all week. No game-day news found; inactives not yet confirmed. Mac McWilliams plays if they sit.",
      "source": "https://www.houstontexans.com/team/injury-report.html (official, Mon/Tue/Wed + game status)",
-     "pulled_at": "Wed 12/23 6:45 PM PT"
+     "pulled_at": "Thu 12/24 4:05 PM PT"
     },
     {
      "team": "PHI",
@@ -371,9 +387,9 @@
      "status": "Questionable",
      "play_pct": 55,
      "type": "injury",
-     "note": "Hamstring; limited all week",
+     "note": "Hamstring; limited all week. No game-day news found; inactives not yet confirmed. Mac McWilliams plays if they sit.",
      "source": "https://www.houstontexans.com/team/injury-report.html (official, Mon/Tue/Wed + game status)",
-     "pulled_at": "Wed 12/23 6:45 PM PT"
+     "pulled_at": "Thu 12/24 4:05 PM PT"
     },
     {
      "team": "PHI",
