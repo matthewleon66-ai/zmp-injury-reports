@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T08:58:00-08:00",
+ "updated": "2026-12-27T09:00:00-08:00",
  "reports": [
   {
    "espn_event_id": "",
@@ -477,9 +477,10 @@
    "home": "PIT",
    "kickoff": "2026-12-27T18:00:00Z",
    "week": 16,
-   "pulled_at": "Sun 12/27 8:58 AM PT",
-   "pulled_iso": "2026-12-27T08:58:00-08:00",
+   "pulled_at": "Sun 12/27 9:00 AM PT",
+   "pulled_iso": "2026-12-27T09:00:00-08:00",
    "sources_checked": [
+    "https://www.panthers.com/news/week-16-inactives-at-pittsburgh-jalen-coker-active-but-darren-waller-s-out-again (official Panthers.com inactives post, 12/27 11:33 AM ET)",
     "https://www.cbssports.com/nfl/news/nfl-week-16-inactives-injury-tracker-latest-news-updates-key-players/live/ (Panthers inactives, 11:36 AM ET - summarized relay)",
     "https://www.nbcsports.com/fantasy/football/player-news/2026-12-27/david-njoku-foot-active-vs-dolphins (NBC page; Steelers inactives in summarized part)",
     "https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/",
@@ -488,7 +489,7 @@
    ],
    "sources_unreachable": [
     "https://steelersdepot.com/2026/12/steelers-vs-panthers-inactives-for-week-16/ (fetch error)",
-    "Official team-site inactive pages for CAR and PIT not found",
+    "Official Steelers.com inactives page not found",
     "https://www.nfl.com/injuries/ (not fetched directly)",
     "No line snapshot found posted after inactives (8:30 AM PT); line_now is the latest found"
    ],
@@ -540,13 +541,13 @@
     }
    ],
    "conflicts": [
-    "CAR and PIT inactive lists came only from summarized relays (CBS live blog, NBC page); no verbatim team list was reachable. Treated as reported but unconfirmed.",
+    "CAR inactives now confirmed verbatim on Panthers.com (same 6 names as the CBS relay). PIT list still from relays (CBS/NBC; RotoWire lineup data matches): Freiermuth, Heidenreich, Lowry, Rudolph, Rush, Wetjen.",
     "CBS intro calls Ekwonu Questionable yet lists him inactive - the inactive list (newer) wins."
    ],
    "unknowns": [
     {
-     "what": "Verbatim CAR/PIT inactive lists (Ekwonu, Coker confirmation)",
-     "known_by": "Kickoff 10:00 AM PT (starting lineups)"
+     "what": "Jalen Coker snap share after DNP Thu/Fri",
+     "known_by": "In-game"
     }
    ],
    "players": [
@@ -794,8 +795,8 @@
      "play_pct": 0,
      "type": "injury",
      "note": "INACTIVE. Knee; was Doubtful. | prev: Doubtful | DOUBTFUL (knee); Tommy Tremble bigger role | Knee.",
-     "source": "official inactives (https://www.cbssports.com/nfl/news/nfl-week-16-inactives-injury-tracker-latest-news-updates-key-players/live/ - summarized relay of official inactives, not verified verbatim)",
-     "pulled_at": "Sun 12/27 8:58 AM PT"
+     "source": "official inactives - https://www.panthers.com/news/week-16-inactives-at-pittsburgh-jalen-coker-active-but-darren-waller-s-out-again (official Panthers.com inactives post, 12/27 11:33 AM ET)",
+     "pulled_at": "Sun 12/27 9:00 AM PT"
     },
     {
      "team": "CAR",
@@ -807,8 +808,8 @@
      "play_pct": 0,
      "type": "injury",
      "note": "INACTIVE.  | OUT (ankle) | Ankle; was ruled out for Wk15.",
-     "source": "official inactives (https://www.cbssports.com/nfl/news/nfl-week-16-inactives-injury-tracker-latest-news-updates-key-players/live/ - summarized relay of official inactives, not verified verbatim)",
-     "pulled_at": "Sun 12/27 8:58 AM PT"
+     "source": "official inactives - https://www.panthers.com/news/week-16-inactives-at-pittsburgh-jalen-coker-active-but-darren-waller-s-out-again (official Panthers.com inactives post, 12/27 11:33 AM ET)",
+     "pulled_at": "Sun 12/27 9:00 AM PT"
     },
     {
      "team": "CAR",
@@ -817,11 +818,11 @@
      "practice": "Thu DNP · Fri DNP",
      "estimated": false,
      "status": "none",
-     "play_pct": 99,
+     "play_pct": 97,
      "type": "injury",
-     "note": "ACTIVE - not on Panthers inactive list per CBS relay (was Questionable) | Still Questionable; SI (Sun AM): \"appears to be a game-time decision.\" No insider report found. | prev: Questionable (qu",
-     "source": "official inactives (https://www.cbssports.com/nfl/news/nfl-week-16-inactives-injury-tracker-latest-news-updates-key-players/live/ - summarized relay of official inactives, not verified verbatim)",
-     "pulled_at": "Sun 12/27 8:58 AM PT"
+     "note": "ACTIVE per official Panthers.com inactives post despite DNP Thu/Fri (quad); snap share may be limited. | ACTIVE - not on Panthers inactive list per CBS relay (was Questionable) | Still Questionable; SI (Sun AM): \"appears to be a game-time decision.\" No insider report found. | prev: Questionable (qu",
+     "source": "https://www.panthers.com/news/week-16-inactives-at-pittsburgh-jalen-coker-active-but-darren-waller-s-out-again (official Panthers.com inactives post, 12/27 11:33 AM ET)",
+     "pulled_at": "Sun 12/27 9:00 AM PT"
     },
     {
      "team": "CAR",
@@ -833,8 +834,8 @@
      "play_pct": 0,
      "type": "injury",
      "note": "INACTIVE. Knee; was Questionable after PUP activation. | prev: Questionable | ACTIVATED from PUP Saturday (knee); stays Questionable. First game of the season if he plays; role (LT vs. rotation with",
-     "source": "official inactives (https://www.cbssports.com/nfl/news/nfl-week-16-inactives-injury-tracker-latest-news-updates-key-players/live/ - summarized relay of official inactives, not verified verbatim)",
-     "pulled_at": "Sun 12/27 8:58 AM PT"
+     "source": "official inactives - https://www.panthers.com/news/week-16-inactives-at-pittsburgh-jalen-coker-active-but-darren-waller-s-out-again (official Panthers.com inactives post, 12/27 11:33 AM ET)",
+     "pulled_at": "Sun 12/27 9:00 AM PT"
     },
     {
      "team": "CAR",
@@ -898,8 +899,8 @@
      "play_pct": 0,
      "type": "injury",
      "note": "INACTIVE. Emergency 3rd QB.",
-     "source": "official inactives (https://www.cbssports.com/nfl/news/nfl-week-16-inactives-injury-tracker-latest-news-updates-key-players/live/ - summarized relay of official inactives, not verified verbatim)",
-     "pulled_at": "Sun 12/27 8:58 AM PT"
+     "source": "official inactives - https://www.panthers.com/news/week-16-inactives-at-pittsburgh-jalen-coker-active-but-darren-waller-s-out-again (official Panthers.com inactives post, 12/27 11:33 AM ET)",
+     "pulled_at": "Sun 12/27 9:00 AM PT"
     },
     {
      "team": "CAR",
@@ -911,8 +912,8 @@
      "play_pct": 0,
      "type": "injury",
      "note": "INACTIVE. Inactive (not on injury report; no reason given)",
-     "source": "official inactives (https://www.cbssports.com/nfl/news/nfl-week-16-inactives-injury-tracker-latest-news-updates-key-players/live/ - summarized relay of official inactives, not verified verbatim)",
-     "pulled_at": "Sun 12/27 8:58 AM PT"
+     "source": "official inactives - https://www.panthers.com/news/week-16-inactives-at-pittsburgh-jalen-coker-active-but-darren-waller-s-out-again (official Panthers.com inactives post, 12/27 11:33 AM ET)",
+     "pulled_at": "Sun 12/27 9:00 AM PT"
     },
     {
      "team": "CAR",
@@ -924,8 +925,8 @@
      "play_pct": 0,
      "type": "injury",
      "note": "INACTIVE. Inactive (not on injury report; no reason given)",
-     "source": "official inactives (https://www.cbssports.com/nfl/news/nfl-week-16-inactives-injury-tracker-latest-news-updates-key-players/live/ - summarized relay of official inactives, not verified verbatim)",
-     "pulled_at": "Sun 12/27 8:58 AM PT"
+     "source": "official inactives - https://www.panthers.com/news/week-16-inactives-at-pittsburgh-jalen-coker-active-but-darren-waller-s-out-again (official Panthers.com inactives post, 12/27 11:33 AM ET)",
+     "pulled_at": "Sun 12/27 9:00 AM PT"
     },
     {
      "team": "PIT",
