@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:09:43-08:00",
+ "updated": "2026-12-27T16:20:00-08:00",
  "reports": [
   {
    "espn_event_id": "",
@@ -3872,9 +3872,14 @@
    "home": "DAL",
    "kickoff": "2026-12-28T01:20:00Z",
    "week": 16,
-   "pulled_at": "Sun 12/27 8:35 AM PT",
-   "pulled_iso": "2026-12-27T08:35:00-08:00",
+   "pulled_at": "Sun 12/27 4:20 PM PT",
+   "pulled_iso": "2026-12-27T16:20:00-08:00",
    "sources_checked": [
+    "https://www.jaguars.com/news/in-and-out-2026-week-16-lawrence-active-hunter-and-faalele-inactive-for-jaguars-vs-cowboys (official Jaguars inactives, posted ~3:50 PM PT)",
+    "https://atozsports.com/nfl/dallas-cowboys-news/inactives-week-16-vs-jaguars/ (Cowboys inactives, 3:55 PM PT)",
+    "https://sports.yahoo.com/nfl/live/jaguars-cowboys-score-live-updates-highlights-stats-week-16-sunday-night-football-235623148.html (Yahoo live blog, inactives entry 3:56 PM PT)",
+    "https://www.sportsbettingdime.com/news/nfl/last-minute-picks-closing-odds-for-jaguars-vs-cowboys-dec-27/ (BetMGM closing odds, 3:25 PM PT)",
+    "https://www.covers.com/nfl/jaguars-vs-cowboys-prediction-picks-odds-best-bets-today-dec-27-2026 (updated 3:13 PM PT)",
     "https://www.si.com/betting/travis-hunter-injury-update-betting-impact-for-jaguars-vs-cowboys-in-nfl-week-16-2026 (SI, Sun 6:47 AM PT; DraftKings line)",
     "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active (ESPN inactives watch, Sun 3:59 AM PT)",
     "https://bleacherreport.com/liveblogs/25549279-nfl-week-16-live-fantasy-football-start-em-sit-em-lineup-advice-and-latest-injury-updates (B/R live blog, Sun ~6:40 AM PT)",
@@ -3887,50 +3892,56 @@
     "https://www.cbssports.com/betting/news/week-16-nfl-betting-lines-odds-spreads-totals/ (DraftKings, Sat 12/26 9:19 AM PT)"
    ],
    "sources_unreachable": [
-    "https://www.nfl.com/injuries/ (not fetched directly this run)",
-    "Official inactives not yet posted at pull time (first wave ~8:30 AM PT for 10:00 AM kickoffs)",
-    "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-26-26 (fetch error)",
-    "https://nfltraderumors.co/nfl-transactions-saturday-12-26-2/ (fetch error)",
-    "No line found posted after Saturday afternoon's downgrades/elevations"
+    "https://www.nfl.com/injuries/ (not fetched; official team release used for JAX inactives)",
+    "Cowboys official inactives release not fetched; DAL list from A to Z Sports + Yahoo (agree)",
+    "https://www.dallasnews.com/sports/cowboys/article/cowboys-jaguars-live-updates-nfl-week-16-score-22598186.php (robots-blocked)",
+    "https://www.actionnetwork.com/nfl/jaguars-vs-cowboys-picks-props-odds-predictions-sunday-night-football-dec-27 (fetch error)",
+    "https://washingtoncitypaper.com/article/800141/jaguars-vs-cowboys-prediction-market-odds-december-27-2026/ (robots-blocked)"
    ],
-   "line_before": "JAX -3.5 / O/U 54.5, ML JAX -210 / DAL +175 (bet365, Sat 7:52 AM PT); DK JAX -3.5 / 54.5 (Sat AM)",
-   "line_now": "JAX -3 (-119) / O/U 54.5 (Sun AM snapshot; DraftKings JAX -3 per SI); BetMGM JAX -3.5 / 54.5",
-   "line_moved_on_news": "Half-point toward DAL (-3.5 -> -3) at DK and the Sunday snapshot, consistent with Hunter uncertainty; Lawrence clearance was priced earlier.",
+   "line_before": "JAX -3.5 / O/U 54.5, ML JAX -210 / DAL +175 (bet365, Sat 7:52 AM PT); BetMGM opener JAX -3.5 (-110) / 53.5, ML -189/+159",
+   "line_now": "BetMGM JAX -3.5 (+100) / O/U 56.5, ML JAX -185 / DAL +155 (Sun 3:25 PM PT, pre-inactives); Covers JAX -3.5 (-120) / 55, ML -210/+175 (3:13 PM PT); Polymarket JAX 63c (11:37 AM PT)",
+   "line_moved_on_news": "Total climbed 54.5 -> 55-56.5 through Sunday; spread held at JAX -3.5 (juice now +100 at BetMGM, i.e. leaning toward -3). No post-inactives line found; Hunter/Faalele outs were roughly priced in as coin-flips earlier.",
    "top3": [
     {
-     "player": "Trevor Lawrence (cleared)",
+     "player": "Daniel Faalele (OUT, inactive)",
      "team": "JAX",
-     "why": "Cleared concussion protocol, no status - plays. Already behind the move to JAX -3.5."
+     "why": "Starting RT out on top of three OTs on IR (Van Lanen, Little, Harrison) - Lawrence, back from a concussion, plays behind two backup tackles."
     },
     {
-     "player": "Travis Hunter (Q)",
+     "player": "Travis Hunter (OUT, inactive)",
      "team": "JAX",
-     "why": "Thumb; first practice Friday (limited). If out, Jaylon Jones starts at CB opposite Montaric Brown."
+     "why": "Thumb. Loses his two-way snaps; Jaylon Jones starts at CB vs Dallas WRs. Small push toward DAL +3.5 and the over."
     },
     {
-     "player": "Cobie Durant / Shavon Revel Jr. (cleared)",
+     "player": "Malik Hooker (OUT, inactive - surprise)",
      "team": "DAL",
-     "why": "Both full Friday with no status - DAL CB room healthier than midweek."
+     "why": "Starting S, late back issue. Thins DAL secondary already without Bland; helps Lawrence/over."
     }
    ],
    "clusters": [
-    "JAX OL: LT Cole Van Lanen (IR) -> Wyatt Milum, RT Daniel Faalele (Q), Walker Little & Anton Harrison (IR)",
-    "DAL: WR Camden Brown (Out), DT Ogbonnia (Q)"
+    "JAX OL: RT Daniel Faalele (Out), LT Cole Van Lanen (IR), OT Walker Little (IR), OT Anton Harrison (IR) - 4 tackles down",
+    "JAX secondary: CB Travis Hunter (Out), CB Jarrian Jones (IR), S Eric Murray (IR)",
+    "DAL secondary: S Malik Hooker (Out), CB DaRon Bland (IR); Revel/Durant active"
    ],
    "replacements": [
+    {
+     "out": "Daniel Faalele (RT)",
+     "replacement": "Patrick Mekari or Geron Christian",
+     "dropoff": "Moderate-to-large given LT is also a backup (Wyatt Milum)"
+    },
     {
      "out": "Cole Van Lanen (LT, IR)",
      "replacement": "Wyatt Milum",
      "dropoff": "Moderate"
     },
     {
-     "out": "Daniel Faalele (RT, if out)",
-     "replacement": "Patrick Mekari or Geron Christian",
+     "out": "Travis Hunter (CB/WR)",
+     "replacement": "Jaylon Jones (CB)",
      "dropoff": "Moderate"
     },
     {
-     "out": "Travis Hunter (if out)",
-     "replacement": "Jaylon Jones (CB)",
+     "out": "Malik Hooker (S)",
+     "replacement": "Next S up behind Caleb Downs (not named in sources)",
      "dropoff": "Moderate"
     },
     {
@@ -3940,16 +3951,17 @@
     }
    ],
    "conflicts": [
-    "Hunter position: CB (SI) vs WR (Black and Teal captions). Durfee injury: oblique (SI, DSJ) vs hip (Black and Teal)."
+    "Hunter position: CB (SI) vs WR (Black and Teal); Jaguars.com calls him 'cornerback wide receiver'. Durfee injury: oblique vs hip.",
+    "Line: BetMGM ML JAX -185 / total 56.5 vs Covers -210 / 55 - books differ; BetMGM (named book, newer) used for line_now."
    ],
    "unknowns": [
     {
-     "what": "Travis Hunter (thumb) — plays?",
-     "known_by": "Sun 3:50 PM PT inactives"
+     "what": "Post-inactives line move (spread/total)",
+     "known_by": "Kickoff 5:20 PM PT"
     },
     {
-     "what": "Faalele / Ogbonnia / Goodson final status",
-     "known_by": "Sun 3:50 PM PT"
+     "what": "Who starts at RT/S - confirmed with first offensive/defensive series",
+     "known_by": "Kickoff 5:20 PM PT"
     }
    ],
    "players": [
@@ -3960,11 +3972,11 @@
      "practice": "Wed FP · Thu FP · Fri -",
      "estimated": false,
      "status": "none",
-     "play_pct": 99,
+     "play_pct": 100,
      "type": "injury",
-     "note": "Cleared concussion protocol; ESPN: \"He will play Sunday night.\" | prev: Cleared concussion protocol - will play | Concussion (Week 14). Cleared protocol Thu after consecutive full practices; Jaguars say he will s",
-     "source": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active (ESPN inactives watch, Sun 3:59 AM PT)",
-     "pulled_at": "Sun 12/27 8:35 AM PT"
+     "note": "ACTIVE - starts | prev: Cleared concussion protocol; ESPN: \"He will play Sunday night.\"",
+     "source": "https://www.jaguars.com/news/in-and-out-2026-week-16-lawrence-active-hunter-and-faalele-inactive-for-jaguars-vs-cowboys (official Jaguars inactives, posted ~3:50 PM PT)",
+     "pulled_at": "Sun 12/27 4:20 PM PT"
     },
     {
      "team": "JAX",
@@ -3972,12 +3984,12 @@
      "pos": "WR",
      "practice": "Wed DNP · Thu DNP · Fri LP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 50,
+     "status": "Out",
+     "play_pct": 0,
      "type": "injury",
-     "note": "Still Questionable; no Saturday/Sunday team or insider update found. SI calls it ~50/50; decision at inactives. | prev: Questionable (thumb); first practice Fri (LP); Coen: day to day, more Saturday | Thumb; second straight DNP; Sunday status unknown.",
-     "source": "https://www.si.com/betting/travis-hunter-injury-update-betting-impact-for-jaguars-vs-cowboys-in-nfl-week-16-2026",
-     "pulled_at": "Sun 12/27 8:35 AM PT"
+     "note": "INACTIVE (thumb) - official inactives | prev: Still Questionable; no Saturday/Sunday team or insider update found. SI calls it ~50/50; decision at inactives.",
+     "source": "https://www.jaguars.com/news/in-and-out-2026-week-16-lawrence-active-hunter-and-faalele-inactive-for-jaguars-vs-cowboys (official Jaguars inactives, posted ~3:50 PM PT)",
+     "pulled_at": "Sun 12/27 4:20 PM PT"
     },
     {
      "team": "JAX",
@@ -3988,9 +4000,9 @@
      "status": "Out",
      "play_pct": 0,
      "type": "injury",
-     "note": "OUT (shoulder) | Shoulder; second straight DNP.",
-     "source": "https://blackandteal.com/final-jaguars-injury-report-travis-hunter-is-questionable-vs-cowboys-on-sunday-night-football (Fri 12/25 6:13 PM PT)",
-     "pulled_at": "Fri 12/25 7:20 PM PT"
+     "note": "INACTIVE (shoulder) - official inactives | prev: OUT (shoulder) | Shoulder; second straight DNP.",
+     "source": "https://www.jaguars.com/news/in-and-out-2026-week-16-lawrence-active-hunter-and-faalele-inactive-for-jaguars-vs-cowboys (official Jaguars inactives, posted ~3:50 PM PT)",
+     "pulled_at": "Sun 12/27 4:20 PM PT"
     },
     {
      "team": "JAX",
@@ -3998,12 +4010,12 @@
      "pos": "OT",
      "practice": "Wed LP · Thu LP · Fri LP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 65,
+     "status": "Out",
+     "play_pct": 0,
      "type": "injury",
-     "note": "Questionable (ankle), LP all week | Ankle; did not finish HOU game; Coen (Mon) expects him to play.",
-     "source": "https://blackandteal.com/final-jaguars-injury-report-travis-hunter-is-questionable-vs-cowboys-on-sunday-night-football (Fri 12/25 6:13 PM PT)",
-     "pulled_at": "Fri 12/25 7:20 PM PT"
+     "note": "INACTIVE (ankle) - official inactives | prev: Questionable (ankle), LP all week | Ankle; did not finish HOU game; Coen (Mon) expects him to play.",
+     "source": "https://www.jaguars.com/news/in-and-out-2026-week-16-lawrence-active-hunter-and-faalele-inactive-for-jaguars-vs-cowboys (official Jaguars inactives, posted ~3:50 PM PT)",
+     "pulled_at": "Sun 12/27 4:20 PM PT"
     },
     {
      "team": "JAX",
@@ -4012,11 +4024,11 @@
      "practice": "Wed LP · Thu LP",
      "estimated": false,
      "status": "none",
-     "play_pct": null,
+     "play_pct": 100,
      "type": "injury",
-     "note": "Hip; no game status | Hip. Backup QB now that Lawrence is cleared.",
-     "source": "https://blackandteal.com/final-jaguars-injury-report-travis-hunter-is-questionable-vs-cowboys-on-sunday-night-football (Fri 12/25 6:13 PM PT)",
-     "pulled_at": "Fri 12/25 7:20 PM PT"
+     "note": "Active (not on inactive list) | prev: Hip; no game status | Hip. Backup QB now that Lawrence is cleared.",
+     "source": "https://www.jaguars.com/news/in-and-out-2026-week-16-lawrence-active-hunter-and-faalele-inactive-for-jaguars-vs-cowboys (official Jaguars inactives, posted ~3:50 PM PT)",
+     "pulled_at": "Sun 12/27 4:20 PM PT"
     },
     {
      "team": "JAX",
@@ -4025,11 +4037,11 @@
      "practice": "Wed LP · Thu LP",
      "estimated": false,
      "status": "none",
-     "play_pct": 92,
+     "play_pct": 100,
      "type": "injury",
-     "note": "No game status | Shoulder; finished Sunday's game.",
-     "source": "https://blackandteal.com/final-jaguars-injury-report-travis-hunter-is-questionable-vs-cowboys-on-sunday-night-football (Fri 12/25 6:13 PM PT)",
-     "pulled_at": "Fri 12/25 7:20 PM PT"
+     "note": "Active (not on inactive list) | prev: No game status | Shoulder; finished Sunday's game.",
+     "source": "https://www.jaguars.com/news/in-and-out-2026-week-16-lawrence-active-hunter-and-faalele-inactive-for-jaguars-vs-cowboys (official Jaguars inactives, posted ~3:50 PM PT)",
+     "pulled_at": "Sun 12/27 4:20 PM PT"
     },
     {
      "team": "JAX",
@@ -4038,11 +4050,11 @@
      "practice": "Wed LP · Thu FP",
      "estimated": false,
      "status": "none",
-     "play_pct": 95,
+     "play_pct": 100,
      "type": "injury",
-     "note": "No game status | Concussion; upgraded to full Thu.",
-     "source": "https://blackandteal.com/final-jaguars-injury-report-travis-hunter-is-questionable-vs-cowboys-on-sunday-night-football (Fri 12/25 6:13 PM PT)",
-     "pulled_at": "Fri 12/25 7:20 PM PT"
+     "note": "Active (not on inactive list) | prev: No game status | Concussion; upgraded to full Thu.",
+     "source": "https://www.jaguars.com/news/in-and-out-2026-week-16-lawrence-active-hunter-and-faalele-inactive-for-jaguars-vs-cowboys (official Jaguars inactives, posted ~3:50 PM PT)",
+     "pulled_at": "Sun 12/27 4:20 PM PT"
     },
     {
      "team": "JAX",
@@ -4051,11 +4063,11 @@
      "practice": "Wed LP · Thu FP",
      "estimated": false,
      "status": "none",
-     "play_pct": 95,
+     "play_pct": 100,
      "type": "injury",
-     "note": "No game status | Neck; upgraded to full Thu.",
-     "source": "https://blackandteal.com/final-jaguars-injury-report-travis-hunter-is-questionable-vs-cowboys-on-sunday-night-football (Fri 12/25 6:13 PM PT)",
-     "pulled_at": "Fri 12/25 7:20 PM PT"
+     "note": "Active (not on inactive list) | prev: No game status | Neck; upgraded to full Thu.",
+     "source": "https://www.jaguars.com/news/in-and-out-2026-week-16-lawrence-active-hunter-and-faalele-inactive-for-jaguars-vs-cowboys (official Jaguars inactives, posted ~3:50 PM PT)",
+     "pulled_at": "Sun 12/27 4:20 PM PT"
     },
     {
      "team": "JAX",
@@ -4064,11 +4076,11 @@
      "practice": "Wed LP · Thu LP",
      "estimated": false,
      "status": "none",
-     "play_pct": 92,
+     "play_pct": 100,
      "type": "injury",
-     "note": "No game status | Ankle/foot; finished Sunday's game.",
-     "source": "https://blackandteal.com/final-jaguars-injury-report-travis-hunter-is-questionable-vs-cowboys-on-sunday-night-football (Fri 12/25 6:13 PM PT)",
-     "pulled_at": "Fri 12/25 7:20 PM PT"
+     "note": "Active (not on inactive list) | prev: No game status | Ankle/foot; finished Sunday's game.",
+     "source": "https://www.jaguars.com/news/in-and-out-2026-week-16-lawrence-active-hunter-and-faalele-inactive-for-jaguars-vs-cowboys (official Jaguars inactives, posted ~3:50 PM PT)",
+     "pulled_at": "Sun 12/27 4:20 PM PT"
     },
     {
      "team": "JAX",
@@ -4090,11 +4102,11 @@
      "practice": "Wed FP · Thu FP",
      "estimated": false,
      "status": "none",
-     "play_pct": 97,
+     "play_pct": 100,
      "type": "injury",
-     "note": "No game status | Shoulder; returned last Sunday.",
-     "source": "https://blackandteal.com/final-jaguars-injury-report-travis-hunter-is-questionable-vs-cowboys-on-sunday-night-football (Fri 12/25 6:13 PM PT)",
-     "pulled_at": "Fri 12/25 7:20 PM PT"
+     "note": "Active (not on inactive list) | prev: No game status | Shoulder; returned last Sunday.",
+     "source": "https://www.jaguars.com/news/in-and-out-2026-week-16-lawrence-active-hunter-and-faalele-inactive-for-jaguars-vs-cowboys (official Jaguars inactives, posted ~3:50 PM PT)",
+     "pulled_at": "Sun 12/27 4:20 PM PT"
     },
     {
      "team": "JAX",
@@ -4181,11 +4193,11 @@
      "practice": "Wed DNP · Thu LP · Fri FP",
      "estimated": false,
      "status": "none",
-     "play_pct": 95,
+     "play_pct": 100,
      "type": "injury",
-     "note": "Cleared - full Friday, no game status | Concussion (Week 15 vs Rams). Upgraded to limited; SI: good chance to play if limited again Fri.",
-     "source": "https://dallassportsjournal.com/cowboys-jaguars-friday-injury-report-durant-revel-hunter/ (Cowboys/Jaguars Friday report, Fri 12/25 4:18 PM PT)",
-     "pulled_at": "Fri 12/25 7:20 PM PT"
+     "note": "Active (not on DAL inactive list) | prev: Cleared - full Friday, no game status | Concussion (Week 15 vs Rams). Upgraded to limited; SI: good chance to play if limited again Fri.",
+     "source": "https://atozsports.com/nfl/dallas-cowboys-news/inactives-week-16-vs-jaguars/ (Cowboys inactives, 3:55 PM PT) ; https://sports.yahoo.com/nfl/live/jaguars-cowboys-score-live-updates-highlights-stats-week-16-sunday-night-football-235623148.html (Yahoo live blog, inactives entry 3:56 PM PT)",
+     "pulled_at": "Sun 12/27 4:20 PM PT"
     },
     {
      "team": "DAL",
@@ -4194,11 +4206,11 @@
      "practice": "Wed DNP · Thu LP · Fri FP",
      "estimated": false,
      "status": "none",
-     "play_pct": 92,
+     "play_pct": 100,
      "type": "injury",
-     "note": "Full Friday, no status (finger surgery Tue) | Finger (surgically repaired)/ribs; upgraded to limited.",
-     "source": "https://dallassportsjournal.com/cowboys-jaguars-friday-injury-report-durant-revel-hunter/ (Cowboys/Jaguars Friday report, Fri 12/25 4:18 PM PT)",
-     "pulled_at": "Fri 12/25 7:20 PM PT"
+     "note": "ACTIVE - plays 5 days after finger surgery | prev: Full Friday, no status (finger surgery Tue) | Finger (surgically repaired)/ribs; upgraded to limited.",
+     "source": "https://atozsports.com/nfl/dallas-cowboys-news/inactives-week-16-vs-jaguars/ (Cowboys inactives, 3:55 PM PT)",
+     "pulled_at": "Sun 12/27 4:20 PM PT"
     },
     {
      "team": "DAL",
@@ -4219,12 +4231,12 @@
      "pos": "DT",
      "practice": "Wed LP · Thu LP · Fri LP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 55,
+     "status": "Out",
+     "play_pct": 0,
      "type": "injury",
-     "note": "Questionable (ankle), LP all week | Ankle.",
-     "source": "https://www.si.com/nfl/cowboys/onsi/dallas-cowboys-final-injury-report-rules-out-fan-favorite-wr-nfl-week-16-jaguars (Fri 12/25 4:19 PM PT)",
-     "pulled_at": "Fri 12/25 7:20 PM PT"
+     "note": "INACTIVE (ankle) - inactives | prev: Questionable (ankle), LP all week | Ankle.",
+     "source": "https://atozsports.com/nfl/dallas-cowboys-news/inactives-week-16-vs-jaguars/ (Cowboys inactives, 3:55 PM PT)",
+     "pulled_at": "Sun 12/27 4:20 PM PT"
     },
     {
      "team": "DAL",
@@ -4232,12 +4244,12 @@
      "pos": "RB",
      "practice": "Wed LP · Thu FP · Fri FP",
      "estimated": false,
-     "status": "Questionable",
-     "play_pct": 75,
+     "status": "none",
+     "play_pct": 100,
      "type": "injury",
-     "note": "ACTIVATED from IR Saturday (knee); still Questionable. | prev: Questionable (knee); IR window open, must be activated | Knee; IR with 21-day window opened Wed (DAL used its 8th and final IR-return slot); full Thu.",
-     "source": "https://athlonsports.com/nfl/dallas-cowboys/cowboys-make-roster-moves-ahead-of-jaguars-game-bring-back-tyler-goodson (Athlon, Sat 12/26 4:43 PM PT)",
-     "pulled_at": "Sat 12/26 7:15 PM PT"
+     "note": "Active (not on DAL inactive list) | prev: ACTIVATED from IR Saturday (knee); still Questionable.",
+     "source": "https://atozsports.com/nfl/dallas-cowboys-news/inactives-week-16-vs-jaguars/ (Cowboys inactives, 3:55 PM PT) ; https://sports.yahoo.com/nfl/live/jaguars-cowboys-score-live-updates-highlights-stats-week-16-sunday-night-football-235623148.html (Yahoo live blog, inactives entry 3:56 PM PT)",
+     "pulled_at": "Sun 12/27 4:20 PM PT"
     },
     {
      "team": "DAL",
@@ -4246,11 +4258,11 @@
      "practice": "Wed FP · Thu FP · Fri FP",
      "estimated": false,
      "status": "none",
-     "play_pct": 99,
+     "play_pct": 100,
      "type": "injury",
-     "note": "Ribs.",
-     "source": "https://dallassportsjournal.com/cowboys-jaguars-friday-injury-report-durant-revel-hunter/ (Cowboys/Jaguars Friday report, Fri 12/25 4:18 PM PT)",
-     "pulled_at": "Fri 12/25 7:20 PM PT"
+     "note": "Active (not on DAL inactive list) | prev: Ribs.",
+     "source": "https://atozsports.com/nfl/dallas-cowboys-news/inactives-week-16-vs-jaguars/ (Cowboys inactives, 3:55 PM PT) ; https://sports.yahoo.com/nfl/live/jaguars-cowboys-score-live-updates-highlights-stats-week-16-sunday-night-football-235623148.html (Yahoo live blog, inactives entry 3:56 PM PT)",
+     "pulled_at": "Sun 12/27 4:20 PM PT"
     },
     {
      "team": "DAL",
@@ -4259,11 +4271,11 @@
      "practice": "Wed FP · Thu FP · Fri FP",
      "estimated": false,
      "status": "none",
-     "play_pct": 99,
+     "play_pct": 100,
      "type": "injury",
-     "note": "Hamstring.",
-     "source": "https://dallassportsjournal.com/cowboys-jaguars-friday-injury-report-durant-revel-hunter/ (Cowboys/Jaguars Friday report, Fri 12/25 4:18 PM PT)",
-     "pulled_at": "Fri 12/25 7:20 PM PT"
+     "note": "Active (not on DAL inactive list) | prev: Hamstring.",
+     "source": "https://atozsports.com/nfl/dallas-cowboys-news/inactives-week-16-vs-jaguars/ (Cowboys inactives, 3:55 PM PT) ; https://sports.yahoo.com/nfl/live/jaguars-cowboys-score-live-updates-highlights-stats-week-16-sunday-night-football-235623148.html (Yahoo live blog, inactives entry 3:56 PM PT)",
+     "pulled_at": "Sun 12/27 4:20 PM PT"
     },
     {
      "team": "DAL",
@@ -4303,6 +4315,110 @@
      "note": "Left knee surgery.",
      "source": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/ (Tue 12/22 7:30 PM ET)",
      "pulled_at": "Wed 12/23 6:45 PM PT"
+    },
+    {
+     "team": "JAX",
+     "player": "Jalen Huskey",
+     "pos": "S",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "injury",
+     "note": "Inactive (no reason given; healthy scratch likely)",
+     "source": "https://www.jaguars.com/news/in-and-out-2026-week-16-lawrence-active-hunter-and-faalele-inactive-for-jaguars-vs-cowboys (official Jaguars inactives, posted ~3:50 PM PT)",
+     "pulled_at": "Sun 12/27 4:20 PM PT"
+    },
+    {
+     "team": "JAX",
+     "player": "Kaevon Merriweather",
+     "pos": "S",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "injury",
+     "note": "Inactive (no reason given; healthy scratch likely)",
+     "source": "https://www.jaguars.com/news/in-and-out-2026-week-16-lawrence-active-hunter-and-faalele-inactive-for-jaguars-vs-cowboys (official Jaguars inactives, posted ~3:50 PM PT)",
+     "pulled_at": "Sun 12/27 4:20 PM PT"
+    },
+    {
+     "team": "JAX",
+     "player": "Bryan Thomas Jr.",
+     "pos": "DE",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "injury",
+     "note": "Inactive (no reason given; healthy scratch likely)",
+     "source": "https://www.jaguars.com/news/in-and-out-2026-week-16-lawrence-active-hunter-and-faalele-inactive-for-jaguars-vs-cowboys (official Jaguars inactives, posted ~3:50 PM PT)",
+     "pulled_at": "Sun 12/27 4:20 PM PT"
+    },
+    {
+     "team": "JAX",
+     "player": "Albert Regis",
+     "pos": "DT",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "injury",
+     "note": "Inactive (no reason given; healthy scratch likely)",
+     "source": "https://www.jaguars.com/news/in-and-out-2026-week-16-lawrence-active-hunter-and-faalele-inactive-for-jaguars-vs-cowboys (official Jaguars inactives, posted ~3:50 PM PT)",
+     "pulled_at": "Sun 12/27 4:20 PM PT"
+    },
+    {
+     "team": "DAL",
+     "player": "Malik Hooker",
+     "pos": "S",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "injury",
+     "note": "SURPRISE INACTIVE - back, late addition to injury report (ESPN's Todd Archer via A to Z)",
+     "source": "https://atozsports.com/nfl/dallas-cowboys-news/inactives-week-16-vs-jaguars/ (Cowboys inactives, 3:55 PM PT)",
+     "pulled_at": "Sun 12/27 4:20 PM PT"
+    },
+    {
+     "team": "DAL",
+     "player": "Justin Barron",
+     "pos": "LB",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "injury",
+     "note": "Inactive (no reason given; healthy scratch likely)",
+     "source": "https://atozsports.com/nfl/dallas-cowboys-news/inactives-week-16-vs-jaguars/ (Cowboys inactives, 3:55 PM PT) ; https://sports.yahoo.com/nfl/live/jaguars-cowboys-score-live-updates-highlights-stats-week-16-sunday-night-football-235623148.html (Yahoo live blog, inactives entry 3:56 PM PT)",
+     "pulled_at": "Sun 12/27 4:20 PM PT"
+    },
+    {
+     "team": "DAL",
+     "player": "Elijah Klein",
+     "pos": "OL",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "injury",
+     "note": "Inactive (no reason given; healthy scratch likely)",
+     "source": "https://atozsports.com/nfl/dallas-cowboys-news/inactives-week-16-vs-jaguars/ (Cowboys inactives, 3:55 PM PT) ; https://sports.yahoo.com/nfl/live/jaguars-cowboys-score-live-updates-highlights-stats-week-16-sunday-night-football-235623148.html (Yahoo live blog, inactives entry 3:56 PM PT)",
+     "pulled_at": "Sun 12/27 4:20 PM PT"
+    },
+    {
+     "team": "DAL",
+     "player": "Zachh Pickens",
+     "pos": "DT",
+     "practice": "",
+     "estimated": false,
+     "status": "Out",
+     "play_pct": 0,
+     "type": "injury",
+     "note": "Inactive (no reason given; healthy scratch likely)",
+     "source": "https://atozsports.com/nfl/dallas-cowboys-news/inactives-week-16-vs-jaguars/ (Cowboys inactives, 3:55 PM PT) ; https://sports.yahoo.com/nfl/live/jaguars-cowboys-score-live-updates-highlights-stats-week-16-sunday-night-football-235623148.html (Yahoo live blog, inactives entry 3:56 PM PT)",
+     "pulled_at": "Sun 12/27 4:20 PM PT"
     }
    ]
   },
