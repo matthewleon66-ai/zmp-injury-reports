@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T00:57:49Z",
- "updated_pt": "Wed 12/30 4:57 PM PT",
+ "updated": "2026-12-31T07:50:08Z",
+ "updated_pt": "Wed 12/30 11:50 PM PT",
  "note": "Weather layer for the ZAYS MOTION PLAYS Sports tab. Built by weather/build_weather.py (GitHub Action). Fresh NWS + Open-Meteo pulls; never cached weather.",
  "columns": "Kickoff (PT) | Stadium | Roof | Wind (sustained / gust / direction) | Temp / Feels | Precip | Tags | Confidence | Total (open → now) | Source | Updated",
  "errors": [],
@@ -387,14 +387,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Wed 12/30 4:57 PM PT",
-   "pulled_at_iso": "2026-12-31T00:57:49Z",
+   "pulled_at": "Wed 12/30 11:50 PM PT",
+   "pulled_at_iso": "2026-12-31T07:50:08Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sat 1/2 5:00 PM PT | SoFi Stadium | INDOOR – weather N/A | — | — | — | INDOOR | MEDIUM | 45.5 → 43.5 | — | Wed 12/30 4:57 PM PT"
+   "card": "Sat 1/2 5:00 PM PT | SoFi Stadium | INDOOR – weather N/A | — | — | — | INDOOR | MEDIUM | 45.5 → 43.5 | — | Wed 12/30 11:50 PM PT"
   },
   {
    "espn_event_id": "401873164",
@@ -586,8 +586,8 @@
     "open": 43.5,
     "open_source": "ESPN",
     "first_seen": 40.5,
-    "prev": 39.5,
-    "now": 40.5,
+    "prev": 40.5,
+    "now": 41.5,
     "spread": "CLE -6",
     "book": "Draft Kings",
     "history": [
@@ -602,6 +602,10 @@
      {
       "t": "2026-12-29T00:55:07Z",
       "total": 40.5
+     },
+     {
+      "t": "2026-12-31T07:50:08Z",
+      "total": 41.5
      }
     ]
    },
@@ -741,7 +745,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 1/3 10:00 AM PT | Huntington Bank Field | OPEN-AIR | 7 mph (peak 8) / gust 12 / E | 41°F / 35°F | 0% none | CALM | MEDIUM | 43.5 → 40.5 | NWS + Open-Meteo | Wed 12/30 4:57 PM PT"
+   "card": "Sun 1/3 10:00 AM PT | Huntington Bank Field | OPEN-AIR | 7 mph (peak 8) / gust 12 / E | 41°F / 35°F | 0% none | CALM | MEDIUM | 43.5 → 41.5 | NWS + Open-Meteo | Wed 12/30 4:57 PM PT"
   },
   {
    "espn_event_id": "401873165",
@@ -1801,7 +1805,7 @@
     "first_seen": 45.5,
     "prev": 45.5,
     "now": 46.5,
-    "spread": "LV -5.5",
+    "spread": "LV -6",
     "book": "Draft Kings",
     "history": [
      {
@@ -2139,7 +2143,7 @@
    "pulled_at_iso": "2026-12-31T00:57:49Z",
    "error": null,
    "weather_game": true,
-   "edge_rerun_needed": true,
+   "edge_rerun_needed": false,
    "odds_display": {
     "now": "O/U 50.5",
     "before": "O/U 49.5",
@@ -2521,7 +2525,7 @@
    "city": "Green Bay, WI",
    "neutral_site": false,
    "roof": "OPEN-AIR",
-   "confidence": "LOW",
+   "confidence": "MEDIUM",
    "total": {
     "open": 42.5,
     "open_source": "ESPN",
@@ -2687,7 +2691,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Mon 1/4 5:15 PM PT | Lambeau Field | OPEN-AIR | 10 mph (peak 12) / gust 24 / SE [Open-Meteo 16] | 42°F / 36°F | 33% rain | BREEZY SOURCES DISAGREE | LOW | 42.5 → 41.5 | NWS + Open-Meteo | Wed 12/30 4:57 PM PT"
+   "card": "Mon 1/4 5:15 PM PT | Lambeau Field | OPEN-AIR | 10 mph (peak 12) / gust 24 / SE [Open-Meteo 16] | 42°F / 36°F | 33% rain | BREEZY SOURCES DISAGREE | MEDIUM | 42.5 → 41.5 | NWS + Open-Meteo | Wed 12/30 4:57 PM PT"
   }
  ]
 }
