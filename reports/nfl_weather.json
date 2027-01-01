@@ -1,187 +1,10 @@
 {
- "updated": "2026-12-31T22:34:51Z",
- "updated_pt": "Thu 12/31 2:34 PM PT",
+ "updated": "2027-01-01T03:41:34Z",
+ "updated_pt": "Thu 12/31 7:41 PM PT",
  "note": "Weather layer for the ZAYS MOTION PLAYS Sports tab. Built by weather/build_weather.py (GitHub Action). Fresh NWS + Open-Meteo pulls; never cached weather.",
  "columns": "Kickoff (PT) | Stadium | Roof | Wind (sustained / gust / direction) | Temp / Feels | Precip | Tags | Confidence | Total (open → now) | Source | Updated",
  "errors": [],
  "games": [
-  {
-   "espn_event_id": "401873156",
-   "away": "BAL",
-   "home": "CIN",
-   "week": 17,
-   "kickoff": "2027-01-01T01:15:00Z",
-   "kickoff_pt": "Thu 12/31 5:15 PM PT",
-   "stadium": "Paycor Stadium",
-   "city": "Cincinnati, OH",
-   "neutral_site": false,
-   "roof": "OPEN-AIR",
-   "confidence": "FINAL",
-   "total": {
-    "open": 51.5,
-    "open_source": "ESPN",
-    "first_seen": 50.5,
-    "prev": 50.5,
-    "now": 51.5,
-    "spread": "CIN -10.5",
-    "book": "DraftKings",
-    "history": [
-     {
-      "t": "2026-12-24T15:36:19Z",
-      "total": 50.5
-     },
-     {
-      "t": "2026-12-28T05:53:02Z",
-      "total": 51.5
-     }
-    ]
-   },
-   "stadium_check": {
-    "nws_city": "Cincinnati, OH",
-    "km_from_nws_ref": 5.0,
-    "verified": true
-   },
-   "weather": {
-    "source": "NWS",
-    "issued": "2026-12-31T21:00:28+00:00",
-    "wind_avg": 2,
-    "wind_peak": 2,
-    "gust": 6,
-    "dir": "SE",
-    "dir_at_kick": "S",
-    "temp": 33,
-    "feels": 32,
-    "precip_chance": 0,
-    "precip_in": 0,
-    "snow_in": 0,
-    "precip_type": "none",
-    "heavy_text": false,
-    "hours": [
-     {
-      "t": "2027-01-01T01:00:00Z",
-      "wind": 2,
-      "gust": 5,
-      "dir": "S",
-      "temp": 34,
-      "feels": 34,
-      "pop": 0,
-      "wx": "Mostly Cloudy"
-     },
-     {
-      "t": "2027-01-01T02:00:00Z",
-      "wind": 2,
-      "gust": 6,
-      "dir": "SE",
-      "temp": 33,
-      "feels": 33,
-      "pop": 0,
-      "wx": "Mostly Cloudy"
-     },
-     {
-      "t": "2027-01-01T03:00:00Z",
-      "wind": 2,
-      "gust": 6,
-      "dir": "SE",
-      "temp": 33,
-      "feels": 33,
-      "pop": 0,
-      "wx": "Mostly Cloudy"
-     },
-     {
-      "t": "2027-01-01T04:00:00Z",
-      "wind": 1,
-      "gust": 6,
-      "dir": "S",
-      "temp": 32,
-      "feels": 32,
-      "pop": 0,
-      "wx": "Mostly Cloudy"
-     }
-    ]
-   },
-   "weather_backup": {
-    "source": "Open-Meteo",
-    "issued": null,
-    "wind_avg": 2,
-    "wind_peak": 3,
-    "gust": 6,
-    "dir": "E",
-    "dir_at_kick": "SSE",
-    "temp": 32,
-    "feels": 26,
-    "precip_chance": 0,
-    "precip_in": 0,
-    "snow_in": 0,
-    "precip_type": "none",
-    "heavy_text": false,
-    "hours": [
-     {
-      "t": "2027-01-01T01:00:00Z",
-      "wind": 3,
-      "gust": 6,
-      "dir": "SSE",
-      "temp": 33,
-      "feels": 26,
-      "pop": 0,
-      "wx": ""
-     },
-     {
-      "t": "2027-01-01T02:00:00Z",
-      "wind": 1,
-      "gust": 5,
-      "dir": "S",
-      "temp": 32,
-      "feels": 27,
-      "pop": 0,
-      "wx": ""
-     },
-     {
-      "t": "2027-01-01T03:00:00Z",
-      "wind": 2,
-      "gust": 5,
-      "dir": "E",
-      "temp": 32,
-      "feels": 26,
-      "pop": 0,
-      "wx": ""
-     },
-     {
-      "t": "2027-01-01T04:00:00Z",
-      "wind": 2,
-      "gust": 5,
-      "dir": "E",
-      "temp": 32,
-      "feels": 26,
-      "pop": 0,
-      "wx": ""
-     }
-    ]
-   },
-   "observation": {
-    "station": "KLUK",
-    "time": "2026-12-31T22:10:00+00:00",
-    "text": "Mostly Cloudy",
-    "wind": 3,
-    "gust": null,
-    "dir": "ESE",
-    "temp": 41
-   },
-   "tags": [
-    "CALM"
-   ],
-   "sources_disagree": false,
-   "sources": [
-    "NWS",
-    "Open-Meteo"
-   ],
-   "pulled_at": "Thu 12/31 2:34 PM PT",
-   "pulled_at_iso": "2026-12-31T22:34:51Z",
-   "error": null,
-   "weather_game": false,
-   "edge_rerun_needed": false,
-   "odds_display": null,
-   "card": "Thu 12/31 5:15 PM PT | Paycor Stadium | OPEN-AIR | 2 mph (peak 2) / gust 6 / SE | 33°F / 32°F | 0% none | CALM | FINAL | 51.5 → 51.5 | NWS + Open-Meteo | Thu 12/31 2:34 PM PT"
-  },
   {
    "espn_event_id": "401873160",
    "away": "WSH",
@@ -201,7 +24,7 @@
     "prev": 45.5,
     "now": 43.5,
     "spread": "JAX -6.5",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "history": [
      {
       "t": "2026-12-26T09:40:17Z",
@@ -366,7 +189,7 @@
    "city": "Inglewood, CA",
    "neutral_site": false,
    "roof": "INDOOR",
-   "confidence": "MEDIUM",
+   "confidence": "HIGH",
    "total": {
     "open": 45.5,
     "open_source": "ESPN",
@@ -374,7 +197,7 @@
     "prev": 44.5,
     "now": 43.5,
     "spread": "KC -7.5",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "history": [
      {
       "t": "2026-12-26T09:40:17Z",
@@ -395,14 +218,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Thu 12/31 2:34 PM PT",
-   "pulled_at_iso": "2026-12-31T22:34:51Z",
+   "pulled_at": "Thu 12/31 7:41 PM PT",
+   "pulled_at_iso": "2027-01-01T03:41:34Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sat 1/2 5:00 PM PT | SoFi Stadium | INDOOR – weather N/A | — | — | — | INDOOR | MEDIUM | 45.5 → 43.5 | — | Thu 12/31 2:34 PM PT"
+   "card": "Sat 1/2 5:00 PM PT | SoFi Stadium | INDOOR – weather N/A | — | — | — | INDOOR | HIGH | 45.5 → 43.5 | — | Thu 12/31 7:41 PM PT"
   },
   {
    "espn_event_id": "401873164",
@@ -423,7 +246,7 @@
     "prev": 44.5,
     "now": 45.5,
     "spread": "NO -2.5",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "history": [
      {
       "t": "2026-12-27T14:22:01Z",
@@ -597,7 +420,7 @@
     "prev": 40.5,
     "now": 41.5,
     "spread": "CLE -6.5",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "history": [
      {
       "t": "2026-12-27T14:22:01Z",
@@ -774,7 +597,7 @@
     "prev": 52.5,
     "now": 53.5,
     "spread": "DAL -3",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "history": [
      {
       "t": "2026-12-27T14:22:01Z",
@@ -948,8 +771,8 @@
     "first_seen": 41.5,
     "prev": 37.5,
     "now": 38.5,
-    "spread": "PIT -3",
-    "book": "DraftKings",
+    "spread": "PIT -2.5",
+    "book": "Draft Kings",
     "history": [
      {
       "t": "2026-12-27T14:22:01Z",
@@ -1123,10 +946,10 @@
     "open": 48.5,
     "open_source": "ESPN",
     "first_seen": 46.5,
-    "prev": 46.5,
-    "now": 43.5,
+    "prev": 43.5,
+    "now": 44.5,
     "spread": "BUF -16.5",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "history": [
      {
       "t": "2026-12-27T14:22:01Z",
@@ -1135,6 +958,10 @@
      {
       "t": "2026-12-29T00:55:07Z",
       "total": 43.5
+     },
+     {
+      "t": "2027-01-01T03:41:34Z",
+      "total": 44.5
      }
     ]
    },
@@ -1274,7 +1101,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 1/3 10:00 AM PT | Hard Rock Stadium | OPEN-AIR | 7 mph (peak 7) / gust 12 / NE | 72°F / 72°F | 1% none | CALM | MEDIUM | 48.5 → 43.5 | NWS + Open-Meteo | Thu 12/31 2:34 PM PT"
+   "card": "Sun 1/3 10:00 AM PT | Hard Rock Stadium | OPEN-AIR | 7 mph (peak 7) / gust 12 / NE | 72°F / 72°F | 1% none | CALM | MEDIUM | 48.5 → 44.5 | NWS + Open-Meteo | Thu 12/31 2:34 PM PT"
   },
   {
    "espn_event_id": "401873163",
@@ -1295,7 +1122,7 @@
     "prev": 37.5,
     "now": 38.5,
     "spread": "MIN -3.5",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "history": [
      {
       "t": "2026-12-27T14:22:01Z",
@@ -1455,12 +1282,8 @@
    "error": null,
    "disagree_detail": "NWS 7 mph vs Open-Meteo 12 mph sustained",
    "weather_game": false,
-   "edge_rerun_needed": true,
-   "odds_display": {
-    "now": "O/U 38.5",
-    "before": "O/U 37.5",
-    "changed": true
-   },
+   "edge_rerun_needed": false,
+   "odds_display": null,
    "card": "Sun 1/3 10:00 AM PT | MetLife Stadium | OPEN-AIR | 7 mph (peak 8) / gust 16 / N [Open-Meteo 12] | 40°F / 35°F | 0% none | CALM SOURCES DISAGREE | MEDIUM | 40.5 → 38.5 | NWS + Open-Meteo | Thu 12/31 2:34 PM PT"
   },
   {
@@ -1482,7 +1305,7 @@
     "prev": 41.5,
     "now": 40.5,
     "spread": "LAR -3.5",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "history": [
      {
       "t": "2026-12-27T14:22:01Z",
@@ -1651,7 +1474,7 @@
     "prev": 46.5,
     "now": 45.5,
     "spread": "SEA -3.5",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "history": [
      {
       "t": "2026-12-27T14:22:01Z",
@@ -1820,7 +1643,7 @@
     "prev": 45.5,
     "now": 46.5,
     "spread": "LV -4.5",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "history": [
      {
       "t": "2026-12-27T14:22:01Z",
@@ -1990,7 +1813,7 @@
     "prev": 50.5,
     "now": 49.5,
     "spread": "CHI -6",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "history": [
      {
       "t": "2026-12-27T14:22:01Z",
@@ -2160,7 +1983,7 @@
    "pulled_at_iso": "2026-12-31T22:34:51Z",
    "error": null,
    "weather_game": true,
-   "edge_rerun_needed": true,
+   "edge_rerun_needed": false,
    "odds_display": {
     "now": "O/U 49.5",
     "before": "O/U 50.5",
@@ -2184,10 +2007,10 @@
     "open": 45.5,
     "open_source": "ESPN",
     "first_seen": 46.5,
-    "prev": 40.5,
-    "now": 41.5,
-    "spread": "SF -16.5",
-    "book": "DraftKings",
+    "prev": 41.5,
+    "now": 38.5,
+    "spread": "SF -15.5",
+    "book": "Draft Kings",
     "history": [
      {
       "t": "2026-12-27T14:22:01Z",
@@ -2212,6 +2035,10 @@
      {
       "t": "2026-12-30T19:21:06Z",
       "total": 41.5
+     },
+     {
+      "t": "2027-01-01T03:41:34Z",
+      "total": 38.5
      }
     ]
    },
@@ -2349,13 +2176,9 @@
    "pulled_at_iso": "2026-12-31T22:34:51Z",
    "error": null,
    "weather_game": false,
-   "edge_rerun_needed": true,
-   "odds_display": {
-    "now": "O/U 41.5",
-    "before": "O/U 40.5",
-    "changed": true
-   },
-   "card": "Sun 1/3 1:25 PM PT | Levi's Stadium | OPEN-AIR | 8 mph (peak 9) / gust 16 / S | 57°F / 56°F | 80% rain 0.08\" | CALM | MEDIUM | 45.5 → 41.5 | NWS + Open-Meteo | Thu 12/31 2:34 PM PT"
+   "edge_rerun_needed": false,
+   "odds_display": null,
+   "card": "Sun 1/3 1:25 PM PT | Levi's Stadium | OPEN-AIR | 8 mph (peak 9) / gust 16 / S | 57°F / 56°F | 80% rain 0.08\" | CALM | MEDIUM | 45.5 → 38.5 | NWS + Open-Meteo | Thu 12/31 2:34 PM PT"
   },
   {
    "espn_event_id": "401873157",
@@ -2376,7 +2199,7 @@
     "prev": 39.5,
     "now": 38.5,
     "spread": "DEN -2.5",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "history": [
      {
       "t": "2026-12-27T14:22:01Z",
@@ -2545,7 +2368,7 @@
     "prev": 41.5,
     "now": 40.5,
     "spread": "GB -3.5",
-    "book": "DraftKings",
+    "book": "Draft Kings",
     "history": [
      {
       "t": "2026-12-28T16:11:28Z",
@@ -2705,12 +2528,8 @@
    "error": null,
    "disagree_detail": "NWS 9 mph vs Open-Meteo 18 mph sustained",
    "weather_game": false,
-   "edge_rerun_needed": true,
-   "odds_display": {
-    "now": "O/U 40.5",
-    "before": "O/U 41.5",
-    "changed": true
-   },
+   "edge_rerun_needed": false,
+   "odds_display": null,
    "card": "Mon 1/4 5:15 PM PT | Lambeau Field | OPEN-AIR | 9 mph (peak 10) / gust 23 / S [Open-Meteo 18] | 44°F / 38°F | 43% rain | CALM SOURCES DISAGREE | MEDIUM | 42.5 → 40.5 | NWS + Open-Meteo | Thu 12/31 2:34 PM PT"
   }
  ]
