@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T16:06:03Z",
- "updated_pt": "Sat 1/2 8:06 AM PT",
+ "updated": "2027-01-02T20:41:03Z",
+ "updated_pt": "Sat 1/2 12:41 PM PT",
  "note": "Weather layer for the ZAYS MOTION PLAYS Sports tab. Built by weather/build_weather.py (GitHub Action). Fresh NWS + Open-Meteo pulls; never cached weather.",
  "columns": "Kickoff (PT) | Stadium | Roof | Wind (sustained / gust / direction) | Temp / Feels | Precip | Tags | Confidence | Total (open → now) | Source | Updated",
  "errors": [],
@@ -21,10 +21,10 @@
     "open": 48.5,
     "open_source": "ESPN",
     "first_seen": 46.5,
-    "prev": 45.5,
-    "now": 43.5,
-    "spread": "JAX -6.5",
-    "book": "Draft Kings",
+    "prev": 43.5,
+    "now": 42.5,
+    "spread": "JAX -6",
+    "book": "DraftKings",
     "history": [
      {
       "t": "2026-12-26T09:40:17Z",
@@ -37,6 +37,10 @@
      {
       "t": "2026-12-29T22:39:18Z",
       "total": 43.5
+     },
+     {
+      "t": "2027-01-02T20:41:03Z",
+      "total": 42.5
      }
     ]
    },
@@ -47,14 +51,14 @@
    },
    "weather": {
     "source": "NWS",
-    "issued": "2027-01-02T14:46:34+00:00",
-    "wind_avg": 2,
-    "wind_peak": 3,
+    "issued": "2027-01-02T18:21:39+00:00",
+    "wind_avg": 3,
+    "wind_peak": 5,
     "gust": 5,
     "dir": "W",
     "dir_at_kick": "W",
-    "temp": 62,
-    "feels": 58,
+    "temp": 61,
+    "feels": 57,
     "precip_chance": 0,
     "precip_in": 0,
     "snow_in": 0,
@@ -63,7 +67,7 @@
     "hours": [
      {
       "t": "2027-01-02T21:00:00Z",
-      "wind": 3,
+      "wind": 5,
       "gust": 5,
       "dir": "W",
       "temp": 65,
@@ -76,15 +80,15 @@
       "wind": 3,
       "gust": 3,
       "dir": "W",
-      "temp": 64,
-      "feels": 64,
+      "temp": 63,
+      "feels": 63,
       "pop": 0,
       "wx": "Sunny"
      },
      {
       "t": "2027-01-02T23:00:00Z",
-      "wind": 2,
-      "gust": 2,
+      "wind": 3,
+      "gust": 5,
       "dir": "W",
       "temp": 60,
       "feels": 60,
@@ -96,8 +100,8 @@
       "wind": 2,
       "gust": 2,
       "dir": "W",
-      "temp": 58,
-      "feels": 58,
+      "temp": 57,
+      "feels": 57,
       "pop": 0,
       "wx": "Clear"
      }
@@ -109,9 +113,9 @@
     "wind_avg": 5,
     "wind_peak": 5,
     "gust": 8,
-    "dir": "W",
+    "dir": "WNW",
     "dir_at_kick": "W",
-    "temp": 59,
+    "temp": 60,
     "feels": 52,
     "precip_chance": 0,
     "precip_in": 0,
@@ -122,10 +126,10 @@
      {
       "t": "2027-01-02T21:00:00Z",
       "wind": 5,
-      "gust": 7,
+      "gust": 8,
       "dir": "W",
-      "temp": 63,
-      "feels": 60,
+      "temp": 64,
+      "feels": 61,
       "pop": 0,
       "wx": ""
      },
@@ -133,27 +137,27 @@
       "t": "2027-01-02T22:00:00Z",
       "wind": 5,
       "gust": 8,
-      "dir": "NW",
-      "temp": 60,
-      "feels": 57,
+      "dir": "WNW",
+      "temp": 62,
+      "feels": 59,
       "pop": 0,
       "wx": ""
      },
      {
       "t": "2027-01-02T23:00:00Z",
-      "wind": 4,
+      "wind": 5,
       "gust": 5,
       "dir": "WNW",
-      "temp": 58,
-      "feels": 54,
+      "temp": 59,
+      "feels": 55,
       "pop": 0,
       "wx": ""
      },
      {
       "t": "2027-01-03T00:00:00Z",
       "wind": 5,
-      "gust": 6,
-      "dir": "W",
+      "gust": 7,
+      "dir": "WNW",
       "temp": 56,
       "feels": 52,
       "pop": 0,
@@ -163,12 +167,12 @@
    },
    "observation": {
     "station": "KCRG",
-    "time": "2027-01-02T14:55:00+00:00",
+    "time": "2027-01-02T20:05:00+00:00",
     "text": "Clear",
-    "wind": 5,
+    "wind": 0,
     "gust": null,
     "dir": "N",
-    "temp": 52
+    "temp": 66
    },
    "tags": [
     "CALM"
@@ -178,13 +182,13 @@
     "NWS",
     "Open-Meteo"
    ],
-   "pulled_at": "Sat 1/2 8:06 AM PT",
-   "pulled_at_iso": "2027-01-02T16:06:03Z",
+   "pulled_at": "Sat 1/2 12:41 PM PT",
+   "pulled_at_iso": "2027-01-02T20:41:03Z",
    "error": null,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sat 1/2 1:30 PM PT | EverBank Stadium | OPEN-AIR | 2 mph (peak 3) / gust 5 / W | 62°F / 58°F | 0% none | CALM | FINAL | 48.5 → 43.5 | NWS + Open-Meteo | Sat 1/2 8:06 AM PT"
+   "card": "Sat 1/2 1:30 PM PT | EverBank Stadium | OPEN-AIR | 3 mph (peak 5) / gust 5 / W | 61°F / 57°F | 0% none | CALM | FINAL | 48.5 → 42.5 | NWS + Open-Meteo | Sat 1/2 12:41 PM PT"
   },
   {
    "espn_event_id": "401873158",
@@ -205,7 +209,7 @@
     "prev": 44.5,
     "now": 43.5,
     "spread": "KC -7",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "history": [
      {
       "t": "2026-12-26T09:40:17Z",
@@ -226,14 +230,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Sat 1/2 8:06 AM PT",
-   "pulled_at_iso": "2027-01-02T16:06:03Z",
+   "pulled_at": "Sat 1/2 12:41 PM PT",
+   "pulled_at_iso": "2027-01-02T20:41:03Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sat 1/2 5:00 PM PT | SoFi Stadium | INDOOR – weather N/A | — | — | — | INDOOR | FINAL | 45.5 → 43.5 | — | Sat 1/2 8:06 AM PT"
+   "card": "Sat 1/2 5:00 PM PT | SoFi Stadium | INDOOR – weather N/A | — | — | — | INDOOR | FINAL | 45.5 → 43.5 | — | Sat 1/2 12:41 PM PT"
   },
   {
    "espn_event_id": "401873164",
@@ -254,7 +258,7 @@
     "prev": 44.5,
     "now": 45.5,
     "spread": "NO -2.5",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "history": [
      {
       "t": "2026-12-27T14:22:01Z",
@@ -428,7 +432,7 @@
     "prev": 40.5,
     "now": 41.5,
     "spread": "CLE -6.5",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "history": [
      {
       "t": "2026-12-27T14:22:01Z",
@@ -605,7 +609,7 @@
     "prev": 52.5,
     "now": 53.5,
     "spread": "DAL -3",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "history": [
      {
       "t": "2026-12-27T14:22:01Z",
@@ -780,7 +784,7 @@
     "prev": 37.5,
     "now": 38.5,
     "spread": "PIT -2.5",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "history": [
      {
       "t": "2026-12-27T14:22:01Z",
@@ -957,7 +961,7 @@
     "prev": 43.5,
     "now": 44.5,
     "spread": "BUF -15.5",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "history": [
      {
       "t": "2026-12-27T14:22:01Z",
@@ -1127,10 +1131,10 @@
     "open": 40.5,
     "open_source": "ESPN",
     "first_seen": 41.5,
-    "prev": 37.5,
-    "now": 38.5,
-    "spread": "MIN -3.5",
-    "book": "Draft Kings",
+    "prev": 38.5,
+    "now": 37.5,
+    "spread": "MIN -3",
+    "book": "DraftKings",
     "history": [
      {
       "t": "2026-12-27T14:22:01Z",
@@ -1151,6 +1155,10 @@
      {
       "t": "2026-12-30T19:21:06Z",
       "total": 38.5
+     },
+     {
+      "t": "2027-01-02T20:41:03Z",
+      "total": 37.5
      }
     ]
    },
@@ -1290,7 +1298,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 1/3 10:00 AM PT | MetLife Stadium | OPEN-AIR | 13 mph (peak 14) / gust 23 / N | 39°F / 30°F | 0% none | BREEZY | HIGH | 40.5 → 38.5 | NWS + Open-Meteo | Sat 1/2 8:06 AM PT"
+   "card": "Sun 1/3 10:00 AM PT | MetLife Stadium | OPEN-AIR | 13 mph (peak 14) / gust 23 / N | 39°F / 30°F | 0% none | BREEZY | HIGH | 40.5 → 37.5 | NWS + Open-Meteo | Sat 1/2 8:06 AM PT"
   },
   {
    "espn_event_id": "401873159",
@@ -1311,7 +1319,7 @@
     "prev": 41.5,
     "now": 40.5,
     "spread": "LAR -3.5",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "history": [
      {
       "t": "2026-12-27T14:22:01Z",
@@ -1480,7 +1488,7 @@
     "prev": 46.5,
     "now": 45.5,
     "spread": "SEA -3.5",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "history": [
      {
       "t": "2026-12-27T14:22:01Z",
@@ -1646,10 +1654,10 @@
     "open": 42.5,
     "open_source": "ESPN",
     "first_seen": 45.5,
-    "prev": 45.5,
-    "now": 46.5,
+    "prev": 46.5,
+    "now": 45.5,
     "spread": "LV -4.5",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "history": [
      {
       "t": "2026-12-27T14:22:01Z",
@@ -1658,6 +1666,10 @@
      {
       "t": "2026-12-27T23:39:20Z",
       "total": 46.5
+     },
+     {
+      "t": "2027-01-02T20:41:03Z",
+      "total": 45.5
      }
     ]
    },
@@ -1798,7 +1810,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 1/3 1:05 PM PT | State Farm Stadium | ROOF TBD | 1 mph (peak 5) / gust 7 / ESE | 61°F / 60°F | 0% none | CALM ROOF TBD | HIGH | 42.5 → 46.5 | NWS + Open-Meteo | Sat 1/2 8:06 AM PT"
+   "card": "Sun 1/3 1:05 PM PT | State Farm Stadium | ROOF TBD | 1 mph (peak 5) / gust 7 / ESE | 61°F / 60°F | 0% none | CALM ROOF TBD | HIGH | 42.5 → 45.5 | NWS + Open-Meteo | Sat 1/2 8:06 AM PT"
   },
   {
    "espn_event_id": "401873169",
@@ -1819,7 +1831,7 @@
     "prev": 49.5,
     "now": 48.5,
     "spread": "CHI -6",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "history": [
      {
       "t": "2026-12-27T14:22:01Z",
@@ -1994,7 +2006,7 @@
    "pulled_at_iso": "2027-01-02T16:06:03Z",
    "error": null,
    "weather_game": true,
-   "edge_rerun_needed": true,
+   "edge_rerun_needed": false,
    "odds_display": {
     "now": "O/U 48.5",
     "before": "O/U 49.5",
@@ -2021,7 +2033,7 @@
     "prev": 38.5,
     "now": 37.5,
     "spread": "SF -15.5",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "history": [
      {
       "t": "2026-12-27T14:22:01Z",
@@ -2214,7 +2226,7 @@
     "prev": 39.5,
     "now": 38.5,
     "spread": "DEN -2.5",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "history": [
      {
       "t": "2026-12-27T14:22:01Z",
@@ -2383,7 +2395,7 @@
     "prev": 40.5,
     "now": 41.5,
     "spread": "GB -3.5",
-    "book": "Draft Kings",
+    "book": "DraftKings",
     "history": [
      {
       "t": "2026-12-28T16:11:28Z",
