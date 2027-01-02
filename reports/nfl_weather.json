@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T20:46:28Z",
- "updated_pt": "Fri 1/1 12:46 PM PT",
+ "updated": "2027-01-02T01:53:59Z",
+ "updated_pt": "Fri 1/1 5:53 PM PT",
  "note": "Weather layer for the ZAYS MOTION PLAYS Sports tab. Built by weather/build_weather.py (GitHub Action). Fresh NWS + Open-Meteo pulls; never cached weather.",
  "columns": "Kickoff (PT) | Stadium | Roof | Wind (sustained / gust / direction) | Temp / Feels | Precip | Tags | Confidence | Total (open → now) | Source | Updated",
  "errors": [],
@@ -218,14 +218,14 @@
     "INDOOR"
    ],
    "display_weather": "INDOOR – weather N/A",
-   "pulled_at": "Fri 1/1 12:46 PM PT",
-   "pulled_at_iso": "2027-01-01T20:46:28Z",
+   "pulled_at": "Fri 1/1 5:53 PM PT",
+   "pulled_at_iso": "2027-01-02T01:53:59Z",
    "sources": [],
    "sources_disagree": false,
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sat 1/2 5:00 PM PT | SoFi Stadium | INDOOR – weather N/A | — | — | — | INDOOR | HIGH | 45.5 → 43.5 | — | Fri 1/1 12:46 PM PT"
+   "card": "Sat 1/2 5:00 PM PT | SoFi Stadium | INDOOR – weather N/A | — | — | — | INDOOR | HIGH | 45.5 → 43.5 | — | Fri 1/1 5:53 PM PT"
   },
   {
    "espn_event_id": "401873164",
@@ -948,7 +948,7 @@
     "first_seen": 46.5,
     "prev": 43.5,
     "now": 44.5,
-    "spread": "BUF -16.5",
+    "spread": "BUF -15.5",
     "book": "DraftKings",
     "history": [
      {
@@ -1633,7 +1633,7 @@
    "city": "Glendale, AZ",
    "neutral_site": false,
    "roof": "ROOF TBD",
-   "confidence": "MEDIUM",
+   "confidence": "HIGH",
    "total": {
     "open": 42.5,
     "open_source": "ESPN",
@@ -1790,7 +1790,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 1/3 1:05 PM PT | State Farm Stadium | ROOF TBD | 2 mph (peak 5) / gust 7 / ESE | 60°F / 59°F | 0% none | CALM ROOF TBD | MEDIUM | 42.5 → 46.5 | NWS + Open-Meteo | Fri 1/1 12:46 PM PT"
+   "card": "Sun 1/3 1:05 PM PT | State Farm Stadium | ROOF TBD | 2 mph (peak 5) / gust 7 / ESE | 60°F / 59°F | 0% none | CALM ROOF TBD | HIGH | 42.5 → 46.5 | NWS + Open-Meteo | Fri 1/1 12:46 PM PT"
   },
   {
    "espn_event_id": "401873169",
@@ -1803,14 +1803,14 @@
    "city": "Chicago, IL",
    "neutral_site": false,
    "roof": "OPEN-AIR",
-   "confidence": "MEDIUM",
+   "confidence": "HIGH",
    "total": {
     "open": 49.5,
     "open_source": "ESPN",
     "first_seen": 52.5,
     "prev": 50.5,
     "now": 49.5,
-    "spread": "CHI -6",
+    "spread": "CHI -5.5",
     "book": "DraftKings",
     "history": [
      {
@@ -1990,7 +1990,7 @@
     "before": "O/U 50.5",
     "changed": true
    },
-   "card": "Sun 1/3 1:25 PM PT | Soldier Field | OPEN-AIR | 19 mph (peak 20) / gust 25 / SE [Open-Meteo 12] | 44°F / 34°F | 2% none | WINDY GUSTY SOURCES DISAGREE | MEDIUM | 49.5 → 49.5 | NWS + Open-Meteo | Fri 1/1 12:46 PM PT"
+   "card": "Sun 1/3 1:25 PM PT | Soldier Field | OPEN-AIR | 19 mph (peak 20) / gust 25 / SE [Open-Meteo 12] | 44°F / 34°F | 2% none | WINDY GUSTY SOURCES DISAGREE | HIGH | 49.5 → 49.5 | NWS + Open-Meteo | Fri 1/1 12:46 PM PT"
   },
   {
    "espn_event_id": "401873170",
@@ -2003,14 +2003,14 @@
    "city": "Santa Clara, CA",
    "neutral_site": false,
    "roof": "OPEN-AIR",
-   "confidence": "MEDIUM",
+   "confidence": "HIGH",
    "total": {
     "open": 45.5,
     "open_source": "ESPN",
     "first_seen": 46.5,
     "prev": 41.5,
     "now": 38.5,
-    "spread": "SF -15.5",
+    "spread": "SF -16.5",
     "book": "DraftKings",
     "history": [
      {
@@ -2179,7 +2179,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 1/3 1:25 PM PT | Levi's Stadium | OPEN-AIR | 8 mph (peak 9) / gust 16 / S | 56°F / 56°F | 63% rain 0.05\" | CALM | MEDIUM | 45.5 → 38.5 | NWS + Open-Meteo | Fri 1/1 12:46 PM PT"
+   "card": "Sun 1/3 1:25 PM PT | Levi's Stadium | OPEN-AIR | 8 mph (peak 9) / gust 16 / S | 56°F / 56°F | 63% rain 0.05\" | CALM | HIGH | 45.5 → 38.5 | NWS + Open-Meteo | Fri 1/1 12:46 PM PT"
   },
   {
    "espn_event_id": "401873157",
@@ -2192,7 +2192,7 @@
    "city": "Foxborough, MA",
    "neutral_site": false,
    "roof": "OPEN-AIR",
-   "confidence": "MEDIUM",
+   "confidence": "HIGH",
    "total": {
     "open": 43.5,
     "open_source": "ESPN",
@@ -2348,7 +2348,7 @@
    "weather_game": false,
    "edge_rerun_needed": false,
    "odds_display": null,
-   "card": "Sun 1/3 5:20 PM PT | Gillette Stadium | OPEN-AIR | 6 mph (peak 6) / gust 13 / N | 29°F / 22°F | 0% none | CALM | MEDIUM | 43.5 → 38.5 | NWS + Open-Meteo | Fri 1/1 12:46 PM PT"
+   "card": "Sun 1/3 5:20 PM PT | Gillette Stadium | OPEN-AIR | 6 mph (peak 6) / gust 13 / N | 29°F / 22°F | 0% none | CALM | HIGH | 43.5 → 38.5 | NWS + Open-Meteo | Fri 1/1 12:46 PM PT"
   },
   {
    "espn_event_id": "401873171",
